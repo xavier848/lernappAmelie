@@ -27,6 +27,20 @@ describe("groupTopicsByCategory", () => {
     expect(groups.map((g) => g.slug)).toEqual(["putzen-wohnen"]);
   });
 
+  it("Schutzgesetze fuer Arbeitnehmer sind ein eigener Bereich, getrennt vom Jugendarbeitsschutz", () => {
+    const groups = groupTopicsByCategory([
+      topic("jugendarbeitsschutz"),
+      topic("arbeitszeitgesetz"),
+      topic("entgeltfortzahlungsgesetz"),
+    ]);
+    expect(groups.map((g) => g.slug)).toEqual(["arbeit-sicherheit", "schutzgesetze"]);
+    expect(groups[0].topics.map((t) => t.slug)).toEqual(["jugendarbeitsschutz"]);
+    expect(groups[1].topics.map((t) => t.slug)).toEqual([
+      "arbeitszeitgesetz",
+      "entgeltfortzahlungsgesetz",
+    ]);
+  });
+
   it("jedes echte Thema ist genau einem Bereich zugeordnet (keine Dopplung)", () => {
     const seen = new Set<string>();
     for (const cat of CATEGORIES) {

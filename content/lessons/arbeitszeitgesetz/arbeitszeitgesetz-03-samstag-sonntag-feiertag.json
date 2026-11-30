@@ -1,0 +1,176 @@
+{
+  "topic_slug": "arbeitszeitgesetz",
+  "slug": "arbeitszeitgesetz-03-samstag-sonntag-feiertag",
+  "title": "Samstag, Sonntag und Feiertag",
+  "sort": 3,
+  "intro": "Darf man am Samstag, am Sonntag und am Feiertag arbeiten? Auch das regelt das Arbeitszeitgesetz.\n\nSamstag: Ja. Der Samstag ist ein normaler Werktag.\n\nSonntag und Feiertag: Arbeit ist grundsätzlich verboten, mit gesetzlichen Ausnahmen. Grundsätzlich heißt: normalerweise.\n\nAusnahmen gibt es zum Beispiel in diesen Berufen: Krankenhaus und Pflege, Polizei, Gastronomie und Verkehrswesen.\n\nGastronomie heißt: zum Beispiel Restaurants und Cafés. Verkehrswesen heißt: zum Beispiel Bus und Bahn.\n\nAuch wer in diesen Berufen arbeitet, hat ein Recht auf 15 freie Sonntage im Jahr.\n\nMERKE: Samstag: normaler Werktag. Sonntag und Feiertag: grundsätzlich verboten, mit gesetzlichen Ausnahmen. Auch in den Ausnahme-Berufen: 15 freie Sonntage im Jahr.",
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📅 Darf man am Samstag arbeiten?",
+        "options": [
+          {
+            "text": "Ja, der Samstag ist ein normaler Werktag",
+            "correct": true
+          },
+          {
+            "text": "Nein, am Samstag ist Arbeit verboten"
+          },
+          {
+            "text": "Nur im Krankenhaus"
+          }
+        ],
+        "explanation": "Der Samstag ist ein normaler Werktag. Am Samstag darf man arbeiten."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "⛪ Darf man am Sonntag und am Feiertag arbeiten?",
+        "options": [
+          {
+            "text": "Grundsätzlich verboten, mit gesetzlichen Ausnahmen",
+            "correct": true
+          },
+          {
+            "text": "Immer erlaubt, wie am Samstag"
+          },
+          {
+            "text": "Immer verboten, ohne Ausnahmen"
+          }
+        ],
+        "explanation": "Arbeit am Sonntag und am Feiertag ist grundsätzlich verboten. Grundsätzlich heißt: normalerweise. Es gibt aber gesetzliche Ausnahmen."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗓️ Normaler Werktag oder grundsätzlich verboten? Sortiere.",
+        "buckets": [
+          {
+            "id": "werktag",
+            "label": "Normaler Werktag",
+            "icon": "✅"
+          },
+          {
+            "id": "verboten",
+            "label": "Grundsätzlich verboten",
+            "icon": "⛔"
+          }
+        ],
+        "items": [
+          {
+            "text": "Montag",
+            "bucket": "werktag"
+          },
+          {
+            "text": "Freitag",
+            "bucket": "werktag"
+          },
+          {
+            "text": "Samstag",
+            "bucket": "werktag"
+          },
+          {
+            "text": "Sonntag",
+            "bucket": "verboten"
+          },
+          {
+            "text": "Feiertag",
+            "bucket": "verboten"
+          }
+        ],
+        "explanation": "Frag dich: Ist es ein Sonntag oder ein Feiertag? Dann ist Arbeit grundsätzlich verboten. Montag bis Samstag sind normale Werktage."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏥 Für welche Berufe gibt es Ausnahmen? Welche Beispiele stehen auf dem Blatt?",
+        "options": [
+          {
+            "text": "Krankenhaus und Pflege, Polizei, Gastronomie, Verkehrswesen",
+            "correct": true
+          },
+          {
+            "text": "Schule, Büro, Bank, Friseur"
+          },
+          {
+            "text": "Es gibt keine Ausnahmen"
+          }
+        ],
+        "explanation": "Auf dem Blatt stehen diese Beispiele: Krankenhaus und Pflege, Polizei, Gastronomie und Verkehrswesen."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "👩‍⚕️ Eine Pflegerin im Krankenhaus arbeitet am Sonntag. Darf sie das?",
+        "options": [
+          {
+            "text": "Ja, Krankenhaus und Pflege sind eine Ausnahme",
+            "correct": true
+          },
+          {
+            "text": "Nein, Sonntagsarbeit ist immer verboten"
+          },
+          {
+            "text": "Nein, nur die Polizei darf am Sonntag arbeiten"
+          }
+        ],
+        "explanation": "Am Sonntag ist Arbeit grundsätzlich verboten. Krankenhaus und Pflege sind aber eine gesetzliche Ausnahme."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "☀️ Ergänze: Auch in den Ausnahme-Berufen hat man ein Recht auf … freie Sonntage im Jahr. Tippe die Zahl.",
+        "answer": 15,
+        "hint": "Die Zahl liegt genau in der Mitte zwischen 10 und 20.",
+        "explanation": "Auch wer in einem Ausnahme-Beruf arbeitet, hat ein Recht auf 15 freie Sonntage im Jahr."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Was gehört zusammen?",
+        "pairs": [
+          {
+            "left": {
+              "text": "Samstag"
+            },
+            "right": {
+              "text": "Normaler Werktag"
+            }
+          },
+          {
+            "left": {
+              "text": "Sonntag und Feiertag"
+            },
+            "right": {
+              "text": "Grundsätzlich verboten"
+            }
+          },
+          {
+            "left": {
+              "text": "Polizei"
+            },
+            "right": {
+              "text": "Ausnahme-Beruf"
+            }
+          },
+          {
+            "left": {
+              "text": "Freie Sonntage im Jahr"
+            },
+            "right": {
+              "text": "15"
+            }
+          }
+        ],
+        "explanation": "Der Samstag ist ein normaler Werktag. Am Sonntag und am Feiertag ist Arbeit grundsätzlich verboten. Die Polizei ist eine Ausnahme. Auch dort gibt es 15 freie Sonntage im Jahr."
+      }
+    }
+  ]
+}

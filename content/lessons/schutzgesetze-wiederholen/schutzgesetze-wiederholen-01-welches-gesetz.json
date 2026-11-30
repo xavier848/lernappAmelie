@@ -1,0 +1,297 @@
+{
+  "topic_slug": "schutzgesetze-wiederholen",
+  "slug": "schutzgesetze-wiederholen-01-welches-gesetz",
+  "title": "Welches Gesetz ist das?",
+  "sort": 1,
+  "intro": "Jetzt wiederholst du alle Schutzgesetze von deinen Blättern.\n\nDas Arbeitszeitgesetz regelt Arbeitszeit, Pausen, die Arbeit am Samstag und Sonntag und Ruhezeiten. Das Mutterschutzgesetz schützt werdende Mütter und das ungeborene Kind.\n\nSchwerbehinderte Arbeitnehmer haben einen besonderen Schutz. Das Bundesurlaubsgesetz regelt den bezahlten Erholungsurlaub.\n\nDas Entgeltfortzahlungsgesetz regelt: Arbeitgeber zahlen bis zu 6 Wochen den Lohn weiter.\n\nMERKE: Arbeitszeit und Pausen: Arbeitszeitgesetz. Schwangere: Mutterschutzgesetz. Urlaub: Bundesurlaubsgesetz. Lohn bei Krankheit: Entgeltfortzahlungsgesetz.",
+  "exercises": [
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "⚖️ Wohin gehört das? Sortiere.",
+        "buckets": [
+          {
+            "id": "azg",
+            "label": "Arbeitszeitgesetz",
+            "icon": "⏰"
+          },
+          {
+            "id": "musch",
+            "label": "Mutterschutzgesetz",
+            "icon": "🤰"
+          },
+          {
+            "id": "sb",
+            "label": "Schutz Schwerbehinderter",
+            "icon": "♿"
+          }
+        ],
+        "items": [
+          {
+            "text": "8 Stunden tägliche Arbeitszeit",
+            "bucket": "azg"
+          },
+          {
+            "text": "15 freie Sonntage im Jahr",
+            "bucket": "azg"
+          },
+          {
+            "text": "11 Stunden Ruhezeit",
+            "bucket": "azg"
+          },
+          {
+            "text": "8 Wochen nach der Geburt: Beschäftigungsverbot",
+            "bucket": "musch"
+          },
+          {
+            "text": "Mutterschaftsgeld",
+            "bucket": "musch"
+          },
+          {
+            "text": "Integrationsamt muss der Kündigung zustimmen",
+            "bucket": "sb"
+          },
+          {
+            "text": "5 zusätzliche Tage Urlaub",
+            "bucket": "sb"
+          }
+        ],
+        "explanation": "Frag dich: Geht es um Zeit und Pausen? Dann ist es das Arbeitszeitgesetz. Geht es um Schwangere und die Geburt? Dann ist es das Mutterschutzgesetz. Geht es um das Integrationsamt oder Extra-Urlaub? Dann ist es der Schutz Schwerbehinderter."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "⚖️ Wohin gehört das? Sortiere.",
+        "buckets": [
+          {
+            "id": "burlg",
+            "label": "Bundesurlaubsgesetz",
+            "icon": "🏝️"
+          },
+          {
+            "id": "efzg",
+            "label": "Entgeltfortzahlungsgesetz",
+            "icon": "🩹"
+          }
+        ],
+        "items": [
+          {
+            "text": "24 Werktage bei einer 6-Tage-Woche",
+            "bucket": "burlg"
+          },
+          {
+            "text": "20 Werktage bei einer 5-Tage-Woche",
+            "bucket": "burlg"
+          },
+          {
+            "text": "Krank im Urlaub mit Attest: Tage später nachholen",
+            "bucket": "burlg"
+          },
+          {
+            "text": "Lohn bis zu 6 Wochen vom Arbeitgeber",
+            "bucket": "efzg"
+          },
+          {
+            "text": "Krankengeld von der Krankenkasse",
+            "bucket": "efzg"
+          },
+          {
+            "text": "Arbeitsunfähigkeitsbescheinigung vorlegen",
+            "bucket": "efzg"
+          }
+        ],
+        "explanation": "Frag dich: Geht es um Urlaubstage? Dann ist es das Bundesurlaubsgesetz. Geht es um Lohn oder Geld bei Krankheit? Dann ist es das Entgeltfortzahlungsgesetz."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔢 Welche Zahl gehört dazu?",
+        "pairs": [
+          {
+            "left": {
+              "text": "Tägliche Arbeitszeit"
+            },
+            "right": {
+              "text": "8 Stunden"
+            }
+          },
+          {
+            "left": {
+              "text": "Ruhezeit zwischen den Arbeitstagen"
+            },
+            "right": {
+              "text": "11 Stunden"
+            }
+          },
+          {
+            "left": {
+              "text": "Freie Sonntage im Jahr"
+            },
+            "right": {
+              "text": "15 Sonntage"
+            }
+          },
+          {
+            "left": {
+              "text": "Schutzfrist nach der Geburt"
+            },
+            "right": {
+              "text": "8 Wochen"
+            }
+          },
+          {
+            "left": {
+              "text": "Krankengeld höchstens"
+            },
+            "right": {
+              "text": "78 Wochen"
+            }
+          }
+        ],
+        "explanation": "Achte zuerst auf das Wort hinter der Zahl: Stunden, Wochen oder Sonntage. Dann überlege: Welche Zahl stand auf dem Blatt?"
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔢 Welche Zahl gehört dazu?",
+        "pairs": [
+          {
+            "left": {
+              "text": "Pause bei mehr als 6 Stunden Arbeit"
+            },
+            "right": {
+              "text": "30 Minuten"
+            }
+          },
+          {
+            "left": {
+              "text": "Pause bei mehr als 9 Stunden Arbeit"
+            },
+            "right": {
+              "text": "45 Minuten"
+            }
+          },
+          {
+            "left": {
+              "text": "Schutzfrist vor dem Geburtstermin"
+            },
+            "right": {
+              "text": "6 Wochen"
+            }
+          },
+          {
+            "left": {
+              "text": "Urlaub bei einer 6-Tage-Woche"
+            },
+            "right": {
+              "text": "24 Werktage"
+            }
+          },
+          {
+            "left": {
+              "text": "Urlaub bei einer 5-Tage-Woche"
+            },
+            "right": {
+              "text": "20 Werktage"
+            }
+          },
+          {
+            "left": {
+              "text": "Zusätzlicher Urlaub für Schwerbehinderte"
+            },
+            "right": {
+              "text": "5 Tage"
+            }
+          }
+        ],
+        "explanation": "Achte auf das Wort hinter der Zahl: Minuten, Wochen, Werktage oder Tage. Längere Arbeit heißt längere Pause. Mehr Arbeitstage in der Woche heißt mehr Werktage Urlaub."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "✅ Richtig oder falsch? Sortiere.",
+        "buckets": [
+          {
+            "id": "richtig",
+            "label": "Richtig",
+            "icon": "✅"
+          },
+          {
+            "id": "falsch",
+            "label": "Falsch",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "Der Samstag ist ein normaler Werktag.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Das Mutterschutzgesetz schützt auch das ungeborene Kind.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Das Krankengeld zahlt die Krankenkasse.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Am Sonntag darf man immer arbeiten.",
+            "bucket": "falsch"
+          },
+          {
+            "text": "Nach der Geburt muss die Frau sofort wieder arbeiten.",
+            "bucket": "falsch"
+          },
+          {
+            "text": "Werktage sind nur Montag bis Freitag.",
+            "bucket": "falsch"
+          }
+        ],
+        "explanation": "Lies jeden Satz genau. Achte auf Wörter wie „immer“, „sofort“ und „nur“. Sonntagsarbeit ist grundsätzlich verboten. Nach der Geburt gibt es 8 Wochen Beschäftigungsverbot. Werktage sind Montag bis Samstag."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "⏰ Welches Gesetz regelt die Pausen?",
+        "options": [
+          {
+            "text": "Das Arbeitszeitgesetz",
+            "correct": true
+          },
+          {
+            "text": "Das Bundesurlaubsgesetz"
+          },
+          {
+            "text": "Das Mutterschutzgesetz"
+          }
+        ],
+        "explanation": "Das Arbeitszeitgesetz regelt die Arbeitszeit, die Pausen, die Arbeit am Samstag und Sonntag und die Ruhezeiten."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏝️ Welches Gesetz regelt den bezahlten Erholungsurlaub?",
+        "options": [
+          {
+            "text": "Das Bundesurlaubsgesetz",
+            "correct": true
+          },
+          {
+            "text": "Das Entgeltfortzahlungsgesetz"
+          },
+          {
+            "text": "Das Arbeitszeitgesetz"
+          }
+        ],
+        "explanation": "Das Bundesurlaubsgesetz regelt den bezahlten Erholungsurlaub: 4 Wochen."
+      }
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "topic_slug": "entgeltfortzahlungsgesetz",
+  "slug": "entgeltfortzahlungsgesetz-02-krankengeld",
+  "title": "Danach: Krankengeld",
+  "sort": 2,
+  "intro": "Arbeitgeber zahlen bis zu 6 Wochen den Lohn weiter. Danach erhalten Arbeitnehmer Krankengeld.\n\nDas Krankengeld wird von der Krankenkasse ausgezahlt. Es wird bis zu einer Dauer von maximal 78 Wochen gezahlt.\n\nMaximal heißt: höchstens.\n\nMERKE: Bis zu 6 Wochen: Lohn vom Arbeitgeber. Danach: Krankengeld von der Krankenkasse, maximal 78 Wochen.",
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "❓ Was bekommt man nach den 6 Wochen?",
+        "options": [
+          {
+            "text": "Krankengeld",
+            "correct": true
+          },
+          {
+            "text": "Mutterschaftsgeld"
+          },
+          {
+            "text": "Urlaubstage"
+          }
+        ],
+        "explanation": "Bis zu 6 Wochen zahlt der Arbeitgeber den Lohn weiter. Danach erhalten Arbeitnehmer Krankengeld."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏥 Wer zahlt das Krankengeld aus?",
+        "options": [
+          {
+            "text": "Die Krankenkasse",
+            "correct": true
+          },
+          {
+            "text": "Der Arbeitgeber"
+          },
+          {
+            "text": "Das Integrationsamt"
+          }
+        ],
+        "explanation": "Das Krankengeld wird von der Krankenkasse ausgezahlt."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "📆 Ergänze: Krankengeld gibt es maximal … Wochen. Tippe die Zahl.",
+        "answer": 78,
+        "hint": "Schreib eine 7 und eine 8 nebeneinander.",
+        "explanation": "Das Krankengeld wird bis zu einer Dauer von maximal 78 Wochen gezahlt."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "✅ Richtig oder falsch? Sortiere.",
+        "buckets": [
+          {
+            "id": "richtig",
+            "label": "Richtig",
+            "icon": "✅"
+          },
+          {
+            "id": "falsch",
+            "label": "Falsch",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "Danach zahlt die Krankenkasse Krankengeld.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Krankengeld gibt es höchstens 78 Wochen.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Das Krankengeld zahlt der Arbeitgeber.",
+            "bucket": "falsch"
+          },
+          {
+            "text": "Krankengeld gibt es nur 6 Wochen.",
+            "bucket": "falsch"
+          },
+          {
+            "text": "Das Krankengeld zahlt das Integrationsamt.",
+            "bucket": "falsch"
+          }
+        ],
+        "explanation": "Merke die Reihenfolge: Zuerst zahlt der Arbeitgeber bis zu 6 Wochen den Lohn. Danach zahlt die Krankenkasse Krankengeld, maximal 78 Wochen."
+      }
+    },
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "🧩 Bringe die Sätze in die richtige Reihenfolge.",
+        "steps": [
+          {
+            "text": "Man wird krank und ist nicht selbst schuld."
+          },
+          {
+            "text": "Man legt eine Arbeitsunfähigkeitsbescheinigung vor."
+          },
+          {
+            "text": "Der Arbeitgeber zahlt bis zu 6 Wochen den Lohn weiter."
+          },
+          {
+            "text": "Danach zahlt die Krankenkasse Krankengeld."
+          }
+        ],
+        "explanation": "Frag dich: Wer zahlt zuerst? Erst der Arbeitgeber, danach die Krankenkasse. Und vor dem Geld kommt die Bescheinigung."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Was gehört zusammen?",
+        "pairs": [
+          {
+            "left": {
+              "text": "Lohn bis zu 6 Wochen"
+            },
+            "right": {
+              "text": "Arbeitgeber"
+            }
+          },
+          {
+            "left": {
+              "text": "Krankengeld"
+            },
+            "right": {
+              "text": "Krankenkasse"
+            }
+          },
+          {
+            "left": {
+              "text": "Krankengeld höchstens"
+            },
+            "right": {
+              "text": "78 Wochen"
+            }
+          }
+        ],
+        "explanation": "Der Arbeitgeber zahlt bis zu 6 Wochen den Lohn weiter. Danach zahlt die Krankenkasse Krankengeld, maximal 78 Wochen."
+      }
+    }
+  ]
+}

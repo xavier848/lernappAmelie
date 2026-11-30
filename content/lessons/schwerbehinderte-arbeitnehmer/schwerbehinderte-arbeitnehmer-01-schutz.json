@@ -1,0 +1,148 @@
+{
+  "topic_slug": "schwerbehinderte-arbeitnehmer",
+  "slug": "schwerbehinderte-arbeitnehmer-01-schutz",
+  "title": "Schutz für schwerbehinderte Arbeitnehmer",
+  "sort": 1,
+  "intro": "Schwerbehinderte Arbeitnehmer haben einen besonderen Schutz.\n\nArbeitgeber mit 20 oder mehr Mitarbeitern müssen mindestens 5 Prozent schwerbehinderte Menschen einstellen. Einstellen heißt: Sie geben ihnen eine Arbeitsstelle.\n\nSchwerbehinderte Arbeitnehmer haben 5 zusätzliche Tage Urlaub. Zusätzlich heißt: Sie bekommen 5 Tage mehr.\n\nSie haben einen besonderen Kündigungsschutz. Ihrer Kündigung muss das Integrationsamt zustimmen. Zustimmen heißt: Das Integrationsamt muss Ja sagen.\n\nMERKE: Ab 20 Mitarbeitern: mindestens 5 Prozent schwerbehinderte Menschen. 5 zusätzliche Tage Urlaub. Der Kündigung muss das Integrationsamt zustimmen.",
+  "exercises": [
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "🏢 Ergänze: Arbeitgeber mit … oder mehr Mitarbeitern müssen schwerbehinderte Menschen einstellen. Tippe die Zahl.",
+        "answer": 20,
+        "hint": "Die Zahl ist 2 mal 10.",
+        "explanation": "Arbeitgeber mit 20 oder mehr Mitarbeitern müssen mindestens 5 Prozent schwerbehinderte Menschen einstellen."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "📊 Ergänze: Diese Arbeitgeber müssen mindestens … Prozent schwerbehinderte Menschen einstellen. Tippe die Zahl.",
+        "answer": 5,
+        "hint": "So viele Finger hast du an einer Hand.",
+        "explanation": "Arbeitgeber mit 20 oder mehr Mitarbeitern müssen mindestens 5 Prozent schwerbehinderte Menschen einstellen."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "🏖️ Ergänze: Schwerbehinderte Arbeitnehmer haben … zusätzliche Tage Urlaub. Tippe die Zahl.",
+        "answer": 5,
+        "hint": "Es ist die gleiche Zahl wie bei den Prozent.",
+        "explanation": "Schwerbehinderte Arbeitnehmer haben 5 zusätzliche Tage Urlaub."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📝 Wer muss der Kündigung eines schwerbehinderten Arbeitnehmers zustimmen?",
+        "options": [
+          {
+            "text": "Das Integrationsamt",
+            "correct": true
+          },
+          {
+            "text": "Die Krankenkasse"
+          },
+          {
+            "text": "Die Polizei"
+          }
+        ],
+        "explanation": "Schwerbehinderte haben einen besonderen Kündigungsschutz. Ihrer Kündigung muss das Integrationsamt zustimmen."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏢 Ein Arbeitgeber hat 20 Mitarbeiter. Was muss er tun?",
+        "options": [
+          {
+            "text": "Mindestens 5 Prozent schwerbehinderte Menschen einstellen",
+            "correct": true
+          },
+          {
+            "text": "Nichts, das gilt erst ab 100 Mitarbeitern"
+          },
+          {
+            "text": "Allen Mitarbeitern 5 Tage mehr Urlaub geben"
+          }
+        ],
+        "explanation": "Das gilt für Arbeitgeber mit 20 oder mehr Mitarbeitern. Sie müssen mindestens 5 Prozent schwerbehinderte Menschen einstellen."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "✅ Richtig oder falsch? Sortiere.",
+        "buckets": [
+          {
+            "id": "richtig",
+            "label": "Richtig",
+            "icon": "✅"
+          },
+          {
+            "id": "falsch",
+            "label": "Falsch",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "Schwerbehinderte haben 5 zusätzliche Tage Urlaub.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Der Kündigung muss das Integrationsamt zustimmen.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Schwerbehinderte haben einen besonderen Kündigungsschutz.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Schwerbehinderte haben 15 zusätzliche Tage Urlaub.",
+            "bucket": "falsch"
+          },
+          {
+            "text": "Der Kündigung muss die Krankenkasse zustimmen.",
+            "bucket": "falsch"
+          }
+        ],
+        "explanation": "Prüfe die Zahl und das Amt genau. Schwerbehinderte haben 5 zusätzliche Tage Urlaub und einen besonderen Kündigungsschutz. Zustimmen muss das Integrationsamt."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Was gehört zusammen?",
+        "pairs": [
+          {
+            "left": {
+              "text": "20 oder mehr Mitarbeiter"
+            },
+            "right": {
+              "text": "Mindestens 5 Prozent"
+            }
+          },
+          {
+            "left": {
+              "text": "Zusätzlicher Urlaub"
+            },
+            "right": {
+              "text": "5 Tage"
+            }
+          },
+          {
+            "left": {
+              "text": "Kündigung"
+            },
+            "right": {
+              "text": "Integrationsamt muss zustimmen"
+            }
+          }
+        ],
+        "explanation": "Ab 20 Mitarbeitern: mindestens 5 Prozent schwerbehinderte Menschen. Dazu 5 zusätzliche Tage Urlaub. Der Kündigung muss das Integrationsamt zustimmen."
+      }
+    }
+  ]
+}
