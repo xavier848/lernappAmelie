@@ -1,0 +1,156 @@
+{
+  "topic_slug": "bundesurlaubsgesetz",
+  "slug": "bundesurlaubsgesetz-01-urlaubstage",
+  "title": "Wie viel Urlaub?",
+  "sort": 1,
+  "intro": "Das Bundesurlaubsgesetz regelt den bezahlten Erholungsurlaub. Hier lernst du die Regeln für erwachsene Arbeitnehmer.\n\nDer Anspruch ist 4 Wochen. Anspruch heißt: Darauf hat man ein Recht.\n\nBei einer 6-Tage-Woche sind das 24 Werktage. Bei einer 5-Tage-Woche sind es 20 Werktage.\n\nWerktage sind Montag bis Samstag, außer gesetzliche Feiertage.\n\nMERKE: Bezahlter Erholungsurlaub: 4 Wochen. 6-Tage-Woche: 24 Werktage. 5-Tage-Woche: 20 Werktage. Werktage sind Montag bis Samstag, außer gesetzliche Feiertage.",
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏝️ Was regelt das Bundesurlaubsgesetz?",
+        "options": [
+          {
+            "text": "Den bezahlten Erholungsurlaub",
+            "correct": true
+          },
+          {
+            "text": "Die Pausen bei der Arbeit"
+          },
+          {
+            "text": "Den Lohn bei Krankheit"
+          }
+        ],
+        "explanation": "Das Bundesurlaubsgesetz regelt den bezahlten Erholungsurlaub."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "🗓️ Ergänze: Der Anspruch auf bezahlten Erholungsurlaub ist … Wochen. Tippe die Zahl.",
+        "answer": 4,
+        "hint": "Ein Monat hat ungefähr so viele Wochen.",
+        "explanation": "Der Anspruch auf bezahlten Erholungsurlaub ist 4 Wochen."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "📅 6-Tage-Woche: Wie viele Werktage Urlaub sind das? Tippe die Zahl.",
+        "answer": 24,
+        "hint": "4 Wochen mit je 6 Tagen.\n4 × 6 = ?",
+        "explanation": "Bei einer 6-Tage-Woche sind es 24 Werktage. 4 Wochen × 6 Tage = 24 Tage."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "📅 5-Tage-Woche: Wie viele Werktage Urlaub sind das? Tippe die Zahl.",
+        "answer": 20,
+        "hint": "4 Wochen mit je 5 Tagen.\n4 × 5 = ?",
+        "explanation": "Bei einer 5-Tage-Woche sind es 20 Werktage. 4 Wochen × 5 Tage = 20 Tage."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🗓️ Welche Tage sind Werktage?",
+        "options": [
+          {
+            "text": "Montag bis Samstag, außer gesetzliche Feiertage",
+            "correct": true
+          },
+          {
+            "text": "Montag bis Sonntag"
+          },
+          {
+            "text": "Nur Montag bis Freitag"
+          }
+        ],
+        "explanation": "Werktage sind Montag bis Samstag. Gesetzliche Feiertage zählen nicht dazu. Der Sonntag ist kein Werktag."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "📆 Werktag oder kein Werktag? Sortiere.",
+        "buckets": [
+          {
+            "id": "werktag",
+            "label": "Werktag",
+            "icon": "✅"
+          },
+          {
+            "id": "kein",
+            "label": "Kein Werktag",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "Montag",
+            "bucket": "werktag"
+          },
+          {
+            "text": "Mittwoch",
+            "bucket": "werktag"
+          },
+          {
+            "text": "Samstag",
+            "bucket": "werktag"
+          },
+          {
+            "text": "Sonntag",
+            "bucket": "kein"
+          },
+          {
+            "text": "Gesetzlicher Feiertag",
+            "bucket": "kein"
+          }
+        ],
+        "explanation": "Frag dich: Ist der Tag zwischen Montag und Samstag? Und ist er kein gesetzlicher Feiertag? Dann ist er ein Werktag."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Was gehört zusammen?",
+        "pairs": [
+          {
+            "left": {
+              "text": "Bezahlter Erholungsurlaub"
+            },
+            "right": {
+              "text": "4 Wochen"
+            }
+          },
+          {
+            "left": {
+              "text": "6-Tage-Woche"
+            },
+            "right": {
+              "text": "24 Werktage"
+            }
+          },
+          {
+            "left": {
+              "text": "5-Tage-Woche"
+            },
+            "right": {
+              "text": "20 Werktage"
+            }
+          },
+          {
+            "left": {
+              "text": "Werktage"
+            },
+            "right": {
+              "text": "Montag bis Samstag"
+            }
+          }
+        ],
+        "explanation": "4 Wochen Urlaub sind 24 Werktage bei einer 6-Tage-Woche und 20 Werktage bei einer 5-Tage-Woche. Werktage sind Montag bis Samstag, außer gesetzliche Feiertage."
+      }
+    }
+  ]
+}

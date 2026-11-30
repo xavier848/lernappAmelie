@@ -1,0 +1,154 @@
+{
+  "topic_slug": "mutterschutzgesetz",
+  "slug": "mutterschutzgesetz-01-schutzfrist-und-geld",
+  "title": "Schutzfrist und Mutterschaftsgeld",
+  "sort": 1,
+  "intro": "Das Mutterschutzgesetz schützt die werdenden Mütter. Und es schützt das ungeborene Kind.\n\nWerdende Mutter heißt: Die Frau ist schwanger. Ungeboren heißt: Das Kind ist noch im Bauch.\n\nDie Schutzfrist dauert 6 Wochen vor dem Geburtstermin und 8 Wochen nach der Geburt.\n\n6 Wochen vor dem Geburtstermin ist Arbeit freiwillig. Freiwillig heißt: Die Frau darf arbeiten, wenn sie möchte.\n\n8 Wochen nach der Geburt gilt ein Beschäftigungsverbot. Beschäftigungsverbot heißt: Die Frau darf nicht arbeiten.\n\nGeld in dieser Zeit: Mutterschaftsgeld. Es wird von der Krankenkasse und dem Arbeitgeber gezahlt.\n\nMERKE: 6 Wochen vor dem Geburtstermin: Arbeit freiwillig. 8 Wochen nach der Geburt: Beschäftigungsverbot. Das Mutterschaftsgeld zahlen die Krankenkasse und der Arbeitgeber.",
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🤰 Wen schützt das Mutterschutzgesetz?",
+        "options": [
+          {
+            "text": "Die werdende Mutter und das ungeborene Kind",
+            "correct": true
+          },
+          {
+            "text": "Nur die Mutter, nicht das Kind"
+          },
+          {
+            "text": "Nur den Arbeitgeber"
+          }
+        ],
+        "explanation": "Das Mutterschutzgesetz schützt sowohl die werdenden Mütter als auch das ungeborene Kind."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "📅 Ergänze: Vor dem Geburtstermin dauert die Schutzfrist … Wochen. Tippe die Zahl.",
+        "answer": 6,
+        "hint": "Nach der Geburt sind es 8 Wochen. Vor dem Geburtstermin sind es 2 Wochen weniger.",
+        "explanation": "Die Schutzfrist dauert 6 Wochen vor dem Geburtstermin. In dieser Zeit ist Arbeit freiwillig."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "👶 Ergänze: Nach der Geburt dauert die Schutzfrist … Wochen. Tippe die Zahl.",
+        "answer": 8,
+        "hint": "Vor dem Geburtstermin sind es 6 Wochen. Nach der Geburt sind es 2 Wochen mehr.",
+        "explanation": "Nach der Geburt dauert die Schutzfrist 8 Wochen. In dieser Zeit gilt ein Beschäftigungsverbot."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗂️ Vor oder nach der Geburt? Sortiere.",
+        "buckets": [
+          {
+            "id": "vor",
+            "label": "6 Wochen vor dem Geburtstermin",
+            "icon": "🤰"
+          },
+          {
+            "id": "nach",
+            "label": "8 Wochen nach der Geburt",
+            "icon": "👶"
+          }
+        ],
+        "items": [
+          {
+            "text": "Arbeit ist freiwillig",
+            "bucket": "vor"
+          },
+          {
+            "text": "Die Frau darf arbeiten, wenn sie möchte",
+            "bucket": "vor"
+          },
+          {
+            "text": "Beschäftigungsverbot",
+            "bucket": "nach"
+          },
+          {
+            "text": "Die Frau darf nicht arbeiten",
+            "bucket": "nach"
+          }
+        ],
+        "explanation": "Frag dich: Ist die Arbeit freiwillig oder verboten? Vor dem Geburtstermin ist Arbeit freiwillig. Nach der Geburt gilt ein Beschäftigungsverbot."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "💶 Wie heißt das Geld in der Schutzfrist?",
+        "options": [
+          {
+            "text": "Mutterschaftsgeld",
+            "correct": true
+          },
+          {
+            "text": "Krankengeld"
+          },
+          {
+            "text": "Urlaubsgeld"
+          }
+        ],
+        "explanation": "In der Schutzfrist gibt es Mutterschaftsgeld."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏥 Wer zahlt das Mutterschaftsgeld?",
+        "options": [
+          {
+            "text": "Die Krankenkasse und der Arbeitgeber",
+            "correct": true
+          },
+          {
+            "text": "Nur der Arbeitgeber"
+          },
+          {
+            "text": "Das Integrationsamt"
+          }
+        ],
+        "explanation": "Das Mutterschaftsgeld wird von der Krankenkasse und dem Arbeitgeber gezahlt. Beide zahlen."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Was gehört zusammen?",
+        "pairs": [
+          {
+            "left": {
+              "text": "6 Wochen vor dem Geburtstermin"
+            },
+            "right": {
+              "text": "Arbeit ist freiwillig"
+            }
+          },
+          {
+            "left": {
+              "text": "8 Wochen nach der Geburt"
+            },
+            "right": {
+              "text": "Beschäftigungsverbot"
+            }
+          },
+          {
+            "left": {
+              "text": "Mutterschaftsgeld"
+            },
+            "right": {
+              "text": "Krankenkasse und Arbeitgeber"
+            }
+          }
+        ],
+        "explanation": "Vor dem Geburtstermin ist Arbeit freiwillig. Nach der Geburt gilt ein Beschäftigungsverbot. Das Mutterschaftsgeld zahlen die Krankenkasse und der Arbeitgeber."
+      }
+    }
+  ]
+}

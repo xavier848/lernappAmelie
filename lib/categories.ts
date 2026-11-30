@@ -96,6 +96,26 @@ export const CATEGORIES: Category[] = [
     ],
   },
   {
+    // Mama, 2026-11-30: die 4 GGSD-Blaetter "Schutzbestimmungen fuer
+    // Arbeitnehmer im Ueberblick" als eigener Lernbereich. Bewusst NICHT
+    // bei "Arbeit & Sicherheit", damit nichts mit dem
+    // Jugendarbeitsschutzgesetz vermischt wird (andere Zahlen fuer
+    // Erwachsene). Ein Thema je Gesetz wie die Ueberschriften auf den
+    // Blaettern; so macht auch kein Thema vorzeitig Pause (Lernfluss
+    // Regel B greift erst ab 3 Lektionen am Stueck im selben Thema).
+    slug: "schutzgesetze",
+    title: "Schutzgesetze für Arbeitnehmer",
+    icon: "🛡️",
+    topicSlugs: [
+      "arbeitszeitgesetz",
+      "mutterschutzgesetz",
+      "schwerbehinderte-arbeitnehmer",
+      "bundesurlaubsgesetz",
+      "entgeltfortzahlungsgesetz",
+      "schutzgesetze-wiederholen",
+    ],
+  },
+  {
     slug: "sprachen",
     title: "Sprachen",
     icon: "🗣️",

@@ -1,0 +1,140 @@
+{
+  "topic_slug": "arbeitszeitgesetz",
+  "slug": "arbeitszeitgesetz-02-pausen-und-ruhezeit",
+  "title": "Ruhepausen und Ruhezeit",
+  "sort": 2,
+  "intro": "Das Arbeitszeitgesetz regelt auch die Pausen. Eine Ruhepause ist eine Pause während der Arbeit.\n\nBei mehr als 6 Stunden Arbeit gibt es 30 Minuten Pause. Bei mehr als 9 Stunden Arbeit gibt es 45 Minuten Pause.\n\nDie Ruhezeit ist die Zeit zwischen den Arbeitstagen. Laut Arbeitszeitgesetz sind das 11 Stunden.\n\nMERKE: Mehr als 6 Stunden Arbeit: 30 Minuten Pause. Mehr als 9 Stunden Arbeit: 45 Minuten Pause. Ruhezeit zwischen den Arbeitstagen: 11 Stunden.",
+  "exercises": [
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "☕ Ergänze: Bei mehr als 6 Stunden Arbeit gibt es … Minuten Pause. Tippe die Zahl.",
+        "answer": 30,
+        "hint": "Es ist eine halbe Stunde.",
+        "explanation": "Bei mehr als 6 Stunden Arbeit gibt es 30 Minuten Pause."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "🍽️ Ergänze: Bei mehr als 9 Stunden Arbeit gibt es … Minuten Pause. Tippe die Zahl.",
+        "answer": 45,
+        "hint": "Es ist eine Viertelstunde mehr als 30 Minuten.\n30 + 15 = ?",
+        "explanation": "Bei mehr als 9 Stunden Arbeit gibt es 45 Minuten Pause."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "⏳ Ab wann gibt es 30 Minuten Pause?",
+        "options": [
+          {
+            "text": "Bei mehr als 6 Stunden Arbeit",
+            "correct": true
+          },
+          {
+            "text": "Bei mehr als 2 Stunden Arbeit"
+          },
+          {
+            "text": "Bei mehr als 9 Stunden Arbeit"
+          }
+        ],
+        "explanation": "30 Minuten Pause gibt es bei mehr als 6 Stunden Arbeit. Bei mehr als 9 Stunden Arbeit sind es 45 Minuten."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🧮 Wie lang ist die Pause? Sortiere.",
+        "buckets": [
+          {
+            "id": "dreissig",
+            "label": "30 Minuten",
+            "icon": "☕"
+          },
+          {
+            "id": "fuenfundvierzig",
+            "label": "45 Minuten",
+            "icon": "🍽️"
+          }
+        ],
+        "items": [
+          {
+            "text": "7 Stunden Arbeit",
+            "bucket": "dreissig"
+          },
+          {
+            "text": "8 Stunden Arbeit",
+            "bucket": "dreissig"
+          },
+          {
+            "text": "10 Stunden Arbeit",
+            "bucket": "fuenfundvierzig"
+          }
+        ],
+        "explanation": "Frag dich bei jeder Karte: Sind es mehr als 9 Stunden? Dann gibt es 45 Minuten Pause. Sonst gibt es bei mehr als 6 Stunden 30 Minuten Pause."
+      }
+    },
+    {
+      "type": "number_input",
+      "data": {
+        "prompt": "🌙 Ergänze: Die Ruhezeit zwischen den Arbeitstagen ist … Stunden lang. Tippe die Zahl.",
+        "answer": 11,
+        "hint": "Die Zahl kommt direkt nach 10.",
+        "explanation": "Die Ruhezeit zwischen den Arbeitstagen ist laut Arbeitszeitgesetz 11 Stunden."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🛏️ Was ist die Ruhezeit?",
+        "options": [
+          {
+            "text": "Die Zeit zwischen den Arbeitstagen",
+            "correct": true
+          },
+          {
+            "text": "Die Pause während der Arbeit"
+          },
+          {
+            "text": "Die Zeit im Urlaub"
+          }
+        ],
+        "explanation": "Die Ruhezeit ist die Zeit zwischen den Arbeitstagen. Die Ruhepause ist die Pause während der Arbeit."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Was gehört zusammen?",
+        "pairs": [
+          {
+            "left": {
+              "text": "Mehr als 6 Stunden Arbeit"
+            },
+            "right": {
+              "text": "30 Minuten Pause"
+            }
+          },
+          {
+            "left": {
+              "text": "Mehr als 9 Stunden Arbeit"
+            },
+            "right": {
+              "text": "45 Minuten Pause"
+            }
+          },
+          {
+            "left": {
+              "text": "Ruhezeit zwischen den Arbeitstagen"
+            },
+            "right": {
+              "text": "11 Stunden"
+            }
+          }
+        ],
+        "explanation": "Mehr als 6 Stunden Arbeit: 30 Minuten Pause. Mehr als 9 Stunden Arbeit: 45 Minuten Pause. Zwischen den Arbeitstagen: 11 Stunden Ruhezeit."
+      }
+    }
+  ]
+}

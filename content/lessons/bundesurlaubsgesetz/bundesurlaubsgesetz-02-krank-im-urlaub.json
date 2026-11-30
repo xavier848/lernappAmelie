@@ -1,0 +1,143 @@
+{
+  "topic_slug": "bundesurlaubsgesetz",
+  "slug": "bundesurlaubsgesetz-02-krank-im-urlaub",
+  "title": "Krank im Urlaub",
+  "sort": 2,
+  "intro": "Was passiert, wenn man im Urlaub krank wird?\n\nWird man im Urlaub krank und hat ein ärztliches Attest, werden die Krankheitstage nicht als Urlaubstage gezählt. Ein ärztliches Attest ist eine Bescheinigung vom Arzt.\n\nDiese Urlaubstage kann man später nachholen. Nachholen heißt: Man bekommt die Urlaubstage später.\n\nMERKE: Krank im Urlaub mit ärztlichem Attest: Die Krankheitstage zählen nicht als Urlaubstage. Diese Urlaubstage kann man später nachholen.",
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🤒 Du bist im Urlaub krank und hast ein ärztliches Attest. Was passiert mit den Krankheitstagen?",
+        "options": [
+          {
+            "text": "Sie werden nicht als Urlaubstage gezählt",
+            "correct": true
+          },
+          {
+            "text": "Sie werden als Urlaubstage gezählt"
+          },
+          {
+            "text": "Der ganze Urlaub ist verloren"
+          }
+        ],
+        "explanation": "Wird man im Urlaub krank und hat ein ärztliches Attest, werden die Krankheitstage nicht als Urlaubstage gezählt."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📄 Was braucht man, wenn man im Urlaub krank wird?",
+        "options": [
+          {
+            "text": "Ein ärztliches Attest",
+            "correct": true
+          },
+          {
+            "text": "Ein Foto vom Urlaub"
+          },
+          {
+            "text": "Nichts"
+          }
+        ],
+        "explanation": "Man braucht ein ärztliches Attest. Das ist eine Bescheinigung vom Arzt."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "✅ Richtig oder falsch? Sortiere.",
+        "buckets": [
+          {
+            "id": "richtig",
+            "label": "Richtig",
+            "icon": "✅"
+          },
+          {
+            "id": "falsch",
+            "label": "Falsch",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "Mit Attest zählen die Krankheitstage nicht als Urlaubstage.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Diese Urlaubstage kann man später nachholen.",
+            "bucket": "richtig"
+          },
+          {
+            "text": "Mit Attest verliert man die Urlaubstage.",
+            "bucket": "falsch"
+          },
+          {
+            "text": "Mit Attest zählen die Krankheitstage als Urlaubstage.",
+            "bucket": "falsch"
+          }
+        ],
+        "explanation": "Mit ärztlichem Attest zählen die Krankheitstage nicht als Urlaubstage. Man verliert sie nicht. Man kann sie später nachholen."
+      }
+    },
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "🧩 Was passiert nacheinander? Bringe die Sätze in die richtige Reihenfolge.",
+        "steps": [
+          {
+            "text": "Man wird im Urlaub krank."
+          },
+          {
+            "text": "Man holt sich ein ärztliches Attest."
+          },
+          {
+            "text": "Die Krankheitstage zählen nicht als Urlaubstage."
+          },
+          {
+            "text": "Man holt die Urlaubstage später nach."
+          }
+        ],
+        "explanation": "Frag dich bei jedem Satz: Was muss vorher passiert sein? Erst kommt die Krankheit, dann das Attest. Ganz am Ende holt man die Tage nach."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "✏️ Ergänze: Wird man im Urlaub krank und hat ein ärztliches …, werden die Krankheitstage nicht als Urlaubstage gezählt.",
+        "options": [
+          {
+            "text": "Attest",
+            "correct": true
+          },
+          {
+            "text": "Krankengeld"
+          },
+          {
+            "text": "Arbeitgeber"
+          }
+        ],
+        "explanation": "Man braucht ein ärztliches Attest. Dann werden die Krankheitstage nicht als Urlaubstage gezählt."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🔁 Ergänze: Diese Urlaubstage kann man später …",
+        "options": [
+          {
+            "text": "nachholen",
+            "correct": true
+          },
+          {
+            "text": "verlieren"
+          },
+          {
+            "text": "vergessen"
+          }
+        ],
+        "explanation": "Diese Urlaubstage kann man später nachholen. Man bekommt sie also später."
+      }
+    }
+  ]
+}
