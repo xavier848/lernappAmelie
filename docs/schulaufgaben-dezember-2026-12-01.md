@@ -71,7 +71,7 @@ Das Prüfungs-Training `pruefung-wahrnehmung` hatte 19 Lektionen aus Mamas ChatG
 - Blatt „Duale und schulische Ausbildung“: „man sitzt sehr viel (nur sitzen)“ steht bei den Vorteilen, klingt aber wie ein Nachteil.
 - Neues Blatt „14 Mindestinhalte“: Die Nummern weichen von Mamas Liste ab (z. B. Probezeit dort 6, hier 11). Die App fragt keine Nummern dieses Blattes ab und bleibt bei der schon gelernten Reihenfolge.
 
-### Unterschiede zu älteren Lektionen (Entscheidung offen)
+### Unterschiede zu älteren Lektionen (entschieden: ausgeblendet)
 
 Die Oktober-Lektionen stammen aus ChatGPT-Plakaten und weichen an Stellen vom Lernheft ab, das die Lehrerin für die Schulaufgabe ausgegeben hat:
 
@@ -79,7 +79,7 @@ Die Oktober-Lektionen stammen aus ChatGPT-Plakaten und weichen an Stellen vom Le
 - **Ablauf der Wahrnehmung.** Lektion 5 lehrt andere vier Schritte (Reizaufnahme, Reizweiterleitung, Reizverarbeitung, Reaktion). Lektion 21 sagt deshalb ausdrücklich, dass für die Schulaufgabe die vier Kästen des Lernhefts gelten.
 - Kleinere Unterschiede ohne Widerspruch: „objektive Wahrnehmung“ (Lektion 7), „meist unbewusst“ (1, 8), andere Geschmacks-Beispiele (3, 4), „Schwerhörigkeit“ statt „Altersschwerhörigkeit“ (19).
 
-Vorschlag an Xavier und Mama: Lektionen 5, 13, 15, 16 und 17 bis nach der Schulaufgabe ausblenden (`published = false`, nichts wird gelöscht, Fortschritt bleibt). Umgesetzt wird das nur nach ihrer Entscheidung.
+Entscheidung am 01.12.2026 (Xavier hat sie an Claude abgegeben): Die Lektionen 5, 13, 15, 16 und 17 sind ausgeblendet (`published = false`). Eine Woche vor der Schulaufgabe soll in der App nur stehen, was zum Lernheft passt. Nichts ist gelöscht, Fortschritt und Antworten bleiben. Die Dateien bleiben im Repo; `scripts/seed.ts` lässt `published` bestehender Lektionen unverändert. Nach der Schulaufgabe kann man neu entscheiden. Wieder einblenden: `update lessons set published = true where slug in ('pruefung-wahrnehmung-05-ablauf-4-schritte', 'pruefung-wahrnehmung-13-welcher-fehler-passt', 'pruefung-wahrnehmung-15-halo-effekt-folgen', 'pruefung-wahrnehmung-16-hof-effekt-oder-logischer-fehler', 'pruefung-wahrnehmung-17-arten-logischer-fehler');`
 
 ## Offene Fragen an die Lehrerin
 
@@ -90,7 +90,7 @@ Vorschlag an Xavier und Mama: Lektionen 5, 13, 15, 16 und 17 bis nach der Schula
 ## In die App bringen
 
 1. Pull Request mergen (Bereiche, Themen, Lektions-Dateien, Tests). Ohne Daten bleibt „Ausbildung und Arbeitsvertrag“ ausgeblendet (leere Bereiche erscheinen nicht); der Bereich „Jugendarbeitsschutzgesetz“ zeigt sofort das vorhandene Thema.
-2. Danach das SQL in Supabase ausführen: 4 Themen einfügen, 4 Lektionen umhängen (UPDATE), 6 Inhalte angleichen (UPDATE), 1 Übung anhängen, 19 Lektionen mit 158 Übungen einfügen. Nichts wird gelöscht, mehrfach ausführbar. Lokal (PGlite) getestet: Vom Live-Stand (60 Themen, 899 Lektionen, 8622 Übungen) aus ist das Ergebnis in allen 64 Themen gleich dem Repo, ein zweiter Lauf ändert nichts.
+2. Danach das SQL in Supabase ausführen: 4 Themen einfügen, 4 Lektionen umhängen (UPDATE), 6 Inhalte angleichen (UPDATE), 1 Übung anhängen, 19 Lektionen mit 158 Übungen einfügen, 5 ältere Lektionen ausblenden (siehe oben). Nichts wird gelöscht, mehrfach ausführbar. Lokal (PGlite) getestet: Vom Live-Stand (60 Themen, 899 Lektionen, 8622 Übungen) aus ist das Ergebnis in allen 64 Themen gleich dem Repo plus den 5 ausgeblendeten Lektionen, ein zweiter Lauf ändert nichts.
 
 ## Geprüft
 
