@@ -89,22 +89,32 @@ export const CATEGORIES: Category[] = [
     icon: "🦺",
     topicSlugs: [
       "arbeitssicherheit",
-      "jugendarbeitsschutz",
       "abfall-nachhaltigkeit",
       "arbeitsorganisation",
       "kommunikation-beruf",
     ],
   },
+  // Politik und Gesellschaft (Mama, 2026-12-01): der Stoff der Schulaufgabe
+  // am 15.12. in drei Bereichen, genau wie Mama sie nennt. Bereich 1 und 2
+  // bleiben strikt getrennt, damit Amelie die Regeln fuer Jugendliche und
+  // Erwachsene nicht verwechselt. Lange Woerter tragen weiche Trennstriche,
+  // sonst laufen sie auf dem Handy ueber den Kartenrand.
+  {
+    slug: "jugendarbeitsschutzgesetz",
+    title: "Jugend­arbeits­schutz­gesetz",
+    icon: "⚖️",
+    topicSlugs: ["jugendarbeitsschutz"],
+  },
   {
     // Mama, 2026-11-30: die 4 GGSD-Blaetter "Schutzbestimmungen fuer
     // Arbeitnehmer im Ueberblick" als eigener Lernbereich. Bewusst NICHT
-    // bei "Arbeit & Sicherheit", damit nichts mit dem
-    // Jugendarbeitsschutzgesetz vermischt wird (andere Zahlen fuer
-    // Erwachsene). Ein Thema je Gesetz wie die Ueberschriften auf den
-    // Blaettern; so macht auch kein Thema vorzeitig Pause (Lernfluss
-    // Regel B greift erst ab 3 Lektionen am Stueck im selben Thema).
+    // beim Jugendarbeitsschutzgesetz (andere Zahlen fuer Erwachsene).
+    // Ein Thema je Gesetz wie die Ueberschriften auf den Blaettern; so
+    // macht auch kein Thema vorzeitig Pause (Lernfluss Regel B greift erst
+    // ab 3 Lektionen am Stueck im selben Thema). Titel seit 2026-12-01 mit
+    // Mamas Worten.
     slug: "schutzgesetze",
-    title: "Schutzgesetze für Arbeitnehmer",
+    title: "Arbeits­schutz­gesetze für Erwachsene",
     icon: "🛡️",
     topicSlugs: [
       "arbeitszeitgesetz",
@@ -113,6 +123,21 @@ export const CATEGORIES: Category[] = [
       "bundesurlaubsgesetz",
       "entgeltfortzahlungsgesetz",
       "schutzgesetze-wiederholen",
+    ],
+  },
+  {
+    // Gruende fuer eine Ausbildung, freie Berufswahl, duale und schulische
+    // Ausbildung, Mindestinhalte und Pflichten im Arbeitsvertrag. Die vier
+    // Arbeitsvertrag-Lektionen lagen bis 2026-12-01 im Thema
+    // Jugendarbeitsschutz. Hoechstens 3 Lektionen je Thema (Regel B).
+    slug: "ausbildung-arbeitsvertrag",
+    title: "Ausbildung und Arbeits­vertrag",
+    icon: "💼",
+    topicSlugs: [
+      "ausbildung",
+      "arbeitsvertrag",
+      "arbeitsvertrag-ueben",
+      "pflichten-arbeitsvertrag",
     ],
   },
   {

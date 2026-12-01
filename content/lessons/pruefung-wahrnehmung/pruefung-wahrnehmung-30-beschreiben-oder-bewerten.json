@@ -1,0 +1,259 @@
+{
+  "topic_slug": "pruefung-wahrnehmung",
+  "slug": "pruefung-wahrnehmung-30-beschreiben-oder-bewerten",
+  "title": "Beobachten, beschreiben, bewerten",
+  "sort": 30,
+  "intro": "Im Lernheft unterscheidest du drei Schritte: beobachten, beschreiben und bewerten. Bewerten heißt hier auch: interpretieren.\n\nInterpretieren heißt: deuten, was etwas bedeutet.\n\nDu übst das mit Fotos von Personen. Es gibt zwei Spalten.\n\nIn der Spalte „Beobachten/Beschreiben“ bestimmst du Gesichtsausdruck, Mimik, Gestik und Körperhaltung. In der Spalte „Interpretieren“ fragst du: Welches Gefühl wird ausgedrückt?\n\nMimik ist der Ausdruck im Gesicht. Gestik heißt: Bewegungen mit Händen und Armen.\n\nBeispiel aus dem Lernheft: das Foto von einem älteren Mann.\n\nBeschreibung: über 50 Jahre, Mann. Interpretation: alt.\n\nBeschreibung: Blick in die Ferne, Kinn auf die Hand gestützt, Zeigefinger ausgestreckt Richtung Auge, rechte Hand. Interpretation: nachdenklich, Langeweile, konzentriert.\n\nBeschreibung: Anzug, weißes Hemd, Krawatte. Interpretation: chic, wichtig, Politiker, reich, festlich, Banker, Manager.\n\nBeschreibung: glasige Augen, Mundwinkel hängend, Mund geschlossen, Stirn mit Falten. Interpretation: traurig?\n\nBeschreibung: weiße Haare, nach hinten gekämmt, mit Pflegemittel wie Gel oder Spray befestigt, Kurzhaarfrisur. Interpretation: gepflegt.\n\nZu einer Beschreibung passen oft mehrere Interpretationen.\n\nAuch ein Fragebogen trennt beides. Die Frage „Mit welcher Hand …?“ fragt ab, was du siehst.\n\nDas ist die Beobachtung. Ins Feld „Interpretation“ kommt die Bewertung.\n\nMERKE: Erst beobachten und beschreiben, was du siehst. Dann bewerten, also interpretieren: Welches Gefühl wird ausgedrückt? Beschreibung und Bewertung hältst du getrennt.",
+  "exercises": [
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "🪜 Im Lernheft unterscheidest du drei Schritte. Bring sie in die richtige Reihenfolge.",
+        "steps": [
+          {
+            "text": "Beobachten"
+          },
+          {
+            "text": "Beschreiben: Gesichtsausdruck, Mimik, Gestik und Körperhaltung"
+          },
+          {
+            "text": "Bewerten: Welches Gefühl wird ausgedrückt?"
+          }
+        ],
+        "explanation": "Frag dich: Was musst du tun, bevor du etwas aufschreiben kannst? Und kannst du ein Gefühl deuten, bevor du beschrieben hast, was du siehst? Die Bewertung baut auf der Beschreibung auf."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🔤 Im Lernheft steht „Bewerten/Interpretieren“. Was machst du beim Interpretieren?",
+        "options": [
+          {
+            "text": "Ich deute, welches Gefühl ausgedrückt wird.",
+            "correct": true
+          },
+          {
+            "text": "Ich bestimme Mimik, Gestik und Körperhaltung."
+          },
+          {
+            "text": "Ich schreibe genau auf, was ich sehe."
+          }
+        ],
+        "explanation": "Interpretieren heißt: deuten, was etwas bedeutet. Die Spalte „Interpretieren“ fragt: Welches Gefühl wird ausgedrückt? Mimik, Gestik und Körperhaltung bestimmst du in der Spalte „Beobachten/Beschreiben“."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗂️ Im Lernheft geht es um das Foto eines älteren Mannes. Was ist Beschreibung, was ist Interpretation? Sortiere (Teil 1).",
+        "buckets": [
+          {
+            "id": "beschreiben",
+            "label": "Beobachten/Beschreiben",
+            "icon": "👀"
+          },
+          {
+            "id": "interpretieren",
+            "label": "Interpretieren",
+            "icon": "💭"
+          }
+        ],
+        "items": [
+          {
+            "text": "Blick in die Ferne",
+            "bucket": "beschreiben"
+          },
+          {
+            "text": "nachdenklich",
+            "bucket": "interpretieren"
+          },
+          {
+            "text": "Kinn auf die Hand gestützt",
+            "bucket": "beschreiben"
+          },
+          {
+            "text": "chic",
+            "bucket": "interpretieren"
+          },
+          {
+            "text": "Anzug, weißes Hemd, Krawatte",
+            "bucket": "beschreiben"
+          },
+          {
+            "text": "reich",
+            "bucket": "interpretieren"
+          },
+          {
+            "text": "weiße Haare, nach hinten gekämmt",
+            "bucket": "beschreiben"
+          },
+          {
+            "text": "gepflegt",
+            "bucket": "interpretieren"
+          }
+        ],
+        "explanation": "Frag dich: Kann jeder das auf dem Foto genau so sehen? Dann ist es eine Beschreibung. Ist es ein Gefühl oder eine Meinung über den Mann? Dann ist es eine Interpretation."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗂️ Im Lernheft geht es um das Foto eines älteren Mannes. Beschreibung oder Interpretation? Sortiere (Teil 2).",
+        "buckets": [
+          {
+            "id": "beschreiben",
+            "label": "Beobachten/Beschreiben",
+            "icon": "👀"
+          },
+          {
+            "id": "interpretieren",
+            "label": "Interpretieren",
+            "icon": "💭"
+          }
+        ],
+        "items": [
+          {
+            "text": "alt",
+            "bucket": "interpretieren"
+          },
+          {
+            "text": "über 50 Jahre, Mann",
+            "bucket": "beschreiben"
+          },
+          {
+            "text": "glasige Augen",
+            "bucket": "beschreiben"
+          },
+          {
+            "text": "traurig?",
+            "bucket": "interpretieren"
+          },
+          {
+            "text": "Mundwinkel hängend",
+            "bucket": "beschreiben"
+          },
+          {
+            "text": "Politiker",
+            "bucket": "interpretieren"
+          },
+          {
+            "text": "Zeigefinger ausgestreckt Richtung Auge",
+            "bucket": "beschreiben"
+          },
+          {
+            "text": "Langeweile",
+            "bucket": "interpretieren"
+          }
+        ],
+        "explanation": "Frag dich: Sieht man das wirklich auf dem Foto? Oder denkt man es sich dazu? Ein Gefühl, ein vermuteter Beruf oder ein Urteil über den Mann ist eine Interpretation."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Im Lernheft steht zu jeder Beschreibung des älteren Mannes eine Interpretation. Verbinde.",
+        "pairs": [
+          {
+            "left": {
+              "text": "über 50 Jahre, Mann"
+            },
+            "right": {
+              "text": "alt"
+            }
+          },
+          {
+            "left": {
+              "text": "Blick in die Ferne, Kinn auf die Hand gestützt"
+            },
+            "right": {
+              "text": "nachdenklich, Langeweile, konzentriert"
+            }
+          },
+          {
+            "left": {
+              "text": "Anzug, weißes Hemd, Krawatte"
+            },
+            "right": {
+              "text": "chic, wichtig, Politiker, reich, festlich, Banker, Manager"
+            }
+          },
+          {
+            "left": {
+              "text": "glasige Augen, Mundwinkel hängend, Mund geschlossen"
+            },
+            "right": {
+              "text": "traurig?"
+            }
+          },
+          {
+            "left": {
+              "text": "weiße Haare, nach hinten gekämmt, mit Gel oder Spray"
+            },
+            "right": {
+              "text": "gepflegt"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Frag dich bei jeder Beschreibung: Welche Deutung entsteht daraus? Die Interpretation baut immer auf dem auf, was man sieht. Zu einer Beschreibung passen oft mehrere Interpretationen."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📝 Ein Fragebogen zu einem Film fragt: „Mit welcher Hand schreibt der Mann?“ Was fragt diese Frage ab?",
+        "options": [
+          {
+            "text": "Eine Beobachtung: was man sieht",
+            "correct": true
+          },
+          {
+            "text": "Eine Interpretation: welches Gefühl man deutet"
+          },
+          {
+            "text": "Eine Planungsfrage: wann man beobachtet"
+          }
+        ],
+        "explanation": "Frag dich: Kann jeder die Antwort sehen? Welche Hand jemand benutzt, sieht jeder. Das ist eine Beobachtung. Für die Interpretation hat der Fragebogen ein eigenes Feld."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🗒️ Unter der Frage hat der Fragebogen ein Feld „Interpretation“. Was gehört dort hinein?",
+        "options": [
+          {
+            "text": "deine Bewertung",
+            "correct": true
+          },
+          {
+            "text": "deine Beschreibung der Hand"
+          },
+          {
+            "text": "dein Plan für die Beobachtung"
+          }
+        ],
+        "explanation": "Im Lernheft steht im Feld „Interpretation“ von Hand: Bewertung. Interpretieren und bewerten meint also dasselbe. Was du siehst, fragt der Fragebogen vorher ab."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🙂 Welches Wort ist eine Interpretation?",
+        "options": [
+          {
+            "text": "traurig",
+            "correct": true
+          },
+          {
+            "text": "Mund geschlossen"
+          },
+          {
+            "text": "Stirn mit Falten"
+          }
+        ],
+        "explanation": "Traurig ist ein Gefühl. Das sieht man nicht direkt, man deutet es. Darum ist es eine Interpretation. Einen geschlossenen Mund und eine Stirn mit Falten kann jeder sehen."
+      }
+    }
+  ]
+}

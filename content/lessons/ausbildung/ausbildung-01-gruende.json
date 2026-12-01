@@ -1,0 +1,229 @@
+{
+  "topic_slug": "ausbildung",
+  "slug": "ausbildung-01-gruende",
+  "title": "Gründe für eine Ausbildung",
+  "sort": 1,
+  "intro": "Warum machen Menschen eine Ausbildung? Auf dem Blatt „Die Ausbildung“ stehen 11 Gründe.\n\nIn den 8 Kreisen stehen: Einen Beruf erlernen. Geld verdienen. Erfahrungen sammeln. Interesse am Beruf. Eine sichere Zukunft haben. Weiterbildung. Spaß haben. Abschlüsse erhalten.\n\nAn den 3 Pfeilen stehen: Stärken und Schwächen erkennen. Eine sinnvolle Beschäftigung haben. Eine Lebensaufgabe haben.\n\nSchwere Wörter: Interesse heißt: Du findest etwas spannend. Stärken sind Dinge, die du gut kannst. Schwächen sind Dinge, die du noch nicht so gut kannst. Sinnvoll heißt: Es hat einen Sinn. Eine Lebensaufgabe ist eine wichtige Aufgabe im Leben. Erhalten heißt: bekommen.\n\nMERKE: Für die Schulaufgabe sollst du vier Gründe kennen. Zum Beispiel: Einen Beruf erlernen. Geld verdienen. Erfahrungen sammeln. Eine sichere Zukunft haben.",
+  "exercises": [
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🎓 Ist das ein Grund für eine Ausbildung? Sortiere.",
+        "buckets": [
+          {
+            "id": "grund",
+            "label": "Grund für eine Ausbildung",
+            "icon": "✅"
+          },
+          {
+            "id": "nicht",
+            "label": "Passt nicht",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "Einen Beruf erlernen",
+            "bucket": "grund"
+          },
+          {
+            "text": "Geld verdienen",
+            "bucket": "grund"
+          },
+          {
+            "text": "Erfahrungen sammeln",
+            "bucket": "grund"
+          },
+          {
+            "text": "Interesse am Beruf",
+            "bucket": "grund"
+          },
+          {
+            "text": "Eine sichere Zukunft haben",
+            "bucket": "grund"
+          },
+          {
+            "text": "Den ganzen Tag schlafen",
+            "bucket": "nicht"
+          },
+          {
+            "text": "Nie mehr etwas lernen",
+            "bucket": "nicht"
+          },
+          {
+            "text": "Immer Langeweile haben",
+            "bucket": "nicht"
+          }
+        ],
+        "explanation": "Frag dich: Ist das etwas Gutes, das dir eine Ausbildung bringt? Dann ist es ein Grund vom Blatt „Die Ausbildung“. Was faul oder langweilig klingt, ist kein Grund für eine Ausbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "💶 Leon sagt: „Ich möchte für meine Arbeit bezahlt werden.“ Welcher Grund für eine Ausbildung ist das?",
+        "options": [
+          {
+            "text": "Geld verdienen",
+            "correct": true
+          },
+          {
+            "text": "Abschlüsse erhalten"
+          },
+          {
+            "text": "Eine Lebensaufgabe haben"
+          }
+        ],
+        "explanation": "Frag dich: Was möchte Leon bekommen? Er möchte Geld für seine Arbeit. Der Grund vom Blatt heißt: Geld verdienen."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "💪 Sarah sagt: „In der Ausbildung merke ich, was ich gut kann und was noch nicht.“ Welcher Grund ist das?",
+        "options": [
+          {
+            "text": "Stärken und Schwächen erkennen",
+            "correct": true
+          },
+          {
+            "text": "Eine sichere Zukunft haben"
+          },
+          {
+            "text": "Spaß haben"
+          }
+        ],
+        "explanation": "Was du gut kannst, sind deine Stärken. Was du noch nicht so gut kannst, sind deine Schwächen. Sarah merkt beides. Der Grund heißt: Stärken und Schwächen erkennen."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "✏️ Ergänze den Grund für eine Ausbildung: Abschlüsse …",
+        "options": [
+          {
+            "text": "erhalten",
+            "correct": true
+          },
+          {
+            "text": "vergessen"
+          },
+          {
+            "text": "verlieren"
+          }
+        ],
+        "explanation": "Der Grund vom Blatt heißt: Abschlüsse erhalten. Erhalten heißt: bekommen. Vergessen oder verlieren passt nicht zu einem Grund für eine Ausbildung."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "✅ Grund für eine Ausbildung oder nicht? Sortiere.",
+        "buckets": [
+          {
+            "id": "grund",
+            "label": "Grund für eine Ausbildung",
+            "icon": "✅"
+          },
+          {
+            "id": "nicht",
+            "label": "Passt nicht",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "Weiterbildung",
+            "bucket": "grund"
+          },
+          {
+            "text": "Spaß haben",
+            "bucket": "grund"
+          },
+          {
+            "text": "Abschlüsse erhalten",
+            "bucket": "grund"
+          },
+          {
+            "text": "Stärken und Schwächen erkennen",
+            "bucket": "grund"
+          },
+          {
+            "text": "Eine sinnvolle Beschäftigung haben",
+            "bucket": "grund"
+          },
+          {
+            "text": "Eine Lebensaufgabe haben",
+            "bucket": "grund"
+          },
+          {
+            "text": "Möglichst wenig tun",
+            "bucket": "nicht"
+          },
+          {
+            "text": "Keine Ziele haben",
+            "bucket": "nicht"
+          }
+        ],
+        "explanation": "Frag dich wieder: Ist das etwas Gutes, das dir eine Ausbildung bringt? Dann ist es ein Grund vom Blatt. Auch eine sinnvolle Beschäftigung und eine Lebensaufgabe sind Gründe für eine Ausbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "✏️ Ergänze den Grund für eine Ausbildung: Eine … Zukunft haben.",
+        "options": [
+          {
+            "text": "sichere",
+            "correct": true
+          },
+          {
+            "text": "kurze"
+          },
+          {
+            "text": "teure"
+          }
+        ],
+        "explanation": "Der Grund vom Blatt heißt: Eine sichere Zukunft haben. Zukunft heißt: die Zeit, die noch kommt."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📝 In der Schulaufgabe sollst du vier Gründe nennen. Welche Antwort ist ganz richtig?",
+        "options": [
+          {
+            "text": "Geld verdienen, Spaß haben, Weiterbildung, Erfahrungen sammeln",
+            "correct": true
+          },
+          {
+            "text": "Geld verdienen, lange schlafen, Weiterbildung, Erfahrungen sammeln"
+          },
+          {
+            "text": "Geld verdienen, Spaß haben, wenig tun, Erfahrungen sammeln"
+          }
+        ],
+        "explanation": "Prüfe jeden Grund einzeln: Steht er auf dem Blatt „Die Ausbildung“? Schon ein falscher Grund macht die ganze Antwort falsch."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🍀 Welcher Grund für eine Ausbildung steht auf dem Blatt?",
+        "options": [
+          {
+            "text": "Interesse am Beruf",
+            "correct": true
+          },
+          {
+            "text": "Angst vor dem Beruf"
+          },
+          {
+            "text": "Ärger im Beruf"
+          }
+        ],
+        "explanation": "Interesse am Beruf heißt: Du findest den Beruf spannend. Das ist ein Grund für eine Ausbildung. Angst und Ärger sind keine Gründe."
+      }
+    }
+  ]
+}

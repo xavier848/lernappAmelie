@@ -1,0 +1,353 @@
+{
+  "topic_slug": "ausbildung",
+  "slug": "ausbildung-03-dual-und-schulisch",
+  "title": "Duale und schulische Ausbildung",
+  "sort": 3,
+  "intro": "Das Blatt vergleicht zwei Arten von Ausbildung. Duale Ausbildung: Berufsschule und Betrieb. Schulische Ausbildung: Berufsfachschule und Praktika.\n\nDual heißt: zweifach. Du lernst an zwei Orten. Bei einem Praktikum arbeitest du eine Zeit lang in einem Betrieb mit. Praktika ist die Mehrzahl.\n\nVorteile der dualen Ausbildung: Viel praktische Erfahrung. Festes Gehalt. Man gewöhnt sich schneller an die Arbeit. Mehr Lernen durch Zuschauen und Mitmachen.\n\nNachteile der dualen Ausbildung: Weniger Freizeit. Mehr Arbeit und Berufsschule, also hohe Belastung. Weniger Geld für geleistete Arbeit. Auszubildende laufen Gefahr, ausgenutzt zu werden. Weniger Urlaub und keine Ferien.\n\nVorteile der schulischen Ausbildung: Ferien. Gesicherte Qualität der Arbeit. Immer in der gleichen Umgebung. Relativ fester Stundenplan. Oft kürzere Unterrichtstage als Arbeitstage im Betrieb, dadurch mehr Freizeit.\n\nNachteile der schulischen Ausbildung: Man bekommt kein Geld. Man hat eher Schulgeld. Weniger Praxiserfahrung. Praktika sind ohne Bezahlung.\n\nSchwere Wörter: Gehalt heißt: Geld für die Arbeit. Belastung heißt: Es ist anstrengend. Ausgenutzt werden heißt: Jemand verlangt zu viel von dir. Qualität heißt: wie gut etwas ist. Relativ heißt: ziemlich. Schulgeld heißt: Geld, das man für die Schule bezahlt. Praxis heißt: die echte Arbeit.\n\nMERKE: Lerne je zwei Vorteile und zwei Nachteile. Dual: viel praktische Erfahrung, festes Gehalt. Aber: weniger Freizeit, keine Ferien. Schulisch: Ferien, fester Stundenplan. Aber: kein Geld, weniger Praxiserfahrung.",
+  "exercises": [
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "📍 Wo lernt man? Duale oder schulische Ausbildung? Sortiere.",
+        "buckets": [
+          {
+            "id": "dual",
+            "label": "Duale Ausbildung",
+            "icon": "🏭"
+          },
+          {
+            "id": "schulisch",
+            "label": "Schulische Ausbildung",
+            "icon": "🏫"
+          }
+        ],
+        "items": [
+          {
+            "text": "Berufsschule",
+            "bucket": "dual"
+          },
+          {
+            "text": "Betrieb",
+            "bucket": "dual"
+          },
+          {
+            "text": "Berufsfachschule",
+            "bucket": "schulisch"
+          },
+          {
+            "text": "Praktika",
+            "bucket": "schulisch"
+          }
+        ],
+        "explanation": "Dual heißt: zweifach. Die duale Ausbildung hat zwei Lernorte: eine Schule und einen Betrieb. Achtung: Berufsschule und Berufsfachschule klingen ähnlich. Lies genau."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🏭 Duale Ausbildung: Vorteil oder Nachteil? Sortiere.",
+        "buckets": [
+          {
+            "id": "vorteil",
+            "label": "Vorteil",
+            "icon": "👍"
+          },
+          {
+            "id": "nachteil",
+            "label": "Nachteil",
+            "icon": "👎"
+          }
+        ],
+        "items": [
+          {
+            "text": "viel praktische Erfahrung",
+            "bucket": "vorteil"
+          },
+          {
+            "text": "festes Gehalt",
+            "bucket": "vorteil"
+          },
+          {
+            "text": "gewöhnt sich schneller an die Arbeit",
+            "bucket": "vorteil"
+          },
+          {
+            "text": "mehr Lernen durch Zuschauen und Mitmachen",
+            "bucket": "vorteil"
+          },
+          {
+            "text": "weniger Freizeit",
+            "bucket": "nachteil"
+          },
+          {
+            "text": "mehr Arbeit und Berufsschule (hohe Belastung)",
+            "bucket": "nachteil"
+          },
+          {
+            "text": "weniger Geld für geleistete Arbeit",
+            "bucket": "nachteil"
+          },
+          {
+            "text": "Auszubildende laufen Gefahr, ausgenutzt zu werden",
+            "bucket": "nachteil"
+          }
+        ],
+        "explanation": "Frag dich bei jeder Karte: Ist das gut oder schlecht für die Auszubildenden? Gut ist ein Vorteil. Schlecht ist ein Nachteil."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🏫 Schulische Ausbildung: Vorteil oder Nachteil? Sortiere.",
+        "buckets": [
+          {
+            "id": "vorteil",
+            "label": "Vorteil",
+            "icon": "👍"
+          },
+          {
+            "id": "nachteil",
+            "label": "Nachteil",
+            "icon": "👎"
+          }
+        ],
+        "items": [
+          {
+            "text": "Ferien",
+            "bucket": "vorteil"
+          },
+          {
+            "text": "gesicherte Qualität der Arbeit",
+            "bucket": "vorteil"
+          },
+          {
+            "text": "relativ fester Stundenplan",
+            "bucket": "vorteil"
+          },
+          {
+            "text": "oft kürzere Unterrichtstage, dadurch mehr Freizeit",
+            "bucket": "vorteil"
+          },
+          {
+            "text": "man bekommt kein Geld",
+            "bucket": "nachteil"
+          },
+          {
+            "text": "man hat eher Schulgeld",
+            "bucket": "nachteil"
+          },
+          {
+            "text": "weniger Praxiserfahrung",
+            "bucket": "nachteil"
+          },
+          {
+            "text": "Praktika sind ohne Bezahlung",
+            "bucket": "nachteil"
+          }
+        ],
+        "explanation": "Frag dich bei jeder Karte: Ist das gut oder schlecht für die Schülerinnen und Schüler? Gut ist ein Vorteil. Schlecht ist ein Nachteil. Qualität heißt: wie gut etwas ist. Gesichert heißt: Es ist sicher."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "👍 Diese Vorteile stehen auf dem Blatt. Zu welcher Ausbildung gehören sie? Sortiere.",
+        "buckets": [
+          {
+            "id": "dual",
+            "label": "Duale Ausbildung",
+            "icon": "🏭"
+          },
+          {
+            "id": "schulisch",
+            "label": "Schulische Ausbildung",
+            "icon": "🏫"
+          }
+        ],
+        "items": [
+          {
+            "text": "festes Gehalt",
+            "bucket": "dual"
+          },
+          {
+            "text": "viel praktische Erfahrung",
+            "bucket": "dual"
+          },
+          {
+            "text": "gewöhnt sich schneller an die Arbeit",
+            "bucket": "dual"
+          },
+          {
+            "text": "mehr Lernen durch Zuschauen und Mitmachen",
+            "bucket": "dual"
+          },
+          {
+            "text": "Ferien",
+            "bucket": "schulisch"
+          },
+          {
+            "text": "immer in der gleichen Umgebung",
+            "bucket": "schulisch"
+          },
+          {
+            "text": "relativ fester Stundenplan",
+            "bucket": "schulisch"
+          },
+          {
+            "text": "gesicherte Qualität der Arbeit",
+            "bucket": "schulisch"
+          }
+        ],
+        "explanation": "Frag dich: Passt der Vorteil zur Arbeit im Betrieb? Dann gehört er zur dualen Ausbildung. Passt er zur Schule? Dann gehört er zur schulischen Ausbildung. Merke dir: Die gesicherte Qualität der Arbeit steht bei der schulischen Ausbildung."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "👎 Diese Nachteile stehen auf dem Blatt. Zu welcher Ausbildung gehören sie? Sortiere.",
+        "buckets": [
+          {
+            "id": "dual",
+            "label": "Duale Ausbildung",
+            "icon": "🏭"
+          },
+          {
+            "id": "schulisch",
+            "label": "Schulische Ausbildung",
+            "icon": "🏫"
+          }
+        ],
+        "items": [
+          {
+            "text": "weniger Freizeit",
+            "bucket": "dual"
+          },
+          {
+            "text": "weniger Urlaub und keine Ferien",
+            "bucket": "dual"
+          },
+          {
+            "text": "mehr Arbeit und Berufsschule (hohe Belastung)",
+            "bucket": "dual"
+          },
+          {
+            "text": "Auszubildende laufen Gefahr, ausgenutzt zu werden",
+            "bucket": "dual"
+          },
+          {
+            "text": "man bekommt kein Geld",
+            "bucket": "schulisch"
+          },
+          {
+            "text": "man hat eher Schulgeld",
+            "bucket": "schulisch"
+          },
+          {
+            "text": "weniger Praxiserfahrung",
+            "bucket": "schulisch"
+          },
+          {
+            "text": "Praktika sind ohne Bezahlung",
+            "bucket": "schulisch"
+          }
+        ],
+        "explanation": "Frag dich: Kommt der Nachteil von der vielen Arbeit im Betrieb? Dann gehört er zur dualen Ausbildung. Kommt er daher, dass man in der Schule lernt und kein Geld verdient? Dann gehört er zur schulischen Ausbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "💶 Welcher Vorteil der dualen Ausbildung hat mit Geld zu tun?",
+        "options": [
+          {
+            "text": "festes Gehalt",
+            "correct": true
+          },
+          {
+            "text": "man hat eher Schulgeld"
+          },
+          {
+            "text": "Praktika sind ohne Bezahlung"
+          }
+        ],
+        "explanation": "In der dualen Ausbildung gibt es ein festes Gehalt. Das ist ein Vorteil. Schulgeld und Praktika ohne Bezahlung sind Nachteile der schulischen Ausbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🧑‍🍳 Leon macht eine duale Ausbildung. Was ist laut Blatt ein Nachteil für ihn?",
+        "options": [
+          {
+            "text": "weniger Urlaub und keine Ferien",
+            "correct": true
+          },
+          {
+            "text": "man hat eher Schulgeld"
+          },
+          {
+            "text": "weniger Praxiserfahrung"
+          }
+        ],
+        "explanation": "Frag dich: Gehört der Nachteil zur dualen Ausbildung? Weniger Urlaub und keine Ferien gehören dazu. Schulgeld und weniger Praxiserfahrung sind Nachteile der schulischen Ausbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "⏰ Warum hat man in der schulischen Ausbildung oft mehr Freizeit?",
+        "options": [
+          {
+            "text": "Die Unterrichtstage sind oft kürzer als Arbeitstage",
+            "correct": true
+          },
+          {
+            "text": "Die Praktika sind ohne Bezahlung"
+          },
+          {
+            "text": "Man lernt mehr durch Zuschauen und Mitmachen"
+          }
+        ],
+        "explanation": "Auf dem Blatt steht: oft kürzere Unterrichtstage als Arbeitstage im Betrieb, dadurch mehr Freizeit. Das ist ein Vorteil der schulischen Ausbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📝 Nenne zwei Nachteile der schulischen Ausbildung. Welche Antwort ist richtig?",
+        "options": [
+          {
+            "text": "kein Geld und weniger Praxiserfahrung",
+            "correct": true
+          },
+          {
+            "text": "weniger Freizeit und hohe Belastung"
+          },
+          {
+            "text": "Ferien und fester Stundenplan"
+          }
+        ],
+        "explanation": "Frag dich bei jedem Punkt: Gehört er zur schulischen Ausbildung? Und ist er schlecht? Weniger Freizeit und hohe Belastung gehören zur dualen Ausbildung. Ferien und ein fester Stundenplan sind Vorteile."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🍀 Was ist ein Vorteil der schulischen Ausbildung?",
+        "options": [
+          {
+            "text": "Man hat Ferien",
+            "correct": true
+          },
+          {
+            "text": "Man bekommt kein Geld"
+          },
+          {
+            "text": "Praktika sind ohne Bezahlung"
+          }
+        ],
+        "explanation": "Ferien sind ein Vorteil der schulischen Ausbildung. Kein Geld und Praktika ohne Bezahlung sind Nachteile."
+      }
+    }
+  ]
+}

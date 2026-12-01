@@ -1,0 +1,255 @@
+{
+  "topic_slug": "pflichten-arbeitsvertrag",
+  "slug": "pflichten-arbeitsvertrag-03-fallbeispiele",
+  "title": "Welche Pflicht wurde verletzt?",
+  "sort": 3,
+  "intro": "Auf dem Blatt stehen vier Fälle. Die Frage ist: Gegen welche Pflichten haben Arbeitgeber und Arbeitnehmer verstoßen? Verstoßen heißt: eine Pflicht nicht einhalten. Man sagt auch: eine Pflicht verletzen.\n\nSo gehst du vor. Erstens: Wer hat etwas falsch gemacht, der Arbeitgeber oder der Arbeitnehmer? Zweitens: Welche Pflicht dieser Person passt?\n\nFelix spielt jeden Tag mit dem Handy bei der Arbeit, kommt oft zu spät und fehlt auch gerne unentschuldigt. Felix ist Arbeitnehmer. Lösung: Arbeitspflicht.\n\nChefin Eva lässt ihre Mitarbeiter gerne schon einmal 12 Stunden am Tag arbeiten, Pausen gibt es kaum. Eva ist Arbeitgeberin. Lösung: Fürsorgepflicht.\n\nChef Moritz hat momentan keine Aufträge in der Firma. Deshalb schickt er seine Mitarbeiter unbezahlt heim oder lässt sie eine Wohnung putzen. Moritz ist Arbeitgeber. Lösung: Beschäftigungspflicht.\n\nAntonia hat ein teures Firmenhandy von ihrem Chef bekommen. Das wirft sie in die Tasche, woraufhin es vom Schlüssel zerkratzt wurde. Antonia ist Arbeitnehmerin. Lösung: Sorgfaltspflicht.\n\nSchwere Wörter: Unentschuldigt heißt: ohne Entschuldigung. Aufträge sind bestellte Arbeiten. Woraufhin heißt: und dann.\n\nMERKE: Felix: Arbeitspflicht. Chefin Eva: Fürsorgepflicht. Chef Moritz: Beschäftigungspflicht. Antonia: Sorgfaltspflicht.",
+  "exercises": [
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "👥 Wessen Pflicht ist das? Sortiere.",
+        "buckets": [
+          {
+            "id": "ag",
+            "label": "Arbeitgeber",
+            "icon": "🏢"
+          },
+          {
+            "id": "an",
+            "label": "Arbeitnehmer",
+            "icon": "🧑‍🔧"
+          }
+        ],
+        "items": [
+          {
+            "text": "Vergütungspflicht",
+            "bucket": "ag"
+          },
+          {
+            "text": "Beschäftigungspflicht",
+            "bucket": "ag"
+          },
+          {
+            "text": "Fürsorgepflicht",
+            "bucket": "ag"
+          },
+          {
+            "text": "Zeugnispflicht",
+            "bucket": "ag"
+          },
+          {
+            "text": "Arbeitspflicht",
+            "bucket": "an"
+          },
+          {
+            "text": "Gehorsamspflicht",
+            "bucket": "an"
+          },
+          {
+            "text": "Sorgfaltspflicht",
+            "bucket": "an"
+          },
+          {
+            "text": "Schweigepflicht",
+            "bucket": "an"
+          }
+        ],
+        "explanation": "Frag dich bei jeder Pflicht: Wer muss das tun? Der Arbeitgeber ist der Chef. Er bezahlt, gibt die Arbeit und kümmert sich um seine Mitarbeiter. Der Arbeitnehmer macht die Arbeit."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "⚖️ Wer hat gegen eine Pflicht verstoßen? Sortiere.",
+        "buckets": [
+          {
+            "id": "ag",
+            "label": "Arbeitgeber",
+            "icon": "🏢"
+          },
+          {
+            "id": "an",
+            "label": "Arbeitnehmer",
+            "icon": "🧑‍🔧"
+          }
+        ],
+        "items": [
+          {
+            "text": "Felix kommt oft zu spät.",
+            "bucket": "an"
+          },
+          {
+            "text": "Chefin Eva lässt 12 Stunden am Tag arbeiten.",
+            "bucket": "ag"
+          },
+          {
+            "text": "Chef Moritz lässt seine Mitarbeiter eine Wohnung putzen.",
+            "bucket": "ag"
+          },
+          {
+            "text": "Antonia wirft das Firmenhandy in die Tasche.",
+            "bucket": "an"
+          }
+        ],
+        "explanation": "Frag dich: Ist die Person der Chef oder die Chefin? Dann hat der Arbeitgeber verstoßen. Arbeitet die Person für einen Chef? Dann hat der Arbeitnehmer verstoßen."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📱 Felix spielt jeden Tag mit dem Handy bei der Arbeit, kommt oft zu spät und fehlt auch gerne unentschuldigt. Gegen welche Pflicht hat Felix verstoßen?",
+        "options": [
+          {
+            "text": "Arbeitspflicht",
+            "correct": true
+          },
+          {
+            "text": "Schweigepflicht"
+          },
+          {
+            "text": "Wettbewerbsverbot"
+          }
+        ],
+        "explanation": "Felix ist Arbeitnehmer. Er spielt bei der Arbeit, kommt zu spät und fehlt. So erbringt er die vereinbarte Arbeitsleistung nicht. Das ist ein Verstoß gegen die Arbeitspflicht."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "⏱️ Chefin Eva lässt ihre Mitarbeiter gerne schon einmal 12 Stunden am Tag arbeiten, Pausen gibt es kaum. Gegen welche Pflicht hat Chefin Eva verstoßen?",
+        "options": [
+          {
+            "text": "Fürsorgepflicht",
+            "correct": true
+          },
+          {
+            "text": "Zeugnispflicht"
+          },
+          {
+            "text": "Wettbewerbsverbot"
+          }
+        ],
+        "explanation": "Chefin Eva ist Arbeitgeberin. Sie lässt sehr lange arbeiten, mit kaum Pausen. So schützt sie ihre Mitarbeiter nicht. Fürsorgepflicht heißt: Die gesetzlichen Bestimmungen zum Arbeitsschutz sind einzuhalten."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🧹 Chef Moritz hat momentan keine Aufträge in der Firma. Deshalb schickt er seine Mitarbeiter unbezahlt heim oder lässt sie eine Wohnung putzen. Gegen welche Pflicht hat Chef Moritz verstoßen?",
+        "options": [
+          {
+            "text": "Beschäftigungspflicht",
+            "correct": true
+          },
+          {
+            "text": "Zeugnispflicht"
+          },
+          {
+            "text": "Schweigepflicht"
+          }
+        ],
+        "explanation": "Chef Moritz ist Arbeitgeber. Er schickt seine Mitarbeiter heim oder gibt ihnen eine Arbeit, die nicht vereinbart ist. Beschäftigungspflicht heißt: Der Arbeitnehmer muss mit den vertraglich vereinbarten Aufgaben beschäftigt werden."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🔑 Antonia hat ein teures Firmenhandy von ihrem Chef bekommen. Das wirft sie in die Tasche, woraufhin es vom Schlüssel zerkratzt wurde. Gegen welche Pflicht hat Antonia verstoßen?",
+        "options": [
+          {
+            "text": "Sorgfaltspflicht",
+            "correct": true
+          },
+          {
+            "text": "Wettbewerbsverbot"
+          },
+          {
+            "text": "Zeugnispflicht"
+          }
+        ],
+        "explanation": "Antonia ist Arbeitnehmerin. Das Firmenhandy ist ein Arbeitsgerät. Sie geht nicht sorgfältig damit um. Sorgfaltspflicht heißt: Mit Arbeitsgeräten muss sorgfältig umgegangen werden."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Welche Pflicht wurde verletzt? Verbinde.",
+        "pairs": [
+          {
+            "left": {
+              "text": "Felix: Handy, zu spät, fehlt unentschuldigt"
+            },
+            "right": {
+              "text": "Arbeitspflicht"
+            }
+          },
+          {
+            "left": {
+              "text": "Chefin Eva: 12 Stunden am Tag, kaum Pausen"
+            },
+            "right": {
+              "text": "Fürsorgepflicht"
+            }
+          },
+          {
+            "left": {
+              "text": "Chef Moritz: Mitarbeiter heim oder Wohnung putzen"
+            },
+            "right": {
+              "text": "Beschäftigungspflicht"
+            }
+          },
+          {
+            "left": {
+              "text": "Antonia: Firmenhandy zerkratzt"
+            },
+            "right": {
+              "text": "Sorgfaltspflicht"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Frag dich zuerst: Arbeitgeber oder Arbeitnehmer? Dann: Was ist schiefgelaufen? Arbeit nicht gemacht, Mitarbeiter nicht geschützt, keine vereinbarte Arbeit gegeben oder nicht vorsichtig gewesen?"
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🤫 Eine Mitarbeiterin erzählt ihren Freunden Betriebsgeheimnisse aus ihrer Firma. Gegen welche Pflicht hat sie verstoßen?",
+        "options": [
+          {
+            "text": "Schweigepflicht",
+            "correct": true
+          },
+          {
+            "text": "Arbeitspflicht"
+          },
+          {
+            "text": "Beschäftigungspflicht"
+          }
+        ],
+        "explanation": "Die Mitarbeiterin ist Arbeitnehmerin. Schweigepflicht heißt: Der Arbeitnehmer muss Betriebsgeheimnisse und den Datenschutz wahren. Auf dem Blatt heißt sie auch Verschwiegenheitspflicht."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🍀 Wer muss sich an das Wettbewerbsverbot halten?",
+        "options": [
+          {
+            "text": "Der Arbeitnehmer",
+            "correct": true
+          },
+          {
+            "text": "Der Arbeitgeber"
+          },
+          {
+            "text": "Die Berufsschule"
+          }
+        ],
+        "explanation": "Das Wettbewerbsverbot ist eine Pflicht des Arbeitnehmers. Er darf dem Arbeitgeber keine Konkurrenz machen."
+      }
+    }
+  ]
+}

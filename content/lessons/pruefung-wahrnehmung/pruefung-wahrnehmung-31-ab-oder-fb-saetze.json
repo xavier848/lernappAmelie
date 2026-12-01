@@ -1,0 +1,338 @@
+{
+  "topic_slug": "pruefung-wahrnehmung",
+  "slug": "pruefung-wahrnehmung-31-ab-oder-fb-saetze",
+  "title": "Alltags- oder fachliche Beobachtung? Die Sätze",
+  "sort": 31,
+  "intro": "Im Lernheft kreuzt du bei jedem Satz an: Alltagsbeobachtung (AB) oder fachliche Beobachtung (FB)?\n\nDie fachliche Beobachtung ist eine Beschreibung. Der Satz sagt genau, was die Person tut, wie oft oder wie lange. Beispiel: „Mia benötigt für das Schälen von fünf Kartoffeln zwölf Minuten.“\n\nDie Alltagsbeobachtung ist eine Bewertung. Der Satz enthält ein wertendes Wort oder ein Urteil über die Person. Beispiel: „Mia ist langsam.“\n\nWertend heißt: Das Wort sagt, wie jemand die Person findet. Wertende Begriffe sind zum Beispiel: faul, unhöflich, chaotisch, langsam, unmotiviert, schlampig. Auch „Paul hört nie zu“ ist ein Urteil. Niemand hat gezählt.\n\nJede Person kommt im Lernheft zweimal vor. Einmal wird sie beschrieben, einmal bewertet. Die Bewertung ist eine Interpretation. Jemand deutet, was er gesehen hat.\n\nAchte nicht auf die Länge des Satzes. Achte darauf, ob eine Bewertung drinsteckt. Die Alltagsbeobachtung ist subjektiv. Das kennst du schon: Steckt eine Bewertung im Satz, ist er subjektiv.\n\nMERKE: Genaue Beschreibung mit was, wie oft, wie lange = fachliche Beobachtung. Wertendes Wort oder Urteil = Alltagsbeobachtung.",
+  "exercises": [
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗂️ Alltagsbeobachtung oder fachliche Beobachtung? Sortiere die Sätze aus dem Lernheft (Teil 1).",
+        "buckets": [
+          {
+            "id": "ab",
+            "label": "AB: Alltagsbeobachtung (Bewertung)",
+            "icon": "☕"
+          },
+          {
+            "id": "fb",
+            "label": "FB: fachliche Beobachtung (Beschreibung)",
+            "icon": "📋"
+          }
+        ],
+        "items": [
+          {
+            "text": "Leon sitzt während der Arbeitsphase mehrfach auf der Arbeitsplatte und beginnt seine Aufgabe erst nach Aufforderung.",
+            "bucket": "fb"
+          },
+          {
+            "text": "Sarah deckt den Tisch schlampig.",
+            "bucket": "ab"
+          },
+          {
+            "text": "Max unterbricht während der Besprechung viermal die Beiträge seiner Mitschüler.",
+            "bucket": "fb"
+          },
+          {
+            "text": "Tim schaut während der 20-minütigen Arbeitsphase wiederholt aus dem Fenster und arbeitet nur nach Aufforderung weiter.",
+            "bucket": "fb"
+          },
+          {
+            "text": "Paul hört nie zu.",
+            "bucket": "ab"
+          },
+          {
+            "text": "Lea begrüßt die Gäste nicht und beantwortet Fragen mit einzelnen Wörtern.",
+            "bucket": "fb"
+          }
+        ],
+        "explanation": "Frag dich bei jedem Satz: Beschreibt er genau, was die Person tut, wie oft oder wie lange? Dann ist er eine fachliche Beobachtung. Steckt ein wertendes Wort oder ein Urteil über die Person drin? Dann ist er eine Alltagsbeobachtung. Achte nicht auf die Länge."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗂️ Alltagsbeobachtung oder fachliche Beobachtung? Sortiere die Sätze aus dem Lernheft (Teil 2).",
+        "buckets": [
+          {
+            "id": "ab",
+            "label": "AB: Alltagsbeobachtung (Bewertung)",
+            "icon": "☕"
+          },
+          {
+            "id": "fb",
+            "label": "FB: fachliche Beobachtung (Beschreibung)",
+            "icon": "📋"
+          }
+        ],
+        "items": [
+          {
+            "text": "Jonas ist chaotisch.",
+            "bucket": "ab"
+          },
+          {
+            "text": "Mia benötigt für das Schälen von fünf Kartoffeln zwölf Minuten.",
+            "bucket": "fb"
+          },
+          {
+            "text": "Emma kann nicht im Team arbeiten.",
+            "bucket": "ab"
+          },
+          {
+            "text": "Sarah stellt drei Teller schräg auf den Tisch und vergisst das Besteck an zwei Plätzen.",
+            "bucket": "fb"
+          },
+          {
+            "text": "Tim ist unmotiviert.",
+            "bucket": "ab"
+          },
+          {
+            "text": "Nach Arbeitsende liegen auf Jonas’ Arbeitsplatz noch Verpackungen, Messer und Schneidebrett.",
+            "bucket": "fb"
+          }
+        ],
+        "explanation": "Frag dich bei jedem Satz: Kann man es genau so sehen, zählen oder messen? Dann ist es eine Beschreibung, also eine fachliche Beobachtung. Sagt der Satz, wie jemand die Person findet? Dann ist es eine Bewertung, also eine Alltagsbeobachtung."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗂️ Alltagsbeobachtung oder fachliche Beobachtung? Sortiere die Sätze aus dem Lernheft (Teil 3).",
+        "buckets": [
+          {
+            "id": "ab",
+            "label": "AB: Alltagsbeobachtung (Bewertung)",
+            "icon": "☕"
+          },
+          {
+            "id": "fb",
+            "label": "FB: fachliche Beobachtung (Beschreibung)",
+            "icon": "📋"
+          }
+        ],
+        "items": [
+          {
+            "text": "Max ist unhöflich.",
+            "bucket": "ab"
+          },
+          {
+            "text": "Paul fragt nach der Arbeitsanweisung dreimal nach dem nächsten Arbeitsschritt.",
+            "bucket": "fb"
+          },
+          {
+            "text": "Jana beginnt mit der Zubereitung der Speisen, ohne sich zuvor die Hände zu waschen.",
+            "bucket": "fb"
+          },
+          {
+            "text": "Leon arbeitet heute faul.",
+            "bucket": "ab"
+          },
+          {
+            "text": "Emma arbeitet während der Gruppenaufgabe allein weiter und beteiligt sich nicht am Gruppengespräch.",
+            "bucket": "fb"
+          },
+          {
+            "text": "Mia ist langsam.",
+            "bucket": "ab"
+          }
+        ],
+        "explanation": "Frag dich bei jedem Satz: Steckt ein wertendes Wort drin, zum Beispiel chaotisch oder schlampig? Dann ist es eine Alltagsbeobachtung. Beschreibt der Satz nur, was die Person tut? Dann ist es eine fachliche Beobachtung."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "👯 Gleiche Person, zwei Sätze. Welche Bewertung hat jemand aus der Beschreibung gemacht? Verbinde.",
+        "pairs": [
+          {
+            "left": {
+              "text": "Mia benötigt für das Schälen von fünf Kartoffeln zwölf Minuten."
+            },
+            "right": {
+              "text": "… ist langsam."
+            }
+          },
+          {
+            "left": {
+              "text": "Leon sitzt während der Arbeitsphase mehrfach auf der Arbeitsplatte und beginnt seine Aufgabe erst nach Aufforderung."
+            },
+            "right": {
+              "text": "… arbeitet heute faul."
+            }
+          },
+          {
+            "left": {
+              "text": "Max unterbricht während der Besprechung viermal die Beiträge seiner Mitschüler."
+            },
+            "right": {
+              "text": "… ist unhöflich."
+            }
+          },
+          {
+            "left": {
+              "text": "Sarah stellt drei Teller schräg auf den Tisch und vergisst das Besteck an zwei Plätzen."
+            },
+            "right": {
+              "text": "… deckt den Tisch schlampig."
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Frag dich: Welches Urteil könnte jemand aus diesem Verhalten ziehen? Die Beschreibung sagt, was die Person tut. Die Bewertung sagt, wie jemand die Person findet."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "👯 Gleiche Person, zwei Sätze. Welche Bewertung gehört zu welcher Beschreibung? Verbinde.",
+        "pairs": [
+          {
+            "left": {
+              "text": "Tim schaut während der 20-minütigen Arbeitsphase wiederholt aus dem Fenster und arbeitet nur nach Aufforderung weiter."
+            },
+            "right": {
+              "text": "… ist unmotiviert."
+            }
+          },
+          {
+            "left": {
+              "text": "Nach Arbeitsende liegen auf Jonas’ Arbeitsplatz noch Verpackungen, Messer und Schneidebrett."
+            },
+            "right": {
+              "text": "… ist chaotisch."
+            }
+          },
+          {
+            "left": {
+              "text": "Paul fragt nach der Arbeitsanweisung dreimal nach dem nächsten Arbeitsschritt."
+            },
+            "right": {
+              "text": "… hört nie zu."
+            }
+          },
+          {
+            "left": {
+              "text": "Emma arbeitet während der Gruppenaufgabe allein weiter und beteiligt sich nicht am Gruppengespräch."
+            },
+            "right": {
+              "text": "… kann nicht im Team arbeiten."
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Frag dich: Was hat die Person genau getan? Und welches Urteil macht jemand daraus? Die Bewertung ist eine Interpretation der Beschreibung."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🏷️ Wertendes Wort oder genaue Angabe? Sortiere die Wörter aus den Sätzen.",
+        "buckets": [
+          {
+            "id": "wertend",
+            "label": "wertendes Wort (Bewertung)",
+            "icon": "⚖️"
+          },
+          {
+            "id": "genau",
+            "label": "genaue Angabe (Beschreibung)",
+            "icon": "📏"
+          }
+        ],
+        "items": [
+          {
+            "text": "faul",
+            "bucket": "wertend"
+          },
+          {
+            "text": "viermal",
+            "bucket": "genau"
+          },
+          {
+            "text": "unhöflich",
+            "bucket": "wertend"
+          },
+          {
+            "text": "chaotisch",
+            "bucket": "wertend"
+          },
+          {
+            "text": "zwölf Minuten",
+            "bucket": "genau"
+          },
+          {
+            "text": "langsam",
+            "bucket": "wertend"
+          },
+          {
+            "text": "unmotiviert",
+            "bucket": "wertend"
+          },
+          {
+            "text": "schlampig",
+            "bucket": "wertend"
+          }
+        ],
+        "explanation": "Frag dich: Kann man das zählen oder messen? Dann ist es eine genaue Angabe. Sagt das Wort, wie jemand die Person findet? Dann ist es ein wertendes Wort."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🔍 Woran erkennst du im Lernheft eine fachliche Beobachtung?",
+        "options": [
+          {
+            "text": "Sie beschreibt genau: was, wie oft, wie lange.",
+            "correct": true
+          },
+          {
+            "text": "Sie sagt kurz, wie die Person wirklich ist."
+          },
+          {
+            "text": "Sie enthält ein Wort wie faul oder chaotisch."
+          }
+        ],
+        "explanation": "Eine fachliche Beobachtung ist eine genaue Beschreibung. Zum Beispiel: Max unterbricht viermal die Beiträge seiner Mitschüler. Ein Wort wie faul oder chaotisch ist eine Bewertung. Dann ist es eine Alltagsbeobachtung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "👂 „Paul hört nie zu.“ Was ist dieser Satz?",
+        "options": [
+          {
+            "text": "Eine Alltagsbeobachtung, denn er ist ein Urteil über Paul.",
+            "correct": true
+          },
+          {
+            "text": "Eine Alltagsbeobachtung, denn der Satz ist sehr kurz."
+          },
+          {
+            "text": "Eine fachliche Beobachtung, denn „nie“ sagt genau, wie oft."
+          }
+        ],
+        "explanation": "„Nie“ klingt nach einer Angabe, wie oft. Aber niemand hat gezählt. Es ist ein Urteil über Paul. Die Länge des Satzes ist egal. Die Beschreibung im Lernheft heißt: Paul fragt nach der Arbeitsanweisung dreimal nach dem nächsten Arbeitsschritt."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🥔 „Mia ist langsam.“ Welches Wort ist wertend?",
+        "options": [
+          {
+            "text": "langsam",
+            "correct": true
+          },
+          {
+            "text": "Mia"
+          },
+          {
+            "text": "ist"
+          }
+        ],
+        "explanation": "„Langsam“ ist ein wertendes Wort. Es sagt, wie jemand Mia findet. Die Beschreibung im Lernheft ist genau: Mia benötigt für das Schälen von fünf Kartoffeln zwölf Minuten."
+      }
+    }
+  ]
+}

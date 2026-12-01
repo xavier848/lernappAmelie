@@ -1,0 +1,288 @@
+{
+  "topic_slug": "pruefung-wahrnehmung",
+  "slug": "pruefung-wahrnehmung-23-einfluss-und-entstehung",
+  "title": "Einflüsse und wie Wahrnehmungsfehler entstehen",
+  "sort": 23,
+  "intro": "Im Lernheft steht die Frage: Welche Faktoren haben Einfluss auf unsere Wahrnehmung? Ein Faktor ist etwas, das mitwirkt.\n\nDas Lernheft nennt 4 Faktoren mit Beispielen.\n\n1. Emotionale und seelische Verfassung: Trauer oder Glück, Angst oder Mut. Verfassung heißt: wie es dir gerade geht.\n\n2. Persönliche Interessen: Bedürfnisse, Motive. Ein Motiv ist ein Grund, warum du etwas tust.\n\n3. Bisherige Erfahrungen: Neues wird aufgrund von Erfahrung bewertet. Aufgrund von heißt: wegen.\n\n4. Körperliche Verfassung: Gesundheit oder Krankheit.\n\nDie Wahrnehmungsfehler im Lernheft heißen: Primäreffekt, Sympathiefehler, logischer Fehler, Hof-Effekt oder Halo-Effekt, Tendenz zur Mitte.\n\nIm Lernheft steht ein Lückentext: Die Fehler entstehen durch eine Verknüpfung der Wahrnehmung eines Menschen – oder einer Beziehung zu einem Menschen – mit einem (Vor-)Urteil über diese Person oder Beziehung.\n\nVerknüpfung heißt: Zwei Dinge werden verbunden, wie zwei Puzzleteile. Ein Vorurteil hat man schon, bevor man den Menschen kennt.\n\nDieses Urteil ist subjektiv.\n\nEs kann der realen Wahrnehmung entsprechen. Es kann aber auch völlig danebenliegen.\n\nEntsprechen heißt: Es passt dazu. Völlig danebenliegen heißt: ganz falsch sein.\n\nMERKE: Die Fehler entstehen durch eine Verknüpfung der Wahrnehmung mit einem (Vor-)Urteil. Das Urteil ist subjektiv. Es kann entsprechen oder völlig danebenliegen.",
+  "exercises": [
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔗 Welche Beispiele stehen im Lernheft bei welchem Faktor? Verbinde.",
+        "pairs": [
+          {
+            "left": {
+              "text": "Emotionale und seelische Verfassung"
+            },
+            "right": {
+              "text": "Trauer oder Glück, Angst oder Mut"
+            }
+          },
+          {
+            "left": {
+              "text": "Persönliche Interessen"
+            },
+            "right": {
+              "text": "Bedürfnisse, Motive"
+            }
+          },
+          {
+            "left": {
+              "text": "Bisherige Erfahrungen"
+            },
+            "right": {
+              "text": "Neues wird aufgrund von Erfahrung bewertet."
+            }
+          },
+          {
+            "left": {
+              "text": "Körperliche Verfassung"
+            },
+            "right": {
+              "text": "Gesundheit oder Krankheit"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Frag dich bei jedem Beispiel: Geht es um Gefühle? Um das, was ich will und brauche? Um das, was ich früher erlebt habe? Oder um meinen Körper?"
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗂️ Zu welchem Faktor gehört das Beispiel aus dem Lernheft? Sortiere.",
+        "buckets": [
+          {
+            "id": "emo",
+            "label": "emotionale und seelische Verfassung",
+            "icon": "💗"
+          },
+          {
+            "id": "int",
+            "label": "persönliche Interessen",
+            "icon": "🎯"
+          },
+          {
+            "id": "koe",
+            "label": "körperliche Verfassung",
+            "icon": "🩺"
+          }
+        ],
+        "items": [
+          {
+            "text": "Trauer",
+            "bucket": "emo"
+          },
+          {
+            "text": "Glück",
+            "bucket": "emo"
+          },
+          {
+            "text": "Angst",
+            "bucket": "emo"
+          },
+          {
+            "text": "Mut",
+            "bucket": "emo"
+          },
+          {
+            "text": "Bedürfnisse",
+            "bucket": "int"
+          },
+          {
+            "text": "Motive",
+            "bucket": "int"
+          },
+          {
+            "text": "Gesundheit",
+            "bucket": "koe"
+          },
+          {
+            "text": "Krankheit",
+            "bucket": "koe"
+          }
+        ],
+        "explanation": "Frag dich bei jedem Wort: Ist es ein Gefühl? Ist es etwas, das ich will oder brauche? Oder geht es um meinen Körper?"
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🧩 Im Lernheft steht bei den bisherigen Erfahrungen: „Neues wird aufgrund von Erfahrung …“ Welches Wort fehlt?",
+        "options": [
+          {
+            "text": "bewertet",
+            "correct": true
+          },
+          {
+            "text": "vergessen"
+          },
+          {
+            "text": "übersehen"
+          }
+        ],
+        "explanation": "Du vergleichst Neues mit dem, was du früher erlebt hast. Danach bewertest du es. Darum steht im Lernheft: Neues wird aufgrund von Erfahrung bewertet. Aufgrund von heißt: wegen."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🗂️ Im Lernheft stehen Faktoren und Wahrnehmungsfehler. Was ist was? Sortiere.",
+        "buckets": [
+          {
+            "id": "faktor",
+            "label": "Faktor mit Einfluss auf die Wahrnehmung",
+            "icon": "🧭"
+          },
+          {
+            "id": "fehler",
+            "label": "Wahrnehmungsfehler",
+            "icon": "⚖️"
+          }
+        ],
+        "items": [
+          {
+            "text": "Bisherige Erfahrungen",
+            "bucket": "faktor"
+          },
+          {
+            "text": "Persönliche Interessen",
+            "bucket": "faktor"
+          },
+          {
+            "text": "Körperliche Verfassung",
+            "bucket": "faktor"
+          },
+          {
+            "text": "Primäreffekt",
+            "bucket": "fehler"
+          },
+          {
+            "text": "Sympathiefehler",
+            "bucket": "fehler"
+          },
+          {
+            "text": "Logischer Fehler",
+            "bucket": "fehler"
+          },
+          {
+            "text": "Hof-Effekt oder Halo-Effekt",
+            "bucket": "fehler"
+          },
+          {
+            "text": "Tendenz zur Mitte",
+            "bucket": "fehler"
+          }
+        ],
+        "explanation": "Frag dich bei jedem Begriff: Beschreibt er etwas in mir, das meine Wahrnehmung beeinflusst? Dann ist es ein Faktor. Ist es ein Fehler beim Urteil über einen Menschen? Dann ist es ein Wahrnehmungsfehler."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🧩 Lückentext aus dem Lernheft: Welches Wort gehört in welche Lücke? Verbinde.",
+        "pairs": [
+          {
+            "left": {
+              "text": "Die Fehler entstehen durch eine …"
+            },
+            "right": {
+              "text": "Verknüpfung"
+            }
+          },
+          {
+            "left": {
+              "text": "… der … eines Menschen"
+            },
+            "right": {
+              "text": "Wahrnehmung"
+            }
+          },
+          {
+            "left": {
+              "text": "… mit einem … über diese Person oder Beziehung."
+            },
+            "right": {
+              "text": "(Vor-)Urteil"
+            }
+          },
+          {
+            "left": {
+              "text": "Dieses Urteil ist subjektiv und kann daher der realen Wahrnehmung … 🙂"
+            },
+            "right": {
+              "text": "entsprechen"
+            }
+          },
+          {
+            "left": {
+              "text": "… oder … 🙁"
+            },
+            "right": {
+              "text": "völlig danebenliegen"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Lies den Lückentext im Kopf von vorne bis hinten. Frag dich: Was wird hier miteinander verbunden? Und wie heißt das Verbinden? Bei 🙂 passt das Urteil zur Wirklichkeit. Bei 🙁 ist es ganz falsch."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "❓ Wodurch entstehen laut Lernheft die Wahrnehmungsfehler?",
+        "options": [
+          {
+            "text": "durch eine Verknüpfung der Wahrnehmung mit einem (Vor-)Urteil",
+            "correct": true
+          },
+          {
+            "text": "durch eine eingeschränkte Wahrnehmung, zum Beispiel im Alter"
+          },
+          {
+            "text": "durch einen Impuls, der über die Nervenbahnen zum Kopf läuft"
+          }
+        ],
+        "explanation": "Im Lernheft steht: Die Fehler entstehen durch eine Verknüpfung der Wahrnehmung eines Menschen mit einem (Vor-)Urteil über diese Person. Eine eingeschränkte Wahrnehmung ist eine Wahrnehmungsstörung. Impuls und Nervenbahnen gehören zum Prozess der Wahrnehmung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "⚖️ Was steht im Lernheft über das (Vor-)Urteil bei Wahrnehmungsfehlern?",
+        "options": [
+          {
+            "text": "Es ist subjektiv. Es kann stimmen oder völlig danebenliegen.",
+            "correct": true
+          },
+          {
+            "text": "Es ist objektiv. Darum stimmt es immer mit der Wirklichkeit."
+          },
+          {
+            "text": "Es ist subjektiv. Darum liegt es immer völlig daneben."
+          }
+        ],
+        "explanation": "Das Urteil hängt von der Person ab, es ist subjektiv. Darum kann es der realen Wahrnehmung entsprechen. Dann stimmt es. Es kann aber auch völlig danebenliegen. Es stimmt also nicht immer, und es ist auch nicht immer falsch."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "💪 Im Lernheft stehen bei der emotionalen und seelischen Verfassung zwei Paare. Trauer oder Glück. Angst oder … Was fehlt?",
+        "options": [
+          {
+            "text": "Mut",
+            "correct": true
+          },
+          {
+            "text": "Wut"
+          },
+          {
+            "text": "Hunger"
+          }
+        ],
+        "explanation": "Im Lernheft stehen Gegenteile: Trauer oder Glück, Angst oder Mut. Wut ist zwar auch ein Gefühl, aber nicht das Gegenteil von Angst. Hunger spürst du im Körper. Er ist kein Gefühl wie Angst oder Mut."
+      }
+    }
+  ]
+}
