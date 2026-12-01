@@ -27,18 +27,41 @@ describe("groupTopicsByCategory", () => {
     expect(groups.map((g) => g.slug)).toEqual(["putzen-wohnen"]);
   });
 
-  it("Schutzgesetze fuer Arbeitnehmer sind ein eigener Bereich, getrennt vom Jugendarbeitsschutz", () => {
+  it("Politik und Gesellschaft: drei getrennte Bereiche in Mamas Reihenfolge (2026-12-01)", () => {
     const groups = groupTopicsByCategory([
+      topic("pflichten-arbeitsvertrag"),
+      topic("arbeitssicherheit"),
+      topic("entgeltfortzahlungsgesetz"),
+      topic("ausbildung"),
       topic("jugendarbeitsschutz"),
       topic("arbeitszeitgesetz"),
-      topic("entgeltfortzahlungsgesetz"),
+      topic("arbeitsvertrag"),
     ]);
-    expect(groups.map((g) => g.slug)).toEqual(["arbeit-sicherheit", "schutzgesetze"]);
-    expect(groups[0].topics.map((t) => t.slug)).toEqual(["jugendarbeitsschutz"]);
-    expect(groups[1].topics.map((t) => t.slug)).toEqual([
+    expect(groups.map((g) => g.slug)).toEqual([
+      "arbeit-sicherheit",
+      "jugendarbeitsschutzgesetz",
+      "schutzgesetze",
+      "ausbildung-arbeitsvertrag",
+    ]);
+    expect(groups[0].topics.map((t) => t.slug)).toEqual(["arbeitssicherheit"]);
+    expect(groups[1].topics.map((t) => t.slug)).toEqual(["jugendarbeitsschutz"]);
+    expect(groups[2].topics.map((t) => t.slug)).toEqual([
       "arbeitszeitgesetz",
       "entgeltfortzahlungsgesetz",
     ]);
+    expect(groups[3].topics.map((t) => t.slug)).toEqual([
+      "ausbildung",
+      "arbeitsvertrag",
+      "pflichten-arbeitsvertrag",
+    ]);
+  });
+
+  it("die drei PuG-Bereiche heissen wie in Mamas Nachricht", () => {
+    const titel = (slug: string) =>
+      CATEGORIES.find((c) => c.slug === slug)?.title.replace(/­/g, "");
+    expect(titel("jugendarbeitsschutzgesetz")).toBe("Jugendarbeitsschutzgesetz");
+    expect(titel("schutzgesetze")).toBe("Arbeitsschutzgesetze für Erwachsene");
+    expect(titel("ausbildung-arbeitsvertrag")).toBe("Ausbildung und Arbeitsvertrag");
   });
 
   it("jedes echte Thema ist genau einem Bereich zugeordnet (keine Dopplung)", () => {
