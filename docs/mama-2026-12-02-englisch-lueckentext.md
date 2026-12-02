@@ -30,6 +30,13 @@ Entscheidungen:
 - Bei Person 4 steht auf dem Blatt „is loading / unloading“. Im Bild sieht man nicht, was sie macht. Die App beschreibt die Handlung deshalb auf Deutsch, und nur eine Antwort passt.
 - B5 „___ is your best friend?“: Auf dem Blatt wurde „Where“ abgehakt, gemeint ist wohl „Who“. Die App fragt „Who“ ab und bietet „Where“ nicht als falsche Antwort an. Die Erklärung sagt, dass „Where“ auf dem Blatt auch richtig war. Ebenso bei B4 „Why/How do you like English?“.
 - „favorite“ wie auf dem Blatt (amerikanisch). Der Lernzettel sagt einmal, dass man in England „favourite“ schreibt.
+- Amerikanische Wörter vom Blatt (washer, dryer, pants, laundromat) bleiben stehen. Das britische Wort steht dabei: washing machine, tumble dryer, trousers, launderette. So steht es auch in Regel 7 in `docs/englisch-schule-2026-11-24.md`.
+
+## Geprüft
+
+- Prüfskript: 0 Fehler, 0 Hinweise. `npx tsx scripts/seed.ts --check`: 64 Themen, 922 Lektionen, 8816 Übungen.
+- Ein unabhängiger Leser hat die vier Lektionen gegen die Fotos geprüft. Er fand 13 Punkte, alle sind eingearbeitet. Einer davon war ein echter Fehler: Bei „___ is your name?“ ergab die falsche Antwort „Where“ auch eine gültige Frage.
+- vitest: Die neuen und geänderten Tests sind grün. Es schlagen dieselben 17 älteren Tests fehl wie auf `main`.
 
 ## Live bringen (erst nach Xaviers Ok)
 
