@@ -1,0 +1,264 @@
+{
+  "topic_slug": "englisch-schule",
+  "slug": "englisch-schule-12-fragen-richtig-oder-falsch",
+  "title": "Fragen: Ist die Frage richtig?",
+  "sort": 12,
+  "intro": "❓ Auf dem Blatt „Questions Practice“ übst du englische Fragen. In Teil A steht: Is the question correct? Also: Ist die Frage richtig?\n\nVier Fragen waren falsch. Du hast sie so verbessert:\n\n> Do she like football? → Does she like football?\n\n> Where you live? → Where do you live?\n\n> Likes she pizza? → Does she like pizza?\n\n> How old you are? → How old are you?\n\nBei you fragst du mit do. Bei she und he fragst du mit does. Nach does steht das Verb ohne s: Does she like pizza?\n\nBei are, is und can brauchst du kein do. Sie stehen vor der Person: Are you from Germany? Can you swim?\n\nMERKE: Zuerst das Fragewort, dann do, does, are, is oder can, dann die Person: Where do you live? How old are you?",
+  "exercises": [
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "✅ Is the question correct? Sortiere die Fragen von deinem Blatt.",
+        "tts_lang": "en-GB",
+        "buckets": [
+          {
+            "id": "correct",
+            "label": "correct",
+            "icon": "✅"
+          },
+          {
+            "id": "wrong",
+            "label": "wrong",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "Where do you live?",
+            "bucket": "correct"
+          },
+          {
+            "text": "Are you from Germany?",
+            "bucket": "correct"
+          },
+          {
+            "text": "Why is he late?",
+            "bucket": "correct"
+          },
+          {
+            "text": "Can you swim?",
+            "bucket": "correct"
+          },
+          {
+            "text": "Do she like football?",
+            "bucket": "wrong"
+          },
+          {
+            "text": "Where you live?",
+            "bucket": "wrong"
+          },
+          {
+            "text": "Likes she pizza?",
+            "bucket": "wrong"
+          },
+          {
+            "text": "How old you are?",
+            "bucket": "wrong"
+          }
+        ],
+        "explanation": "Frag dich: Steht do, does, are, is oder can vor der Person? Und passt does zu she oder he?"
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "⚽ Do she like football? ist falsch. Wie heißt die Frage richtig?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "Does she like football?",
+            "correct": true
+          },
+          {
+            "text": "Does she likes football?"
+          },
+          {
+            "text": "Do she likes football?"
+          },
+          {
+            "text": "Is she like football?"
+          }
+        ],
+        "explanation": "Bei she fragst du mit does. Das s steht schon bei does, darum bleibt like ohne s."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏠 Where you live? ist falsch. Welches Wort fehlt?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "do",
+            "correct": true
+          },
+          {
+            "text": "does"
+          },
+          {
+            "text": "are"
+          },
+          {
+            "text": "is"
+          }
+        ],
+        "explanation": "Bei you fragst du mit do: Where do you live? Does gehört zu she und he."
+      }
+    },
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "🍕 Likes she pizza? ist falsch. Baue die Frage richtig: Mag sie Pizza?",
+        "tts_lang": "en-GB",
+        "mode": "words",
+        "steps": [
+          {
+            "text": "Does"
+          },
+          {
+            "text": "she"
+          },
+          {
+            "text": "like"
+          },
+          {
+            "text": "pizza"
+          }
+        ],
+        "explanation": "Die Frage beginnt mit Does, weil es um she geht. Dann kommt die Person, dann das Verb ohne s."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🎂 How old you are? ist falsch. Wie heißt die Frage richtig?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "How old are you?",
+            "correct": true
+          },
+          {
+            "text": "How old is you?"
+          },
+          {
+            "text": "How old do you are?"
+          },
+          {
+            "text": "How are you old?"
+          }
+        ],
+        "explanation": "Bei are brauchst du kein do. Are steht vor you: How old are you?"
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏊 Can you swim? Ist die Frage richtig?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "Ja, so ist die Frage richtig.",
+            "correct": true
+          },
+          {
+            "text": "Nein, es heißt: Do you can swim?"
+          },
+          {
+            "text": "Nein, es heißt: Can you swimming?"
+          }
+        ],
+        "explanation": "Bei can brauchst du kein do. Can steht vor der Person, das Verb bleibt in der Grundform: Can you swim?"
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🧩 do oder does? Sortiere die Fragen.",
+        "tts_lang": "en-GB",
+        "buckets": [
+          {
+            "id": "do",
+            "label": "do",
+            "icon": "👉"
+          },
+          {
+            "id": "does",
+            "label": "does",
+            "icon": "👤"
+          }
+        ],
+        "items": [
+          {
+            "text": "Where ___ you live?",
+            "bucket": "do"
+          },
+          {
+            "text": "___ you play football?",
+            "bucket": "do"
+          },
+          {
+            "text": "___ you have any brothers?",
+            "bucket": "do"
+          },
+          {
+            "text": "___ she like football?",
+            "bucket": "does"
+          },
+          {
+            "text": "___ she like pizza?",
+            "bucket": "does"
+          },
+          {
+            "text": "What ___ your father do?",
+            "bucket": "does"
+          }
+        ],
+        "explanation": "Frag dich: Um wen geht es? Bei you heißt es do. Bei she, he oder einer Person wie your father heißt es does."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "👨 What does your father do? Was heißt das?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "Was arbeitet dein Vater?",
+            "correct": true
+          },
+          {
+            "text": "Was macht dein Vater gerade?"
+          },
+          {
+            "text": "Wo arbeitet dein Vater?"
+          },
+          {
+            "text": "Wie alt ist dein Vater?"
+          }
+        ],
+        "explanation": "Mit What does … do? fragst du nach dem Beruf. Was jemand gerade macht, fragst du mit der ing-Form, wie bei What are the people doing?"
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "❓ Was heißt wrong?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "falsch",
+            "correct": true
+          },
+          {
+            "text": "richtig"
+          },
+          {
+            "text": "fertig"
+          }
+        ],
+        "explanation": "Correct heißt richtig, wrong heißt falsch. Auf dem Blatt steht ein Haken für correct und ein Kreuz für wrong."
+      }
+    }
+  ]
+}
