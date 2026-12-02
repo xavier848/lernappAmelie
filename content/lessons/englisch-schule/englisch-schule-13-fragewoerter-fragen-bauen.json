@@ -1,0 +1,272 @@
+{
+  "topic_slug": "englisch-schule",
+  "slug": "englisch-schule-13-fragewoerter-fragen-bauen",
+  "title": "Fragewörter und Fragen bauen",
+  "sort": 13,
+  "intro": "🧩 Auf dem Blatt „Questions Practice“ gibt es noch drei Teile.\n\nIn Teil B fehlt das Fragewort:\n\n> Who = Wer\n\n> What = Was\n\n> Where = Wo oder Woher\n\n> When = Wann\n\n> Why = Warum\n\n> How old = Wie alt\n\nIn Teil C steht die Antwort, und du schreibst die Frage dazu:\n\n> I live in Dresden. → Where do you live?\n\nIn Teil D baust du aus Wörtern eine Frage. Be wird dabei zu am, is oder are:\n\n> from / be / where / you → Where are you from?\n\nAuf dem Blatt steht favorite. So schreibt man es in Amerika. In England schreibt man favourite.\n\nMERKE: Das Fragewort steht ganz vorne. Danach kommt is, are, can, do oder does. Dann kommt die Person oder die Sache: When is your birthday? Ohne Fragewort steht can, do, is oder are ganz vorne: Can you swim?",
+  "exercises": [
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔤 Welches Fragewort heißt was? Verbinde.",
+        "tts_lang": "en-GB",
+        "pairs": [
+          {
+            "left": {
+              "text": "Who"
+            },
+            "right": {
+              "text": "Wer"
+            }
+          },
+          {
+            "left": {
+              "text": "What"
+            },
+            "right": {
+              "text": "Was"
+            }
+          },
+          {
+            "left": {
+              "text": "Where"
+            },
+            "right": {
+              "text": "Wo"
+            }
+          },
+          {
+            "left": {
+              "text": "When"
+            },
+            "right": {
+              "text": "Wann"
+            }
+          },
+          {
+            "left": {
+              "text": "Why"
+            },
+            "right": {
+              "text": "Warum"
+            }
+          },
+          {
+            "left": {
+              "text": "How old"
+            },
+            "right": {
+              "text": "Wie alt"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Where fragt nach dem Ort, When nach der Zeit und Why nach dem Grund. Who fragt nach einer Person."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📛 Welches Fragewort fehlt? ___ is your name?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "What",
+            "correct": true
+          },
+          {
+            "text": "Who"
+          },
+          {
+            "text": "How"
+          },
+          {
+            "text": "When"
+          }
+        ],
+        "explanation": "Nach dem Namen fragst du mit What: What is your name? Auf Deutsch sagt man: Wie heißt du? Darum denken viele an How. Das ist aber falsch, und Who auch."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🤝 Welches Fragewort fehlt? ___ is your best friend?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "Who",
+            "correct": true
+          },
+          {
+            "text": "When"
+          },
+          {
+            "text": "Why"
+          }
+        ],
+        "explanation": "Who heißt wer: Who is your best friend? Wer ist dein bester Freund? Auf deinem Blatt war auch Where richtig: Wo ist dein bester Freund?"
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "💬 Welche Frage passt zur Antwort? Verbinde.",
+        "tts_lang": "en-GB",
+        "pairs": [
+          {
+            "left": {
+              "text": "I am 17 years old."
+            },
+            "right": {
+              "text": "How old are you?"
+            }
+          },
+          {
+            "left": {
+              "text": "I live in Dresden."
+            },
+            "right": {
+              "text": "Where do you live?"
+            }
+          },
+          {
+            "left": {
+              "text": "My favorite season is summer."
+            },
+            "right": {
+              "text": "What is your favorite season?"
+            }
+          },
+          {
+            "left": {
+              "text": "Yes, I can swim."
+            },
+            "right": {
+              "text": "Can you swim?"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Frag dich: Worum geht es in der Antwort? Um das Alter, den Wohnort, die Lieblingsjahreszeit oder darum, ob man etwas kann?"
+      }
+    },
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "🎂 Baue die Frage: Wann hast du Geburtstag?",
+        "tts_lang": "en-GB",
+        "mode": "words",
+        "steps": [
+          {
+            "text": "When"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "your"
+          },
+          {
+            "text": "birthday"
+          }
+        ],
+        "explanation": "Das Fragewort steht vorne. Danach kommt is, dann your birthday."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🌍 Aus from / be / where / you wird eine Frage. Welche ist richtig?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "Where are you from?",
+            "correct": true
+          },
+          {
+            "text": "Where you are from?"
+          },
+          {
+            "text": "Where do you from?"
+          },
+          {
+            "text": "From where you are?"
+          }
+        ],
+        "explanation": "Be wird bei you zu are. Are steht vor you. From kommt ans Ende."
+      }
+    },
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "👦 Baue die Frage: Hast du Brüder?",
+        "tts_lang": "en-GB",
+        "mode": "words",
+        "steps": [
+          {
+            "text": "Do"
+          },
+          {
+            "text": "you"
+          },
+          {
+            "text": "have"
+          },
+          {
+            "text": "any"
+          },
+          {
+            "text": "brothers"
+          }
+        ],
+        "explanation": "Eine Ja-Nein-Frage beginnt hier mit Do. Dann kommt die Person, dann das Verb have."
+      }
+    },
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "⭐ Baue die Frage: Was ist dein Lieblingshobby?",
+        "tts_lang": "en-GB",
+        "mode": "words",
+        "steps": [
+          {
+            "text": "What"
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "your"
+          },
+          {
+            "text": "favorite"
+          },
+          {
+            "text": "hobby"
+          }
+        ],
+        "explanation": "Vorne steht das Fragewort, dann is. Favorite steht vor dem Wort hobby."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🇬🇧 Welches Fragewort passt? ___ do you like English?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "Why",
+            "correct": true
+          },
+          {
+            "text": "Who"
+          },
+          {
+            "text": "How old"
+          }
+        ],
+        "explanation": "Why heißt warum: Warum magst du Englisch? Auf deinem Blatt war auch How richtig: Wie gefällt dir Englisch?"
+      }
+    }
+  ]
+}

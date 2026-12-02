@@ -3,10 +3,10 @@ import { kern, pruefeAntwort, richtigeAntworten } from "./vokabelpruefung";
 import { findeStapel, SAMMLUNGEN, sammlungFuerThema, sammlungSchema } from "./vokabeln";
 
 describe("Vokabel-Sammlungen", () => {
-  it("hat eine Sammlung fuer Englisch in der Schule mit 9 Stapeln", () => {
+  it("hat eine Sammlung fuer Englisch in der Schule mit 12 Stapeln", () => {
     const sammlung = sammlungFuerThema("englisch-schule");
     expect(sammlung).toBeDefined();
-    expect(sammlung!.stapel).toHaveLength(9);
+    expect(sammlung!.stapel).toHaveLength(12);
     expect(sammlung!.sprache).toBe("en-GB");
   });
 

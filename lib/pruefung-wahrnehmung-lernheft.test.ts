@@ -46,6 +46,15 @@ describe("Pruefungs-Training Wahrnehmung: Lernheft der Lehrerin", () => {
     }
   });
 
+  it("hat keinen Lueckentext zum Verbinden mehr (Mama, 01.12.: zu schwer)", () => {
+    for (const { lektion } of LEKTIONEN) {
+      for (const uebung of lektion.exercises) {
+        const frage = String(uebung.data.prompt ?? "");
+        expect(uebung.type === "match_pairs" && frage.includes("Lückentext"), lektion.slug).toBe(false);
+      }
+    }
+  });
+
   it("nennt keine echten Namen vom Blatt (Lehrerin, Zitat-Urheber)", () => {
     for (const { roh, lektion } of NEU) {
       expect(roh.includes("Engelbrecht"), lektion.slug).toBe(false);

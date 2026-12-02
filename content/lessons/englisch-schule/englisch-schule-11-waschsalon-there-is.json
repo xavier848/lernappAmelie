@@ -1,0 +1,334 @@
+{
+  "topic_slug": "englisch-schule",
+  "slug": "englisch-schule-11-waschsalon-there-is",
+  "title": "Im Waschsalon: Dinge und There is, There are",
+  "sort": 11,
+  "intro": "🔍 Auf dem Blatt „At the Laundromat“ sollst du mindestens fünf Dinge aufschreiben, die du im Bild siehst. Du hast viel mehr gefunden. Hier sind wichtige Wörter von deinem Blatt:\n\n> washing machine = die Waschmaschine\n\n> dryer = der Wäschetrockner\n\n> laundry basket = der Wäschekorb\n\n> detergent = das Waschmittel\n\n> coins = die Münzen\n\n> towel = das Handtuch\n\n> sheets = die Bettlaken\n\n> socks = die Socken\n\nDanach kommt wieder: True or false? Also: Stimmt das oder stimmt das nicht?\n\n> There are coins on the table. = Auf dem Tisch liegen Münzen. Das ist true.\n\n> The detergent bottle is white. = Die Flasche mit Waschmittel ist weiß. Das ist false, denn sie ist blau.\n\nMERKE: Ein Ding: There is a … Mehrere Dinge: There are … Bei True or false prüfst du genau: Stimmt das Ding, die Zahl, die Farbe und der Ort?",
+  "exercises": [
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🔤 Was heißt das auf Deutsch? Verbinde.",
+        "tts_lang": "en-GB",
+        "pairs": [
+          {
+            "left": {
+              "text": "washing machine"
+            },
+            "right": {
+              "text": "die Waschmaschine"
+            }
+          },
+          {
+            "left": {
+              "text": "dryer"
+            },
+            "right": {
+              "text": "der Wäschetrockner"
+            }
+          },
+          {
+            "left": {
+              "text": "laundry basket"
+            },
+            "right": {
+              "text": "der Wäschekorb"
+            }
+          },
+          {
+            "left": {
+              "text": "detergent"
+            },
+            "right": {
+              "text": "das Waschmittel"
+            }
+          },
+          {
+            "left": {
+              "text": "coins"
+            },
+            "right": {
+              "text": "die Münzen"
+            }
+          },
+          {
+            "left": {
+              "text": "towel"
+            },
+            "right": {
+              "text": "das Handtuch"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Laundry heißt Wäsche, basket heißt Korb. Dry heißt trocknen, darum trocknet der dryer die Wäsche."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🧦 Noch mehr Wörter aus dem Waschsalon: Was gehört zusammen?",
+        "tts_lang": "en-GB",
+        "pairs": [
+          {
+            "left": {
+              "text": "sheets"
+            },
+            "right": {
+              "text": "die Bettlaken"
+            }
+          },
+          {
+            "left": {
+              "text": "socks"
+            },
+            "right": {
+              "text": "die Socken"
+            }
+          },
+          {
+            "left": {
+              "text": "pants"
+            },
+            "right": {
+              "text": "die Hose"
+            }
+          },
+          {
+            "left": {
+              "text": "curtains"
+            },
+            "right": {
+              "text": "die Vorhänge"
+            }
+          },
+          {
+            "left": {
+              "text": "plants"
+            },
+            "right": {
+              "text": "die Pflanzen"
+            }
+          },
+          {
+            "left": {
+              "text": "kids"
+            },
+            "right": {
+              "text": "die Kinder"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Alle Wörter haben ein s am Ende, weil es mehrere sind. Pants ist amerikanisch. In England heißt die Hose trousers, und pants heißt dort Unterhose."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "✅ So sieht der Waschsalon aus: Auf dem Tisch liegen Münzen. Die Flasche mit Waschmittel ist blau. Es gibt zwei Wäschekörbe. Eine Frau legt Wäsche zusammen. True or false?",
+        "tts_lang": "en-GB",
+        "buckets": [
+          {
+            "id": "true",
+            "label": "True",
+            "icon": "✅"
+          },
+          {
+            "id": "false",
+            "label": "False",
+            "icon": "❌"
+          }
+        ],
+        "items": [
+          {
+            "text": "There are coins on the table.",
+            "bucket": "true"
+          },
+          {
+            "text": "There are two laundry baskets.",
+            "bucket": "true"
+          },
+          {
+            "text": "The detergent bottle is white.",
+            "bucket": "false"
+          },
+          {
+            "text": "There is a small boy folding laundry.",
+            "bucket": "false"
+          }
+        ],
+        "explanation": "Prüfe bei jedem Satz genau: Stimmt das Ding, die Zahl, die Farbe und die Person? Coins heißt Münzen, two heißt zwei, white heißt weiß und boy heißt Junge."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🧴 The detergent bottle is white. Das stimmt nicht, die Flasche ist blau. Wie sagst du es richtig?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "The detergent bottle is blue.",
+            "correct": true
+          },
+          {
+            "text": "The detergent bottle are blue."
+          },
+          {
+            "text": "The detergent bottle is white."
+          },
+          {
+            "text": "The detergent bottles is blue."
+          }
+        ],
+        "explanation": "Es ist eine Flasche, also is. Blue heißt blau, white heißt weiß."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🪙 Setze ein: There ___ coins on the table.",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "are",
+            "correct": true
+          },
+          {
+            "text": "is"
+          },
+          {
+            "text": "be"
+          },
+          {
+            "text": "am"
+          }
+        ],
+        "explanation": "Coins sind mehrere Münzen. Bei mehreren Dingen heißt es There are. Bei einem Ding heißt es There is."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🧺 There is oder There are? Sortiere.",
+        "tts_lang": "en-GB",
+        "buckets": [
+          {
+            "id": "is",
+            "label": "There is",
+            "icon": "☝️"
+          },
+          {
+            "id": "are",
+            "label": "There are",
+            "icon": "🙌"
+          }
+        ],
+        "items": [
+          {
+            "text": "a washing machine",
+            "bucket": "is"
+          },
+          {
+            "text": "a dryer",
+            "bucket": "is"
+          },
+          {
+            "text": "a laundry basket",
+            "bucket": "is"
+          },
+          {
+            "text": "a towel",
+            "bucket": "is"
+          },
+          {
+            "text": "coins",
+            "bucket": "are"
+          },
+          {
+            "text": "socks",
+            "bucket": "are"
+          },
+          {
+            "text": "two laundry baskets",
+            "bucket": "are"
+          },
+          {
+            "text": "plants",
+            "bucket": "are"
+          }
+        ],
+        "explanation": "Frag dich: Ist es ein Ding oder sind es mehrere? Ein Ding mit a: There is. Mehrere Dinge haben meist ein s am Ende: There are."
+      }
+    },
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "🧺 Baue den Satz: Es gibt zwei Wäschekörbe.",
+        "tts_lang": "en-GB",
+        "mode": "words",
+        "steps": [
+          {
+            "text": "There"
+          },
+          {
+            "text": "are"
+          },
+          {
+            "text": "two"
+          },
+          {
+            "text": "laundry"
+          },
+          {
+            "text": "baskets"
+          }
+        ],
+        "explanation": "Es sind mehrere, also There are. Dann kommt die Zahl, dann das Ding mit s am Ende."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "💬 There is a small boy folding laundry. Was heißt das?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "Ein kleiner Junge legt Wäsche zusammen.",
+            "correct": true
+          },
+          {
+            "text": "Ein kleiner Junge trägt einen Wäschekorb."
+          },
+          {
+            "text": "Eine kleine Frau legt Wäsche zusammen."
+          },
+          {
+            "text": "Ein großer Junge holt Wäsche heraus."
+          }
+        ],
+        "explanation": "Small heißt klein, boy heißt Junge, folding laundry heißt Wäsche zusammenlegen. Im Bild legt aber eine Frau die Wäsche zusammen. Darum ist der Satz auf dem Blatt false."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "❓ Was ist ein laundromat?",
+        "tts_lang": "en-GB",
+        "options": [
+          {
+            "text": "ein Waschsalon",
+            "correct": true
+          },
+          {
+            "text": "ein Kleidergeschäft"
+          },
+          {
+            "text": "eine Bücherei"
+          }
+        ],
+        "explanation": "Im laundromat waschen Leute ihre Wäsche. In England sagt man auch launderette. Auf deinem Blatt steht Landromat, da fehlt ein u."
+      }
+    }
+  ]
+}
