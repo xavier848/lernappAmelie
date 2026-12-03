@@ -142,6 +142,40 @@ const KIND_STYLES: Record<
   },
 };
 
+/**
+ * Kleine Kachel fuer die Reihe "Wiederholen & Prüfen" (drei nebeneinander,
+ * iPhone 13 mini): Icon, Titel, kurzer Text. Ganze Flaeche tappbar.
+ */
+function SchnellKachel({
+  href,
+  icon,
+  titel,
+  text,
+}: {
+  href: string;
+  icon: string;
+  titel: string;
+  text: string;
+}) {
+  return (
+    <Link
+      href={href}
+      aria-label={`${titel}: ${text}`}
+      className="flex min-h-24 flex-col items-center justify-center gap-0.5 rounded-2xl border-2 border-b-4 border-locked bg-white px-1.5 py-2.5 text-center select-none active:translate-y-0.5 active:border-b-2"
+    >
+      <span className="text-2xl" aria-hidden>
+        {icon}
+      </span>
+      <span className="text-sm leading-tight font-bold text-ink" aria-hidden>
+        {titel}
+      </span>
+      <span className="text-xs leading-tight font-semibold text-ink/70" aria-hidden>
+        {text}
+      </span>
+    </Link>
+  );
+}
+
 /** Eine kompakte Vorschlags-Karte: ganze Flaeche tappbar, fuehrt zur Lektion. */
 function SuggestionCard({ suggestion }: { suggestion: Suggestion }) {
   const style = KIND_STYLES[suggestion.kind];
@@ -214,16 +248,16 @@ function PruefungsKarte({
     <Link
       href="/pruefungstraining"
       aria-label={`Prüfungs-Training: ${titel}. ${geschafft} von ${lektionen.length} Lektionen geschafft. Immer frei.`}
-      className="mt-4 flex min-h-20 w-full items-center gap-3 rounded-2xl border-2 border-b-4 border-primary bg-primary-light p-3 select-none active:translate-y-0.5 active:border-b-2"
+      className="mt-3 flex min-h-16 w-full items-center gap-3 rounded-2xl border-2 border-b-4 border-primary bg-primary-light px-3 py-2.5 select-none active:translate-y-0.5 active:border-b-2"
     >
-      <span className="text-4xl" aria-hidden>
+      <span className="text-3xl" aria-hidden>
         🎯
       </span>
       <span className="flex min-w-0 flex-1 flex-col text-left">
         <span className="text-lg font-extrabold text-ink">
           Prüfungs-Training
         </span>
-        <span className="text-sm font-semibold text-ink/80">{titel}</span>
+        <span className="truncate text-sm font-semibold text-ink/80">{titel}</span>
         <span className="text-sm font-semibold text-primary-dark">
           {geschafft} von {lektionen.length} Lektionen · immer frei
         </span>
@@ -243,7 +277,7 @@ function PruefungsKarte({
 function LernflussKarte({ stand }: { stand: Lernstand }) {
   if (!stand.wiederholungFaellig) {
     return (
-      <p className="mt-4 flex min-h-12 items-center gap-2 rounded-2xl border-2 border-locked bg-white px-4 py-2 text-sm font-semibold text-ink/70">
+      <p className="mt-3 flex min-h-10 items-center gap-2 rounded-2xl border-2 border-locked bg-white px-3 py-1.5 text-sm leading-snug font-semibold text-ink/70">
         <span aria-hidden>🎯</span>
         {naechsterSchrittText(stand)}
       </p>
@@ -437,7 +471,7 @@ export default function StartPage() {
             Sind Wiederholungen faellig, faellt der Abschnitt weg - die
             Wiederholungs-Karte oben ist dann der einzige Weg. */}
         {!wiederholungFaellig && (
-          <section aria-label="Für dich heute" className="pt-6">
+          <section aria-label="Für dich heute" className="pt-5">
             <h2 className="mb-2 text-lg font-extrabold text-ink">
               Für dich heute <span aria-hidden>✨</span>
             </h2>
@@ -459,71 +493,53 @@ export default function StartPage() {
           </section>
         )}
 
-        {/* Wiederholen & Pruefen: Spaced Repetition + Probe-Pruefung. Erst
-            sichtbar, wenn Amelie schon mindestens eine Lektion gemacht hat. */}
-        {state.progress.length > 0 && (
-          <section aria-label="Wiederholen und Prüfen" className="pt-8">
-            <h2 className="mb-3 text-lg font-extrabold text-ink">
-              Wiederholen &amp; Prüfen
-            </h2>
-            <div className="grid grid-cols-2 gap-3">
-              <Link
-                href="/faellig"
-                className="flex min-h-24 flex-col items-center justify-center gap-1 rounded-2xl border-2 border-b-4 border-locked bg-white p-3 text-center select-none active:translate-y-0.5 active:border-b-2"
-              >
-                <span className="text-3xl" aria-hidden>
-                  🧠
-                </span>
-                <span className="text-sm font-bold text-ink">Wiederholen</span>
-                <span className="text-sm font-semibold text-ink/70">
-                  {state.dueCount > 0
-                    ? `${state.dueCount} ${state.dueCount === 1 ? "Übung" : "Übungen"} dran`
-                    : "nichts fällig 👍"}
-                </span>
-              </Link>
-              <Link
-                href="/pruefung"
-                className="flex min-h-24 flex-col items-center justify-center gap-1 rounded-2xl border-2 border-b-4 border-locked bg-white p-3 text-center select-none active:translate-y-0.5 active:border-b-2"
-              >
-                <span className="text-3xl" aria-hidden>
-                  📝
-                </span>
-                <span className="text-sm font-bold text-ink">Probe-Prüfung</span>
-                <span className="text-sm font-semibold text-ink/70">
-                  Teste dich
-                </span>
-              </Link>
-            </div>
-          </section>
-        )}
-
-        {/* Vokabeltrainer (Mama, 2026-11-27): Karteikarten, nie gesperrt,
-            schreibt nichts in die Datenbank. Immer sichtbar - auch ohne
-            Fortschritt (z. B. Mamas Pruef-Profil). Mit Fortschritt sitzt die
-            Kachel direkt unter "Wiederholen & Pruefen". */}
-        <div className={state.progress.length > 0 ? "pt-3" : "pt-8"}>
-          <Link
-            href="/vokabeln"
-            className="flex min-h-16 w-full items-center gap-3 rounded-2xl border-2 border-b-4 border-locked bg-white p-3 select-none active:translate-y-0.5 active:border-b-2"
+        {/* Wiederholen, Probe-Pruefung und Vokabeltrainer als EINE Reihe aus
+            drei Kacheln (iPhone 13 mini, Xavier 2026-12-03: das Wichtige auf
+            einen Blick). Wiederholen und Probe-Pruefung erst, wenn Amelie
+            schon mindestens eine Lektion gemacht hat. Die Vokabel-Kachel ist
+            immer da (Mama, 2026-11-27): nie gesperrt, schreibt nichts in die
+            Datenbank - auch ohne Fortschritt (z. B. Mamas Pruef-Profil). */}
+        <section aria-label="Wiederholen und Prüfen" className="pt-6">
+          <h2 className="mb-2 text-lg font-extrabold text-ink">
+            {state.progress.length > 0 ? "Wiederholen & Prüfen" : "Üben"}
+          </h2>
+          <div
+            className={`grid gap-2.5 ${
+              state.progress.length > 0 ? "grid-cols-3" : "grid-cols-1"
+            }`}
           >
-            <span className="text-3xl" aria-hidden>
-              🃏
-            </span>
-            <span className="flex flex-1 flex-col text-left">
-              <span className="text-sm font-bold text-ink">Vokabeln üben</span>
-              <span className="text-sm font-semibold text-ink/70">
-                Karteikarten oder Schreiben
-              </span>
-            </span>
-            <span className="text-xl text-primary-dark" aria-hidden>
-              ▶
-            </span>
-          </Link>
-        </div>
+            {state.progress.length > 0 && (
+              <>
+                <SchnellKachel
+                  href="/faellig"
+                  icon="🧠"
+                  titel="Wiederholen"
+                  text={
+                    state.dueCount > 0
+                      ? `${state.dueCount} ${state.dueCount === 1 ? "Übung" : "Übungen"} dran`
+                      : "nichts fällig 👍"
+                  }
+                />
+                <SchnellKachel
+                  href="/pruefung"
+                  icon="📝"
+                  titel="Probe-Prüfung"
+                  text="Teste dich"
+                />
+              </>
+            )}
+            <SchnellKachel
+              href="/vokabeln"
+              icon="🃏"
+              titel="Vokabeln üben"
+              text="Karteikarten"
+            />
+          </div>
+        </section>
 
         {/* Bereiche ("Uebermappen"): buendeln die vielen Themen in wenige
             grosse Gruppen. Antippen fuehrt zu /bereich/[slug] mit den Themen. */}
-        <section aria-label="Bereiche" className="pt-8">
+        <section aria-label="Bereiche" className="pt-6">
           <h2 className="mb-3 text-lg font-extrabold text-ink">Bereiche</h2>
           {wiederholungFaellig && (
             <p className="mb-3 text-sm font-semibold text-ink/60">
@@ -536,7 +552,7 @@ export default function StartPage() {
             </p>
           ) : (
             <div
-              className={`flex flex-col gap-3 ${
+              className={`grid grid-cols-2 gap-2.5 ${
                 wiederholungFaellig ? "pointer-events-none opacity-50" : ""
               }`}
             >
@@ -551,16 +567,16 @@ export default function StartPage() {
                 return (
                   <div
                     key={category.slug}
-                    className={
-                      allePausiert ? "pointer-events-none opacity-50" : undefined
-                    }
+                    className={`flex flex-col ${
+                      allePausiert ? "pointer-events-none opacity-50" : ""
+                    }`}
                   >
                     <CategoryCard
                       category={category}
                       completedLessonIds={completedLessonIds}
                     />
                     {allePausiert && (
-                      <p className="mt-1 px-1 text-sm font-semibold text-ink/70">
+                      <p className="mt-1 px-1 text-xs font-semibold text-ink/70">
                         Pause – noch {rest}{" "}
                         {rest === 1 ? "Lektion" : "Lektionen"}
                       </p>

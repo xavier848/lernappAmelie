@@ -142,6 +142,7 @@ function LessonRowCard({
     <Link
       href={`/lektion/${lesson.slug}`}
       aria-label={`${lesson.title} – jetzt lernen`}
+      data-jetzt="true"
       className="flex min-h-16 w-full items-center gap-3 rounded-2xl border-2 border-b-4 border-primary bg-primary-light p-3 select-none active:translate-y-0.5 active:border-b-2"
     >
       <span
@@ -180,6 +181,17 @@ export default function ThemaPage() {
   useEffect(() => {
     if (istPruefungsThema(slug)) router.replace(pruefungsPfad(slug));
   }, [slug, router]);
+
+  // iPhone 13 mini (Xavier, 2026-12-03): Die Lektion, die gerade dran ist,
+  // soll ohne Suchen zu sehen sein. Liegt sie unter dem Bildschirmrand,
+  // springt die Seite einmal nach dem Laden dorthin.
+  useEffect(() => {
+    if (state.status !== "ready") return;
+    const el = document.querySelector<HTMLElement>('[data-jetzt="true"]');
+    if (el && el.getBoundingClientRect().bottom > window.innerHeight - 16) {
+      el.scrollIntoView({ block: "center" });
+    }
+  }, [state.status]);
 
   useEffect(() => {
     let cancelled = false;

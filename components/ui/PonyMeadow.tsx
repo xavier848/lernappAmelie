@@ -2,6 +2,9 @@
 
 // Ponyweide auf der Startseite (Xavier-Ideen 2026-07-11).
 // - Grosses Weide-Bild ganz oben (volle Breite, ganze Szene mit Bergen).
+// - iPhone 13 mini (Xavier 2026-12-03): hoechstens ein gutes Drittel der
+//   Bildschirmhoehe, damit "Für dich heute" und Wiederholen ohne Scrollen
+//   zu sehen sind.
 // - Jede Nacht 3 Pferdeäpfel; apples = 3 − heute abgeschlossene Lektionen.
 //   Solange Pferdeäpfel da sind, wandert das TRAURIGE Pony, sonst das
 //   GLÜCKLICHE. Der Weg ist ein freies Herumwandern über die Wiese (2D).
@@ -43,6 +46,8 @@ const PATH = [
 ];
 
 const PONY = 90;
+/** Kleineres Pony, wenn die Wiese flach ist (kleine Handys). */
+const PONY_KLEIN = 74;
 const PATH_SECONDS = 46;
 
 export function PonyMeadow({
@@ -95,11 +100,14 @@ export function PonyMeadow({
   }, [reducedMotion]);
 
   // Pfad in Pixel umrechnen: x über fast die ganze Breite, y im Gras (unten).
+  const pony = box.h > 0 && box.h < 230 ? PONY_KLEIN : PONY;
   const walking = !reducedMotion && box.w > 0;
   const xMin = box.w * 0.03;
-  const xMax = box.w - PONY - box.w * 0.03;
-  const yMin = box.h * 0.38; // Pony oben im Gras
-  const yMax = box.h * 0.62; // Pony ganz vorne
+  const xMax = box.w - pony - box.w * 0.03;
+  // Auf kleinen Handys ist die Wiese flacher (max-h unten): das Pony darf
+  // dann nicht unten aus dem Bild laufen.
+  const yMax = Math.max(0, Math.min(box.h * 0.62, box.h - pony - 6)); // Pony ganz vorne
+  const yMin = Math.min(box.h * 0.38, yMax); // Pony oben im Gras
   const xs = walking
     ? [...PATH.map((p) => xMin + p.fx * (xMax - xMin)), xMin + PATH[0].fx * (xMax - xMin)]
     : undefined;
@@ -119,7 +127,7 @@ export function PonyMeadow({
             ? `Ponyweide: noch ${shownApples} Pferdeäpfel. Mach Lektionen, um sie wegzuräumen.`
             : "Ponyweide, schön sauber. Füttere dein Pony!"
         }
-        className="relative -mx-4 -mt-6 aspect-square overflow-hidden rounded-b-3xl border-b-2 border-locked bg-[#bfe0a8] select-none"
+        className="relative -mx-4 -mt-6 aspect-square max-h-[30svh] min-h-44 overflow-hidden rounded-b-3xl border-b-2 border-locked bg-[#bfe0a8] select-none"
       >
         <SafeImage
           src="/weide.jpg"
@@ -192,7 +200,7 @@ export function PonyMeadow({
           transition={{ duration: PATH_SECONDS, repeat: Infinity, ease: "linear" }}
           style={walking ? undefined : { left: "50%", top: "52%", x: "-50%" }}
         >
-          <div className="relative" style={{ width: PONY }}>
+          <div className="relative" style={{ width: pony }}>
             <AnimatePresence>
               {showBubble && (
                 <motion.div
@@ -220,8 +228,8 @@ export function PonyMeadow({
               <SafeImage
                 src={ponySrc}
                 alt={dirty ? "Trauriges Pony" : "Glückliches Pony"}
-                width={PONY}
-                height={PONY}
+                width={pony}
+                height={pony}
                 priority
                 fallback="🐴"
                 fallbackClassName="text-7xl"
@@ -231,9 +239,9 @@ export function PonyMeadow({
         </motion.div>
       </div>
 
-      <p className="mt-3 text-center text-sm font-semibold text-ink/70">
+      <p className="mt-1.5 text-center text-xs font-semibold text-ink/70">
         {dirty
-          ? `🧹 Noch ${shownApples} ${shownApples === 1 ? "Pferdeapfel" : "Pferdeäpfel"} – mach eine Lektion zum Aufräumen!`
+          ? `🧹 Noch ${shownApples} ${shownApples === 1 ? "Pferdeapfel" : "Pferdeäpfel"} – eine Lektion räumt auf!`
           : shownFeeds.length > 0
             ? `🥕 Alles sauber! Heute schon ${shownFeeds.length}× gefüttert.`
             : "🥕 Alles sauber! Füttere dein Pony nach jeder Lektion."}
