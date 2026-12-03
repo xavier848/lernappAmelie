@@ -73,7 +73,7 @@ describe("SCHULAUFGABEN", () => {
 describe("Schulaufgabe Politik und Gesellschaft am 15.12.", () => {
   const pug = SCHULAUFGABEN.find((s) => s.slug === "schulaufgabe-pug-15-12");
 
-  it("folgt dem Stoffzettel (8 Punkte) und Amelies Zettel (+ Entwicklungsmoeglichkeiten)", () => {
+  it("folgt dem Stoffzettel (8 Punkte) und dem handgeschriebenen Zettel (+ Entwicklungsmoeglichkeiten)", () => {
     expect(pug?.datum).toBe("2026-12-15");
     expect(pug?.stoff).toHaveLength(9);
   });

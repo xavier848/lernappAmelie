@@ -2,7 +2,7 @@
 
 Mama hat am 03.12. in der WhatsApp-Gruppe „LernApp Amelie“ ihren Zettel zur Schulaufgabe geschickt, dazu die Blätter zum Berufsbildungsgesetz (3 Seiten) und „Möglichkeiten der Fort- und Weiterbildung“, und noch einmal alle alten Blätter. Ihr Wunsch: „Beim Berufsbildungsgesetz (BBiG) weiß ich nicht, ob du das schon in der App hast. … Ich schicke dir einfach noch einmal die Bilder und hoffe, dass das Programm die entsprechenden Inhalte wiederfindet und für die nächste Schulaufgabe zusammenstellen kann.“
 
-Maßstab ist der Stoffzettel der Klasse („EUV26: Stoff für unsere Politikschulaufgabe am 15. Dezember“), siehe auch `docs/schulaufgaben-dezember-2026-12-01.md`. Auf Amelies eigenem Zettel zur Schulaufgabe steht zusätzlich „berufliche Entwicklungsmöglichkeiten“ (die Treppe auf dem Blatt Fort- und Weiterbildung). Der Punkt ist deshalb auch im Test. Am 01.12. fehlten dort BBiG, Ausbildungsordnung und Fort-/Weiterbildung, weil es dazu noch kein Blatt gab.
+Maßstab ist der Stoffzettel der Klasse („EUV26: Stoff für unsere Politikschulaufgabe am 15. Dezember“), siehe auch `docs/schulaufgaben-dezember-2026-12-01.md`. Am 01.12. fehlten dort BBiG, Ausbildungsordnung und Fort-/Weiterbildung, weil es dazu noch kein Blatt gab. Auf dem handgeschriebenen Zettel zur Schulaufgabe, den Mama mitgeschickt hat, steht zusätzlich „berufliche Entwicklungsmöglichkeiten“ (die Treppe auf dem Blatt Fort- und Weiterbildung). Der Punkt ist deshalb auch im Test.
 
 ## Neu
 
@@ -26,7 +26,7 @@ Neu ist eine Schulaufgabe als eigene Karte im Prüfungs-Training (`lib/pruefung.
 | Je zwei Vor- und Nachteile der dualen und schulischen Ausbildung | Die Ausbildung 3 |
 | BBiG: Was regelt es? Ausbildungsordnung: 4 Inhalte | BBiG 1 und 2 |
 | Unterschied Fortbildung und Weiterbildung | Fort- und Weiterbildung 1 |
-| Berufliche Entwicklungsmöglichkeiten (Amelies Zettel) | Fort- und Weiterbildung 2 |
+| Berufliche Entwicklungsmöglichkeiten (handgeschriebener Zettel) | Fort- und Weiterbildung 2 |
 | Arbeitsvertrag: mindestens 5 Mindestinhalte nennen und erkennen | Arbeitsvertrag: Mindestinhalte (3), Arbeitsvertrag üben (2) |
 | Pflichten Arbeitnehmer und Arbeitgeber | Pflichten im Arbeitsvertrag (3) |
 | Schutzgesetze: Arbeitszeitgesetz, Mutterschutzgesetz, Lohnfortzahlung im Krankheitsfall, Bundesurlaubsgesetz | die vier Themen (9) und „Kleine Prüfung: Urlaub, Krankheit und Lohn“ |

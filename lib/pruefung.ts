@@ -253,8 +253,9 @@ export type Schulaufgabe = {
 export const SCHULAUFGABEN: readonly Schulaufgabe[] = [
   {
     // Stoffzettel EUV26 "Stoff für unsere Politikschulaufgabe am 15. Dezember"
-    // (Mama, 2026-12-01 und 2026-12-03), dazu Amelies eigener Zettel zur
-    // Schulaufgabe (berufliche Entwicklungsmöglichkeiten). Nicht auf den Zetteln und deshalb
+    // (Mama, 2026-12-01 und 2026-12-03), dazu der handgeschriebene Zettel zur
+    // Schulaufgabe, den Mama mitgeschickt hat (berufliche
+    // Entwicklungsmöglichkeiten). Nicht auf den Zetteln und deshalb
     // nicht im Test: Freie Berufswahl, Schwerbehinderte Arbeitnehmer,
     // Ausbildungsvertrag und Kuendigung (BBiG Lektion 3). Die Lektionen
     // bleiben in ihren Bereichen.
@@ -291,8 +292,9 @@ export const SCHULAUFGABEN: readonly Schulaufgabe[] = [
         link: "/thema/fortbildung-weiterbildung",
       },
       {
-        // Nicht auf dem Stoffzettel der Klasse, aber auf Amelies Zettel zur
-        // Schulaufgabe (Mama, 2026-12-03): "berufliche Entwicklungsmöglichkeiten".
+        // Nicht auf dem Stoffzettel der Klasse, aber auf dem handgeschriebenen
+        // Zettel zur Schulaufgabe (Mama, 2026-12-03): "berufliche
+        // Entwicklungsmöglichkeiten".
         titel: "Berufliche Entwicklungsmöglichkeiten",
         lektionen: ["fortbildung-weiterbildung-02-entwicklungsmoeglichkeiten"],
         kontext: "Berufliche Entwicklung",
