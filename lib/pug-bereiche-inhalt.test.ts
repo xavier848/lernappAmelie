@@ -44,9 +44,11 @@ const NUR_JUGENDARBEITSSCHUTZ = [
 describe("Bereich Ausbildung und Arbeitsvertrag", () => {
   const AUSBILDUNG = bereich("ausbildung-arbeitsvertrag");
 
-  it("hat die vier Themen, alle in topics.json", () => {
+  it("hat die sechs Themen in der Reihenfolge des Stoffzettels, alle in topics.json", () => {
     expect(AUSBILDUNG.topicSlugs).toEqual([
       "ausbildung",
+      "berufsbildungsgesetz",
+      "fortbildung-weiterbildung",
       "arbeitsvertrag",
       "arbeitsvertrag-ueben",
       "pflichten-arbeitsvertrag",

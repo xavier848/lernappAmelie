@@ -10,6 +10,9 @@
 //  - "Test üben": 20 gemischte Fragen aus allen Lektionen DIESER Pruefung,
 //    zuerst das, was noch nicht sitzt (lib/pruefung.waehleTestUebungen),
 //    danach die Fehler gleich nachueben. Andere Pruefungen mischen nicht mit.
+// Seit 2026-12-03 kann <slug> auch eine Schulaufgabe sein (lib/pruefung.ts,
+// SCHULAUFGABEN): Die buendelt vorhandene Lektionen nach dem Stoffzettel und
+// hat ihre eigene Seite (components/pruefung/SchulaufgabeSeite.tsx).
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
@@ -18,6 +21,7 @@ import { Card } from "@/components/ui/Card";
 import { Mascot } from "@/components/ui/Mascot";
 import { ExamPlayer, type ExamResult } from "@/components/player/ExamPlayer";
 import { LessonPlayer } from "@/components/player/LessonPlayer";
+import { SchulaufgabeSeite } from "@/components/pruefung/SchulaufgabeSeite";
 import {
   bumpDailyActivity,
   fetchAttemptsForExercises,
@@ -29,6 +33,7 @@ import { getDeviceId } from "@/lib/device";
 import {
   TEST_ANZAHL,
   baueVersuchsStatistik,
+  findeSchulaufgabe,
   istSicher,
   trennePruefungsThemen,
   waehleTestUebungen,
@@ -171,6 +176,13 @@ function ZurueckZuAllen() {
 
 export default function PruefungPage() {
   const { slug } = useParams<{ slug: string }>();
+  const schulaufgabe = findeSchulaufgabe(slug);
+  if (schulaufgabe) return <SchulaufgabeSeite schulaufgabe={schulaufgabe} />;
+  return <PruefungsThemaSeite slug={slug} />;
+}
+
+/** Eine Pruefung = ein Thema "pruefung-..." mit eigenen Lektionen. */
+function PruefungsThemaSeite({ slug }: { slug: string }) {
   const router = useRouter();
   const [phase, setPhase] = useState<Phase>({ kind: "loading" });
   const [reloadKey, setReloadKey] = useState(0);

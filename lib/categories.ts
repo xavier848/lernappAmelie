@@ -134,11 +134,15 @@ export const CATEGORIES: Category[] = [
     // Ausbildung, Mindestinhalte und Pflichten im Arbeitsvertrag. Die vier
     // Arbeitsvertrag-Lektionen lagen bis 2026-12-01 im Thema
     // Jugendarbeitsschutz. Hoechstens 3 Lektionen je Thema (Regel B).
+    // Seit 2026-12-03 (Mama schickte die Blaetter nach) auch BBiG und Fort-
+    // und Weiterbildung, in der Reihenfolge des Stoffzettels.
     slug: "ausbildung-arbeitsvertrag",
     title: "Ausbildung und Arbeits­vertrag",
     icon: "💼",
     topicSlugs: [
       "ausbildung",
+      "berufsbildungsgesetz",
+      "fortbildung-weiterbildung",
       "arbeitsvertrag",
       "arbeitsvertrag-ueben",
       "pflichten-arbeitsvertrag",

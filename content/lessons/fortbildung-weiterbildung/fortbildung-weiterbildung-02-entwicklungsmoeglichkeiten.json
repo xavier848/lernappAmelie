@@ -1,0 +1,178 @@
+{
+  "topic_slug": "fortbildung-weiterbildung",
+  "slug": "fortbildung-weiterbildung-02-entwicklungsmoeglichkeiten",
+  "title": "Berufliche Entwicklungsmöglichkeiten",
+  "sort": 2,
+  "intro": "Auf dem Blatt steht auch: Berufliche Entwicklungsmöglichkeiten nach deinem Abschluss. Das Bild sieht aus wie eine Treppe.\n\n1. und 2. Jahr: Abschluss Helfer oder Helferin für Ernährung und Versorgung. Dazu ist der Mittlere Schulabschluss möglich.\n\n3. Jahr: Abschluss staatlich geprüfter Hauswirtschafter oder staatlich geprüfte Hauswirtschafterin. Man sagt auch: Assistent oder Assistentin für Ernährung und Versorgung.\n\nDanach geht es weiter nach oben. Auf dem Blatt stehen: Fachlehrerin. Betriebswirtin für EuV-Management. Meisterin der Hauswirtschaft. Technikerin für EuV-Management. Ganz oben steht die Einrichtungsleitung in der Pflege. Das alles gibt es auch für Männer, zum Beispiel Meister oder Techniker.\n\nSchwere Wörter: EuV ist die Abkürzung für Ernährung und Versorgung. Staatlich geprüft heißt: Du hast eine Prüfung beim Staat bestanden. Management heißt: leiten und planen. Einrichtungsleitung heißt: Man leitet zum Beispiel ein Pflegeheim.\n\nMERKE: Nach 2 Jahren bist du Helferin für Ernährung und Versorgung. Nach 3 Jahren bist du staatlich geprüfte Hauswirtschafterin. Danach kannst du zum Beispiel Meisterin der Hauswirtschaft werden.",
+  "exercises": [
+    {
+      "type": "steps_order",
+      "data": {
+        "prompt": "🪜 Die Treppe vom Blatt: Bringe die Stufen in die Reihenfolge von unten nach oben.",
+        "steps": [
+          {
+            "text": "Helferin für Ernährung und Versorgung"
+          },
+          {
+            "text": "Staatlich geprüfte Hauswirtschafterin"
+          },
+          {
+            "text": "Meisterin der Hauswirtschaft"
+          },
+          {
+            "text": "Einrichtungsleitung in der Pflege"
+          }
+        ],
+        "explanation": "Frag dich: Wo steht die Stufe im Bild? Die Abschlüsse der Ausbildung stehen unten, der Abschluss nach 2 Jahren ganz unten. Darüber stehen die Möglichkeiten nach der Ausbildung. Ganz oben steht die Leitung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🎓 Nach wie vielen Jahren hast du den Abschluss Helferin für Ernährung und Versorgung?",
+        "options": [
+          {
+            "text": "nach 2 Jahren",
+            "correct": true
+          },
+          {
+            "text": "nach 1 Jahr"
+          },
+          {
+            "text": "nach 3 Jahren"
+          }
+        ],
+        "explanation": "Auf dem Blatt steht: 1. und 2. Jahr, Abschluss Helfer oder Helferin für Ernährung und Versorgung. Nach dem 3. Jahr kommt die staatlich geprüfte Hauswirtschafterin."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📜 Welchen Schulabschluss kannst du beim Abschluss Helferin zusätzlich bekommen?",
+        "options": [
+          {
+            "text": "den Mittleren Schulabschluss",
+            "correct": true
+          },
+          {
+            "text": "das Abitur"
+          },
+          {
+            "text": "keinen zusätzlichen Schulabschluss"
+          }
+        ],
+        "explanation": "Auf dem Blatt steht beim Abschluss Helferin: plus Mittlerer Schulabschluss möglich. Plus heißt: zusätzlich."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🏅 Welchen Abschluss hast du nach dem 3. Jahr?",
+        "options": [
+          {
+            "text": "staatlich geprüfte Hauswirtschafterin",
+            "correct": true
+          },
+          {
+            "text": "Helferin für Ernährung und Versorgung"
+          },
+          {
+            "text": "Meisterin der Hauswirtschaft"
+          }
+        ],
+        "explanation": "Nach dem 3. Jahr ist man staatlich geprüfte Hauswirtschafterin. Man sagt auch: Assistentin für Ernährung und Versorgung. Die Meisterin kommt erst danach."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🔤 Wofür steht die Abkürzung EuV?",
+        "options": [
+          {
+            "text": "Ernährung und Versorgung",
+            "correct": true
+          },
+          {
+            "text": "Einkauf und Verkauf"
+          },
+          {
+            "text": "Essen und Verpflegung"
+          }
+        ],
+        "explanation": "Im Bild steht: Technikerin für EuV-Management. Und: Helferin für Ernährung und Versorgung. E steht für Ernährung, u für und, V für Versorgung."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🪜 In der Ausbildung oder danach? Sortiere.",
+        "buckets": [
+          {
+            "id": "ausbildung",
+            "label": "In der Ausbildung (1. bis 3. Jahr)",
+            "icon": "🎓"
+          },
+          {
+            "id": "danach",
+            "label": "Erst nach der Ausbildung",
+            "icon": "⬆️"
+          }
+        ],
+        "items": [
+          {
+            "text": "Helferin für Ernährung und Versorgung",
+            "bucket": "ausbildung"
+          },
+          {
+            "text": "Staatlich geprüfte Hauswirtschafterin",
+            "bucket": "ausbildung"
+          },
+          {
+            "text": "Mittlerer Schulabschluss",
+            "bucket": "ausbildung"
+          },
+          {
+            "text": "Fachlehrerin",
+            "bucket": "danach"
+          },
+          {
+            "text": "Meisterin der Hauswirtschaft",
+            "bucket": "danach"
+          },
+          {
+            "text": "Technikerin für EuV-Management",
+            "bucket": "danach"
+          },
+          {
+            "text": "Betriebswirtin für EuV-Management",
+            "bucket": "danach"
+          },
+          {
+            "text": "Einrichtungsleitung in der Pflege",
+            "bucket": "danach"
+          }
+        ],
+        "explanation": "Frag dich: Bekommt man das in den 3 Jahren der Ausbildung? Auch der Abschluss am Ende vom 3. Jahr gehört dazu. Alles, was im Bild darüber steht, kommt erst nach der Ausbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "✨ Welche Möglichkeit nach dem Abschluss steht auf dem Blatt?",
+        "options": [
+          {
+            "text": "Technikerin für EuV-Management",
+            "correct": true
+          },
+          {
+            "text": "Pilotin bei einer Fluggesellschaft"
+          },
+          {
+            "text": "Polizistin bei der Bundespolizei"
+          }
+        ],
+        "explanation": "Auf dem Blatt stehen: Fachlehrerin, Betriebswirtin für EuV-Management, Meisterin der Hauswirtschaft, Technikerin für EuV-Management und Einrichtungsleitung in der Pflege."
+      }
+    }
+  ]
+}

@@ -79,6 +79,12 @@ export type TestUebung = {
   lessonId: string;
   type: string;
   data: unknown;
+  /**
+   * Wonach der Test die Fragen verteilt (Round-Robin). Fehlt sie, ist es die
+   * Lektion. Bei einer Schulaufgabe ist es der Punkt vom Stoffzettel - so
+   * kommt jeder Punkt in jedem Test dran, nicht nur die grossen Themen.
+   */
+  gruppe?: string;
 };
 
 export type UebungsStand = {
@@ -141,8 +147,8 @@ export function testPrioritaet(stats: VersuchsStatistik, exerciseId: string): nu
 
 /**
  * Stellt einen Probe-Test zusammen: `anzahl` Uebungen, verteilt ueber alle
- * Lektionen (Round-Robin), innerhalb jeder Lektion zuerst das, was noch nie
- * oder zuletzt oft falsch beantwortet wurde. So kommt ueber mehrere Tests
+ * Lektionen (Round-Robin; mit `gruppe` ueber die Gruppen), innerhalb jeder
+ * Lektion zuerst das, was noch nie oder zuletzt oft falsch beantwortet wurde. So kommt ueber mehrere Tests
  * hinweg der ganze Stoff dran. Das Ergebnis ist gemischt, damit nicht alle
  * Fragen einer Lektion hintereinander stehen. `rand` ist fuer Tests injizierbar.
  */
@@ -160,9 +166,10 @@ export function waehleTestUebungen(
 
   const proLektion = new Map<string, TestUebung[]>();
   for (const u of uebungen) {
-    const liste = proLektion.get(u.lessonId);
+    const schluessel = u.gruppe ?? u.lessonId;
+    const liste = proLektion.get(schluessel);
     if (liste) liste.push(u);
-    else proLektion.set(u.lessonId, [u]);
+    else proLektion.set(schluessel, [u]);
   }
   const gruppen = mische([...proLektion.values()], rand).map((liste) =>
     [...liste].sort(
@@ -196,4 +203,218 @@ function mische<T>(items: readonly T[], rand: () => number): T[] {
     [kopie[i], kopie[j]] = [kopie[j], kopie[i]];
   }
   return kopie;
+}
+
+// ---------------------------------------------------------------------------
+// Schulaufgaben (Mama, 2026-12-03: "Ich schicke dir einfach noch einmal die
+// Bilder und hoffe, dass das Programm die entsprechenden Inhalte wiederfindet
+// und fuer die naechste Schulaufgabe zusammenstellen kann.")
+//
+// Eine Schulaufgabe buendelt Lektionen, die es schon gibt, nach dem
+// Stoffzettel der Lehrerin. Nichts wird kopiert: Fortschritt und Antworten aus
+// den normalen Themen zaehlen mit. Sie steht im Pruefungs-Training als eigene
+// Karte, bis einschliesslich zum Tag der Schulaufgabe, danach verschwindet sie
+// von selbst. "Test üben" mischt Fragen aus allen Punkten des Stoffzettels;
+// vor jeder Frage steht klein der Kontext, damit gemischte Fragen eindeutig
+// bleiben (Jugendliche oder Erwachsene, Arbeitsvertrag oder BBiG).
+// Eine neue Schulaufgabe = ein neuer Eintrag in SCHULAUFGABEN, kein neues
+// Thema. Die Lektionen bleiben in ihren Bereichen (mit Lernfluss).
+// ---------------------------------------------------------------------------
+
+/** Ein Punkt vom Stoffzettel und die Lektionen, die ihn abdecken. */
+export type SchulaufgabenStoff = {
+  /** Wie der Punkt auf der Seite steht (Worte des Stoffzettels). */
+  titel: string;
+  /** Ganze Themen (alle ihre Lektionen, nach sort) … */
+  themen?: readonly string[];
+  /** … und/oder einzelne Lektionen (Slugs). */
+  lektionen?: readonly string[];
+  /**
+   * Steht im Test klein vor jeder Frage dieses Punktes. Kurz (hoechstens 60
+   * Zeichen), ohne Doppelpunkt und ohne Satzende - sonst erkennt
+   * lib/prompt-format.ts ihn nicht als Vorspann.
+   */
+  kontext: string;
+  /** Wohin der Punkt auf der Seite fuehrt (Thema oder Bereich). */
+  link: string;
+};
+
+export type Schulaufgabe = {
+  /** Adresse: /pruefungstraining/<slug>. Darf kein Themen-Slug sein. */
+  slug: string;
+  /** Fach, z. B. "Politik und Gesellschaft". */
+  titel: string;
+  icon: string;
+  /** Tag der Schulaufgabe (JJJJ-MM-TT, Berliner Zeit). */
+  datum: string;
+  stoff: readonly SchulaufgabenStoff[];
+};
+
+export const SCHULAUFGABEN: readonly Schulaufgabe[] = [
+  {
+    // Stoffzettel EUV26 "Stoff für unsere Politikschulaufgabe am 15. Dezember"
+    // (Mama, 2026-12-01 und 2026-12-03), dazu Amelies eigener Zettel zur
+    // Schulaufgabe (berufliche Entwicklungsmöglichkeiten). Nicht auf den Zetteln und deshalb
+    // nicht im Test: Freie Berufswahl, Schwerbehinderte Arbeitnehmer,
+    // Ausbildungsvertrag und Kuendigung (BBiG Lektion 3). Die Lektionen
+    // bleiben in ihren Bereichen.
+    slug: "schulaufgabe-pug-15-12",
+    titel: "Politik und Gesellschaft",
+    icon: "🏛️",
+    datum: "2026-12-15",
+    stoff: [
+      {
+        titel: "Vier Gründe für eine Ausbildung",
+        lektionen: ["ausbildung-01-gruende"],
+        kontext: "Ausbildung",
+        link: "/thema/ausbildung",
+      },
+      {
+        titel: "Je zwei Vor- und Nachteile der dualen und der schulischen Ausbildung",
+        lektionen: ["ausbildung-03-dual-und-schulisch"],
+        kontext: "Ausbildung",
+        link: "/thema/ausbildung",
+      },
+      {
+        titel: "BBiG: Was regelt es? Und die Ausbildungsordnung",
+        lektionen: [
+          "berufsbildungsgesetz-01-was-regelt-das-bbig",
+          "berufsbildungsgesetz-02-ausbildungsordnung",
+        ],
+        kontext: "BBiG",
+        link: "/thema/berufsbildungsgesetz",
+      },
+      {
+        titel: "Unterschied Fortbildung und Weiterbildung",
+        lektionen: ["fortbildung-weiterbildung-01-unterschied"],
+        kontext: "Fortbildung und Weiterbildung",
+        link: "/thema/fortbildung-weiterbildung",
+      },
+      {
+        // Nicht auf dem Stoffzettel der Klasse, aber auf Amelies Zettel zur
+        // Schulaufgabe (Mama, 2026-12-03): "berufliche Entwicklungsmöglichkeiten".
+        titel: "Berufliche Entwicklungsmöglichkeiten",
+        lektionen: ["fortbildung-weiterbildung-02-entwicklungsmoeglichkeiten"],
+        kontext: "Berufliche Entwicklung",
+        link: "/thema/fortbildung-weiterbildung",
+      },
+      {
+        titel: "Arbeitsvertrag: mindestens 5 Mindestinhalte nennen und erkennen",
+        themen: ["arbeitsvertrag", "arbeitsvertrag-ueben"],
+        kontext: "Arbeitsvertrag",
+        link: "/thema/arbeitsvertrag",
+      },
+      {
+        titel: "Pflichten von Arbeitnehmer und Arbeitgeber",
+        themen: ["pflichten-arbeitsvertrag"],
+        kontext: "Pflichten im Arbeitsvertrag",
+        link: "/thema/pflichten-arbeitsvertrag",
+      },
+      {
+        titel: "Schutzgesetze: Arbeitszeit, Mutterschutz, Lohn bei Krankheit, Urlaub",
+        themen: [
+          "arbeitszeitgesetz",
+          "mutterschutzgesetz",
+          "entgeltfortzahlungsgesetz",
+          "bundesurlaubsgesetz",
+        ],
+        lektionen: ["schutzgesetze-wiederholen-02-kleine-pruefung"],
+        kontext: "Schutzgesetze für Erwachsene",
+        link: "/bereich/schutzgesetze",
+      },
+      {
+        titel: "Jugendarbeitsschutzgesetz",
+        themen: ["jugendarbeitsschutz"],
+        kontext: "Jugendarbeitsschutzgesetz, für Jugendliche",
+        link: "/thema/jugendarbeitsschutz",
+      },
+    ],
+  },
+];
+
+/** Schulaufgaben, die noch anstehen (der Tag selbst zaehlt mit), nach Datum. */
+export function anstehendeSchulaufgaben(
+  heute: string,
+  liste: readonly Schulaufgabe[] = SCHULAUFGABEN,
+): Schulaufgabe[] {
+  return liste
+    .filter((s) => s.datum >= heute)
+    .sort((a, b) => a.datum.localeCompare(b.datum));
+}
+
+/** Die Schulaufgabe zu einer Adresse - auch eine, die schon vorbei ist. */
+export function findeSchulaufgabe(
+  slug: string,
+  liste: readonly Schulaufgabe[] = SCHULAUFGABEN,
+): Schulaufgabe | null {
+  return liste.find((s) => s.slug === slug) ?? null;
+}
+
+export type StoffMitLektionen<L> = { stoff: SchulaufgabenStoff; lektionen: L[] };
+
+/**
+ * Ordnet jedem Punkt vom Stoffzettel seine Lektionen zu: zuerst die ganzen
+ * Themen (in der angegebenen Reihenfolge, darin nach sort), dann die
+ * einzelnen Lektionen. Was nicht (mehr) veroeffentlicht ist, fehlt einfach.
+ */
+export function stoffLektionen<L extends { slug: string; sort: number }>(
+  schulaufgabe: Schulaufgabe,
+  themen: readonly { slug: string; lessons: readonly L[] }[],
+): StoffMitLektionen<L>[] {
+  const themaNachSlug = new Map(themen.map((t) => [t.slug, t] as const));
+  const lektionNachSlug = new Map(
+    themen.flatMap((t) => t.lessons.map((l) => [l.slug, l] as const)),
+  );
+  return schulaufgabe.stoff.map((stoff) => {
+    const lektionen: L[] = [];
+    for (const slug of stoff.themen ?? []) {
+      const thema = themaNachSlug.get(slug);
+      if (thema) lektionen.push(...[...thema.lessons].sort((a, b) => a.sort - b.sort));
+    }
+    for (const slug of stoff.lektionen ?? []) {
+      const lektion = lektionNachSlug.get(slug);
+      if (lektion && !lektionen.includes(lektion)) lektionen.push(lektion);
+    }
+    return { stoff, lektionen };
+  });
+}
+
+/**
+ * Setzt den Kontext als kurzen Vorspann vor die Frage ("Kontext: Frage").
+ * Die Aufgaben-Anzeige (lib/prompt-format.ts) zeigt ihn klein und gedaempft
+ * ueber der Frage, das Vorlesen liest ihn mit. Die Uebung in der Datenbank
+ * bleibt unveraendert.
+ */
+export function mitKontext(data: unknown, kontext: string): unknown {
+  if (data === null || typeof data !== "object") return data;
+  const prompt = (data as { prompt?: unknown }).prompt;
+  if (typeof prompt !== "string") return data;
+  return { ...data, prompt: `${kontext}: ${prompt}` };
+}
+
+/** Ganze Tage von `heute` bis `datum` (beide JJJJ-MM-TT); 0 = heute. */
+export function tageBis(datum: string, heute: string): number {
+  const tag = (s: string) => {
+    const [j, m, t] = s.split("-").map(Number);
+    return Date.UTC(j, m - 1, t);
+  };
+  return Math.round((tag(datum) - tag(heute)) / 86_400_000);
+}
+
+/** "Dienstag, 15.12." - Tag der Schulaufgabe fuer die Anzeige. */
+export function schulaufgabenTag(datum: string): string {
+  return new Intl.DateTimeFormat("de-DE", {
+    weekday: "long",
+    day: "2-digit",
+    month: "2-digit",
+    timeZone: "UTC",
+  }).format(new Date(`${datum}T12:00:00Z`));
+}
+
+/** "heute", "morgen", "in 12 Tagen" (fuer die Karte im Pruefungs-Training). */
+export function wannText(datum: string, heute: string): string {
+  const tage = tageBis(datum, heute);
+  if (tage <= 0) return "heute";
+  if (tage === 1) return "morgen";
+  return `in ${tage} Tagen`;
 }

@@ -1,0 +1,191 @@
+{
+  "topic_slug": "fortbildung-weiterbildung",
+  "slug": "fortbildung-weiterbildung-01-unterschied",
+  "title": "Fortbildung oder Weiterbildung?",
+  "sort": 1,
+  "intro": "Auf dem Blatt „Möglichkeiten der Fort- und Weiterbildung“ steht die Frage: Weiterbildung und Fortbildung, was ist der Unterschied?\n\nEine Fortbildung baut immer auf dem aktuellen Beruf auf. Eine Weiterbildung ist unabhängig von der aktuellen Tätigkeit.\n\nSchwere Wörter: Aktuell heißt: jetzt. Aufbauen heißt: Man macht mit dem weiter, was man schon kann. Unabhängig heißt: Es muss nicht dazu passen. Tätigkeit heißt: die Arbeit, die man macht.\n\nMerkhilfe: Eine Fortbildung ist die Fortsetzung im gleichen Beruf. Eine Weiterbildung kann auch etwas ganz anderes sein.\n\nMERKE: Fortbildung baut immer auf dem aktuellen Beruf auf. Weiterbildung ist unabhängig von der aktuellen Tätigkeit.",
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "📈 Was ist eine Fortbildung?",
+        "options": [
+          {
+            "text": "Sie baut immer auf dem aktuellen Beruf auf.",
+            "correct": true
+          },
+          {
+            "text": "Sie ist unabhängig von der aktuellen Tätigkeit."
+          },
+          {
+            "text": "Sie ist der erste Schulabschluss."
+          }
+        ],
+        "explanation": "Auf dem Blatt steht: Eine Fortbildung baut immer auf dem aktuellen Beruf auf. Merkhilfe: Fortbildung ist die Fortsetzung im gleichen Beruf."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🧭 Was ist eine Weiterbildung?",
+        "options": [
+          {
+            "text": "Sie ist unabhängig von der aktuellen Tätigkeit.",
+            "correct": true
+          },
+          {
+            "text": "Sie baut immer auf dem aktuellen Beruf auf."
+          },
+          {
+            "text": "Sie gibt es nur in der Probezeit."
+          }
+        ],
+        "explanation": "Auf dem Blatt steht: Eine Weiterbildung ist unabhängig von der aktuellen Tätigkeit. Sie muss also nicht zum jetzigen Beruf passen."
+      }
+    },
+    {
+      "type": "match_pairs",
+      "data": {
+        "prompt": "🧩 Was gehört zusammen?",
+        "pairs": [
+          {
+            "left": {
+              "text": "Fortbildung"
+            },
+            "right": {
+              "text": "baut auf dem aktuellen Beruf auf"
+            }
+          },
+          {
+            "left": {
+              "text": "Weiterbildung"
+            },
+            "right": {
+              "text": "unabhängig von der aktuellen Tätigkeit"
+            }
+          },
+          {
+            "left": {
+              "text": "aktuell"
+            },
+            "right": {
+              "text": "jetzt"
+            }
+          },
+          {
+            "left": {
+              "text": "Tätigkeit"
+            },
+            "right": {
+              "text": "die Arbeit, die man macht"
+            }
+          }
+        ],
+        "memory": false,
+        "explanation": "Fort-bildung: Fortsetzung im gleichen Beruf. Weiter-bildung: kann auch etwas ganz anderes sein. Aktuell heißt: jetzt."
+      }
+    },
+    {
+      "type": "sort_buckets",
+      "data": {
+        "prompt": "🔀 Fortbildung oder Weiterbildung? Sortiere.",
+        "buckets": [
+          {
+            "id": "fort",
+            "label": "Fortbildung",
+            "icon": "📈"
+          },
+          {
+            "id": "weiter",
+            "label": "Weiterbildung",
+            "icon": "🧭"
+          }
+        ],
+        "items": [
+          {
+            "text": "baut auf dem aktuellen Beruf auf",
+            "bucket": "fort"
+          },
+          {
+            "text": "passt zum Beruf, den man jetzt hat",
+            "bucket": "fort"
+          },
+          {
+            "text": "Fortsetzung im gleichen Beruf",
+            "bucket": "fort"
+          },
+          {
+            "text": "unabhängig von der aktuellen Tätigkeit",
+            "bucket": "weiter"
+          },
+          {
+            "text": "muss nicht zum jetzigen Beruf passen",
+            "bucket": "weiter"
+          },
+          {
+            "text": "kann auch etwas ganz anderes sein",
+            "bucket": "weiter"
+          }
+        ],
+        "explanation": "Frag dich: Passt es zum Beruf, den man jetzt hat? Dann ist es eine Fortbildung. Ist es unabhängig vom jetzigen Beruf? Dann ist es eine Weiterbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🧽 Eine Hauswirtschafterin macht einen Kurs über neue Reinigungsmittel für ihre Arbeit. Was ist das?",
+        "options": [
+          {
+            "text": "eine Fortbildung",
+            "correct": true
+          },
+          {
+            "text": "eine Weiterbildung"
+          },
+          {
+            "text": "eine Umschulung"
+          }
+        ],
+        "explanation": "Frag dich: Baut der Kurs auf ihrem aktuellen Beruf auf? Ja, Reinigung gehört zur Hauswirtschaft. Dann ist es eine Fortbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "🗣️ Eine Hauswirtschafterin lernt in einem Kurs Spanisch für den Urlaub. Was ist das?",
+        "options": [
+          {
+            "text": "eine Weiterbildung",
+            "correct": true
+          },
+          {
+            "text": "eine Fortbildung"
+          },
+          {
+            "text": "eine Ausbildung"
+          }
+        ],
+        "explanation": "Frag dich: Hat der Kurs mit ihrem aktuellen Beruf zu tun? Nein, Spanisch für den Urlaub ist unabhängig davon. Dann ist es eine Weiterbildung."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "data": {
+        "prompt": "✅ Welcher Satz stimmt?",
+        "options": [
+          {
+            "text": "Eine Fortbildung baut auf dem aktuellen Beruf auf.",
+            "correct": true
+          },
+          {
+            "text": "Eine Weiterbildung baut auf dem aktuellen Beruf auf."
+          },
+          {
+            "text": "Fortbildung und Weiterbildung sind genau gleich."
+          }
+        ],
+        "explanation": "Merke dir die Regel vom Blatt: Fortbildung baut auf dem aktuellen Beruf auf. Weiterbildung ist unabhängig von der aktuellen Tätigkeit. Sie sind also nicht gleich."
+      }
+    }
+  ]
+}
