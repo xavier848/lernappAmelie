@@ -26,6 +26,8 @@ export const CATEGORIES: Category[] = [
       "reinigungstechnik",
       "waesche",
       "textilkunde",
+      // Ehemaliges Pruefungs-Thema (lib/pruefung.ts, EHEMALIGE_PRUEFUNGEN)
+      "pruefung-textilien",
       "naehen",
       "servietten",
       "handtuecher",
@@ -37,6 +39,8 @@ export const CATEGORIES: Category[] = [
     icon: "🍳",
     topicSlugs: [
       "ernaehrung",
+      // Ehemaliges Pruefungs-Thema (lib/pruefung.ts, EHEMALIGE_PRUEFUNGEN)
+      "pruefung-vitamine",
       "kochen",
       "backen",
       "lebensmittelkunde",

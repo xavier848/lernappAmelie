@@ -18,14 +18,32 @@
 //  - sind in beliebiger Reihenfolge spielbar (keine 🔒-Kette).
 // Ist eine Pruefung vorbei, reicht es, ihr Thema im Admin-Bereich auf
 // "nicht veroeffentlicht" zu stellen - dann verschwindet ihre Karte (und ohne
-// offene Pruefung die Kachel auf der Startseite).
+// offene Pruefung die Kachel auf der Startseite). Soll der Stoff als normales
+// Thema bleiben: Slug in EHEMALIGE_PRUEFUNGEN eintragen und dem Thema in
+// lib/categories.ts einen Bereich geben.
 // Eine neue Pruefung braucht keinen Code: neues Thema "pruefung-..." anlegen.
 
 export const PRUEFUNG_PREFIX = "pruefung-";
 
+/**
+ * Pruefungen, die vorbei sind und als ganz normales Thema weiterlaufen (Xavier,
+ * 2026-12-03: Vitamine "kann aus Pruefungstraining weg und bitte zu den
+ * anderen Themen einfach dazu", "Und Textilien auch"). Der Slug bleibt, damit
+ * Fortschritt, Versuche und Protokoll weiter passen. Das Thema braucht dann
+ * einen Bereich in lib/categories.ts, sonst landet es in "Weitere Themen".
+ */
+export const EHEMALIGE_PRUEFUNGEN: ReadonlySet<string> = new Set([
+  "pruefung-vitamine",
+  "pruefung-textilien",
+]);
+
 /** Ist dieses Thema Pruefungsstoff (und damit vom Lernfluss ausgenommen)? */
 export function istPruefungsThema(topicSlug: string | null | undefined): boolean {
-  return typeof topicSlug === "string" && topicSlug.startsWith(PRUEFUNG_PREFIX);
+  return (
+    typeof topicSlug === "string" &&
+    topicSlug.startsWith(PRUEFUNG_PREFIX) &&
+    !EHEMALIGE_PRUEFUNGEN.has(topicSlug)
+  );
 }
 
 /** Seite einer einzelnen Pruefung im Pruefungs-Training. */

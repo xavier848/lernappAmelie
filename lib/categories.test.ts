@@ -27,6 +27,22 @@ describe("groupTopicsByCategory", () => {
     expect(groups.map((g) => g.slug)).toEqual(["putzen-wohnen"]);
   });
 
+  it("Vitamine und Textilien sind normale Themen in ihren Bereichen (2026-12-03)", () => {
+    const groups = groupTopicsByCategory([
+      topic("ernaehrung"),
+      topic("pruefung-vitamine"),
+      topic("kochen"),
+      topic("textilkunde"),
+      topic("pruefung-textilien"),
+      topic("pruefung-wahrnehmung"),
+    ]);
+    const bereich = (slug: string) => groups.find((g) => g.slug === slug)?.topics.map((t) => t.slug);
+    expect(bereich("kueche-essen")).toEqual(["ernaehrung", "pruefung-vitamine", "kochen"]);
+    expect(bereich("putzen-wohnen")).toEqual(["textilkunde", "pruefung-textilien"]);
+    expect(groups.some((g) => g.topics.some((t) => t.slug === "pruefung-wahrnehmung"))).toBe(false);
+    expect(groups.some((g) => g.slug === "sonstiges")).toBe(false);
+  });
+
   it("Politik und Gesellschaft: drei getrennte Bereiche in Mamas Reihenfolge (2026-12-01)", () => {
     const groups = groupTopicsByCategory([
       topic("pflichten-arbeitsvertrag"),

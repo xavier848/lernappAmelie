@@ -31,6 +31,13 @@ describe("istPruefungsThema", () => {
     expect(istPruefungsThema(null)).toBe(false);
     expect(istPruefungsThema(undefined)).toBe(false);
   });
+
+  it("Pruefungen, die vorbei sind, sind wieder normale Themen (Xavier, 2026-12-03)", () => {
+    expect(istPruefungsThema("pruefung-vitamine")).toBe(false);
+    expect(istPruefungsThema("pruefung-textilien")).toBe(false);
+    expect(istPruefungsThema("pruefung-wahrnehmung")).toBe(true);
+    expect(istPruefungsThema("pruefung-reinigungsarten")).toBe(true);
+  });
 });
 
 describe("pruefungsPfad", () => {
