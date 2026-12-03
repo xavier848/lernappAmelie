@@ -27,6 +27,7 @@ import {
   type Lernstand,
 } from "@/lib/lernfluss";
 import type { PathLessonRow, ProgressRow, TopicWithLessons } from "@/lib/types";
+import { grammatikFuerThema } from "@/lib/grammatik";
 import { sammlungFuerThema } from "@/lib/vokabeln";
 
 type LoadState =
@@ -165,6 +166,7 @@ export default function ThemaPage() {
   const slug = Array.isArray(params?.slug)
     ? (params.slug[0] ?? "")
     : (params?.slug ?? "");
+  const grammatik = grammatikFuerThema(slug);
 
   const [state, setState] = useState<LoadState>({ status: "loading" });
   const [reloadKey, setReloadKey] = useState(0);
@@ -382,6 +384,30 @@ export default function ThemaPage() {
                     </span>
                     <span className="text-sm text-ink/70">
                       Karteikarten oder Schreiben
+                    </span>
+                  </span>
+                  <span className="text-xl text-primary-dark" aria-hidden>
+                    ▶
+                  </span>
+                </Link>
+              )}
+
+              {/* Grammatik zum Nachschlagen (lib/grammatik.ts, Mama 2026-12-03):
+                  nur bei Themen mit Grammatik-Kapiteln, und nie gesperrt. */}
+              {grammatik && (
+                <Link
+                  href={`/grammatik/${grammatik.thema}`}
+                  className="mb-5 flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 border-b-4 border-primary bg-white px-4 py-2 select-none active:translate-y-0.5 active:border-b-2"
+                >
+                  <span className="text-3xl" aria-hidden>
+                    📖
+                  </span>
+                  <span className="flex flex-1 flex-col">
+                    <span className="text-base font-bold text-primary-dark">
+                      Grammatik nachschlagen
+                    </span>
+                    <span className="text-sm text-ink/70">
+                      {grammatik.kapitel.length} Kapitel zum Nachlesen und Anhören
                     </span>
                   </span>
                   <span className="text-xl text-primary-dark" aria-hidden>
