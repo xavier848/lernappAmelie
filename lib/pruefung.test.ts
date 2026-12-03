@@ -1,15 +1,24 @@
 import { describe, expect, it } from "vitest";
 import {
+  anstehendeSchulaufgaben,
   baueVersuchsStatistik,
+  findeSchulaufgabe,
   istPruefungsThema,
   istSicher,
   kurzName,
+  mitKontext,
   pruefungsPfad,
+  schulaufgabenTag,
+  stoffLektionen,
+  tageBis,
   testPrioritaet,
   trennePruefungsThemen,
   waehleTestUebungen,
+  wannText,
+  type Schulaufgabe,
   type TestUebung,
 } from "./pruefung";
+import { splitPrompt } from "./prompt-format";
 
 /** Einfacher deterministischer Zufall fuer reproduzierbare Tests. */
 function seeded(seed = 1): () => number {
@@ -161,3 +170,91 @@ describe("waehleTestUebungen", () => {
     expect(waehleTestUebungen([], new Map(), 5, seeded(5))).toEqual([]);
   });
 });
+
+describe("waehleTestUebungen mit Gruppen (Schulaufgabe)", () => {
+  it("verteilt ueber die Gruppen statt ueber die Lektionen", () => {
+    // Gruppe a: 1 Lektion mit 2 Fragen. Gruppe b: 10 Lektionen mit je 3 Fragen.
+    const uebungen: TestUebung[] = [
+      { ...uebung("a1", "la"), gruppe: "a" },
+      { ...uebung("a2", "la"), gruppe: "a" },
+      ...Array.from({ length: 30 }, (_, i) => ({ ...uebung(`b${i}`, `lb${i % 10}`), gruppe: "b" })),
+    ];
+    for (let seed = 1; seed <= 20; seed++) {
+      const test = waehleTestUebungen(uebungen, new Map(), 4, seeded(seed));
+      expect(test.filter((u) => u.gruppe === "a")).toHaveLength(2);
+      expect(test.filter((u) => u.gruppe === "b")).toHaveLength(2);
+    }
+  });
+});
+
+const TEST_SA: Schulaufgabe = {
+  slug: "schulaufgabe-test",
+  titel: "Testfach",
+  icon: "🧪",
+  datum: "2026-12-15",
+  stoff: [
+    { titel: "Thema A ganz", themen: ["a"], kontext: "A", link: "/thema/a" },
+    { titel: "Nur B2 und C1", lektionen: ["b2", "c1"], kontext: "B und C", link: "/thema/b" },
+    { titel: "Gibt es nicht", themen: ["weg"], lektionen: ["auch-weg"], kontext: "X", link: "/" },
+  ],
+};
+
+describe("Schulaufgaben", () => {
+  it("zeigt eine Schulaufgabe bis einschliesslich zu ihrem Tag, frueheste zuerst", () => {
+    const spaeter = { ...TEST_SA, slug: "spaeter", datum: "2027-01-20" };
+    const vorbei = { ...TEST_SA, slug: "vorbei", datum: "2026-11-30" };
+    const liste = [spaeter, vorbei, TEST_SA];
+    expect(anstehendeSchulaufgaben("2026-12-03", liste).map((s) => s.slug)).toEqual([
+      "schulaufgabe-test",
+      "spaeter",
+    ]);
+    expect(anstehendeSchulaufgaben("2026-12-15", liste).map((s) => s.slug)).toEqual([
+      "schulaufgabe-test",
+      "spaeter",
+    ]);
+    expect(anstehendeSchulaufgaben("2026-12-16", liste).map((s) => s.slug)).toEqual(["spaeter"]);
+  });
+
+  it("findet eine Schulaufgabe ueber ihre Adresse", () => {
+    expect(findeSchulaufgabe("schulaufgabe-test", [TEST_SA])).toBe(TEST_SA);
+    expect(findeSchulaufgabe("pruefung-wahrnehmung", [TEST_SA])).toBeNull();
+  });
+
+  it("ordnet jedem Punkt seine Lektionen zu und laesst Fehlendes weg", () => {
+    const l = (slug: string, sort: number) => ({ slug, sort });
+    const themen = [
+      { slug: "a", lessons: [l("a2", 2), l("a1", 1)] },
+      { slug: "b", lessons: [l("b1", 1), l("b2", 2)] },
+      { slug: "c", lessons: [l("c1", 1)] },
+    ];
+    const stoff = stoffLektionen(TEST_SA, themen);
+    expect(stoff.map((s) => s.lektionen.map((x) => x.slug))).toEqual([
+      ["a1", "a2"],
+      ["b2", "c1"],
+      [],
+    ]);
+    expect(stoff[0].stoff).toBe(TEST_SA.stoff[0]);
+  });
+
+  it("setzt den Kontext als Vorspann vor die Frage, den die Anzeige klein zeigt", () => {
+    const data = { prompt: "⏸️ Wie lange ist die Pause?", options: [] };
+    const mit = mitKontext(data, "Jugendarbeitsschutzgesetz, für Jugendliche") as typeof data;
+    expect(mit.prompt).toBe("Jugendarbeitsschutzgesetz, für Jugendliche: ⏸️ Wie lange ist die Pause?");
+    expect(mit.options).toBe(data.options);
+    expect(data.prompt).toBe("⏸️ Wie lange ist die Pause?");
+    expect(splitPrompt(mit.prompt).lead).toBe("Jugendarbeitsschutzgesetz, für Jugendliche:");
+    expect(mitKontext(null, "X")).toBeNull();
+    expect(mitKontext({ text: "ohne prompt" }, "X")).toEqual({ text: "ohne prompt" });
+  });
+
+  it("rechnet die Tage bis zur Schulaufgabe", () => {
+    expect(tageBis("2026-12-15", "2026-12-03")).toBe(12);
+    expect(tageBis("2026-12-15", "2026-12-15")).toBe(0);
+    expect(tageBis("2027-01-01", "2026-12-31")).toBe(1);
+    expect(wannText("2026-12-15", "2026-12-03")).toBe("in 12 Tagen");
+    expect(wannText("2026-12-15", "2026-12-14")).toBe("morgen");
+    expect(wannText("2026-12-15", "2026-12-15")).toBe("heute");
+    expect(schulaufgabenTag("2026-12-15")).toBe("Dienstag, 15.12.");
+  });
+});
+

@@ -38,9 +38,14 @@ import {
   type Suggestion,
   type SuggestionKind,
 } from "@/lib/suggestions";
-import type { ProgressRow, TopicWithLessons } from "@/lib/types";
+import type { PathLessonRow, ProgressRow, TopicWithLessons } from "@/lib/types";
 import { groupTopicsByCategory } from "@/lib/categories";
-import { kurzName, trennePruefungsThemen } from "@/lib/pruefung";
+import {
+  anstehendeSchulaufgaben,
+  kurzName,
+  stoffLektionen,
+  trennePruefungsThemen,
+} from "@/lib/pruefung";
 import { CategoryCard } from "@/components/path/CategoryCard";
 import { PonyMeadow } from "@/components/ui/PonyMeadow";
 
@@ -232,18 +237,30 @@ function BigPracticeCard() {
  */
 function PruefungsKarte({
   themen,
+  schulaufgaben,
   erledigt,
 }: {
   themen: TopicWithLessons[];
+  /** Anstehende Schulaufgaben (lib/pruefung.ts) mit ihren Lektionen. */
+  schulaufgaben: { titel: string; lektionen: PathLessonRow[] }[];
   erledigt: Set<string>;
 }) {
-  const lektionen = themen.flatMap((t) => t.lessons);
+  const lektionen = [
+    ...new Map(
+      [...themen.flatMap((t) => t.lessons), ...schulaufgaben.flatMap((s) => s.lektionen)].map(
+        (l) => [l.id, l] as const,
+      ),
+    ).values(),
+  ];
   const geschafft = lektionen.filter((l) => erledigt.has(l.id)).length;
-  // Mehrere Pruefungen: alle mit Kurznamen ("Wahrnehmung · Textilien").
+  // Mehrere Pruefungen: alle mit Kurznamen ("Wahrnehmung · Politik und
+  // Gesellschaft").
+  const namen = [
+    ...themen.map((t) => ({ lang: t.title, kurz: kurzName(t.title) })),
+    ...schulaufgaben.map((s) => ({ lang: s.titel, kurz: s.titel })),
+  ];
   const titel =
-    themen.length === 1
-      ? themen[0].title
-      : themen.map((t) => kurzName(t.title)).join(" · ");
+    namen.length === 1 ? namen[0].lang : namen.map((n) => n.kurz).join(" · ");
   return (
     <Link
       href="/pruefungstraining"
@@ -410,6 +427,13 @@ export default function StartPage() {
   const { normal: normaleThemen, pruefung: pruefungsThemen } =
     trennePruefungsThemen(state.topics);
   const aktivePruefungen = pruefungsThemen.filter((t) => t.lessons.length > 0);
+  // Schulaufgaben buendeln Lektionen aus normalen Themen (lib/pruefung.ts).
+  const schulaufgaben = anstehendeSchulaufgaben(berlinToday())
+    .map((sa) => ({
+      titel: sa.titel,
+      lektionen: stoffLektionen(sa, state.topics).flatMap((s) => s.lektionen),
+    }))
+    .filter((sa) => sa.lektionen.length > 0);
   const suggestions = buildSuggestions({
     topics: normaleThemen,
     progress: state.progress,
@@ -455,9 +479,10 @@ export default function StartPage() {
         <MamaStatsLink />
 
         {/* Pruefungs-Training: immer sichtbar, nie ausgegraut. */}
-        {aktivePruefungen.length > 0 && (
+        {(aktivePruefungen.length > 0 || schulaufgaben.length > 0) && (
           <PruefungsKarte
             themen={aktivePruefungen}
+            schulaufgaben={schulaufgaben}
             erledigt={completedLessonIds}
           />
         )}
