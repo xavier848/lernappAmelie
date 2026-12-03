@@ -145,7 +145,7 @@ export function StepsOrder({
                   nextNumber: order.length + 1,
                 })}
                 className={cn(
-                  "flex min-h-14 w-full cursor-pointer items-center gap-3 rounded-2xl border-2 px-3 py-2 text-left select-none",
+                  "flex min-h-14 w-full cursor-pointer items-center gap-3 rounded-2xl border-2 px-3 py-2 text-left select-none schmal:min-h-12",
                   "transition-transform active:translate-y-0.5",
                   CARD_STATE_CLASSES[state],
                 )}

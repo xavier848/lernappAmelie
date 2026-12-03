@@ -3,6 +3,7 @@
 // Übungstyp 2: multiple_choice – Quiz mit genau einer richtigen Antwort (Spec §5.2).
 // Große Antwortkarten (Text und/oder Bild), volle Breite, min. 56 px hoch
 // (kompakt, damit 4 Optionen ohne Scrollen auf einen iPhone-Screen passen).
+// Auf schmalen Handys (iPhone 13 mini) min. 48 px und 16 px Schrift.
 // Vorne ein Auswahl-Kreis wie bei einem Formular: leer = noch nicht gewählt,
 // gefüllt = gewählt. Nach dem Prüfen: richtige Karte grün mit Haken,
 // gewählte falsche Karte orange mit Kreuz (nie rot) - nicht nur über Farbe.
@@ -58,7 +59,7 @@ export function MultipleChoice({
   });
 
   return (
-    <div aria-label="Antworten" className="flex flex-col gap-2.5">
+    <div aria-label="Antworten" className="flex flex-col gap-2.5 schmal:gap-2">
       {options.map(({ option, index }) => {
         const isSelected = selected === index;
         const showCorrect = checked && option.correct === true;
@@ -75,6 +76,9 @@ export function MultipleChoice({
             onClick={() => setSelected(index)}
             className={cn(
               "flex min-h-14 w-full cursor-pointer items-center gap-3 rounded-2xl border-2 border-b-4 p-3 text-left text-lg font-semibold text-ink transition-transform select-none",
+              // iPhone 13 mini: schlanker und 16 px, damit alle Antworten
+              // ueber dem Pruefen-Knopf Platz haben (Xavier, 2026-12-03).
+              "schmal:min-h-12 schmal:py-2 schmal:text-base",
               "active:translate-y-1 active:border-b-2",
               !checked &&
                 (isSelected

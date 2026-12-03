@@ -50,7 +50,7 @@ import { FeedbackBanner } from "@/components/ui/FeedbackBanner";
 import { Mascot } from "@/components/ui/Mascot";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { TTSButton } from "@/components/ui/TTSButton";
-import { PromptText } from "@/components/ui/PromptText";
+import { AufgabenFrage } from "./AufgabenFrage";
 import { IntroBlocks } from "@/components/ui/IntroBlocks";
 import { introSpeakable } from "@/lib/intro-format";
 import { speakableText } from "@/lib/speakable";
@@ -647,7 +647,7 @@ export function LessonPlayer({
   if (showIntro && intro) {
     return (
       <div className="flex h-full flex-col overflow-hidden">
-        <div className="flex items-center gap-3 px-4 pt-4">
+        <div className="flex items-center gap-3 px-4 pt-2">
           <button
             type="button"
             aria-label="Zurück"
@@ -678,7 +678,7 @@ export function LessonPlayer({
         </div>
 
         <div className="fixed inset-x-0 bottom-0 z-40">
-          <div className="mx-auto w-full max-w-md bg-white px-4 pt-3 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+          <div className="mx-auto w-full max-w-md bg-white px-4 pt-2 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
             <Button size="lg" full onClick={() => setShowIntro(false)}>
               Los geht’s 👍
             </Button>
@@ -696,7 +696,7 @@ export function LessonPlayer({
     // Handy nicht "verrutschen" (iOS-Gummiband ueber der ganzen Karte).
     <div className="flex h-full flex-col overflow-hidden">
       {/* Kopf: X-Button + Fortschritt (+ Notiz-Knopf im Mama-Modus) */}
-      <div className="flex items-center gap-3 px-4 pt-4">
+      <div className="flex items-center gap-3 px-4 pt-2">
         <button
           type="button"
           aria-label={mode === "practice" ? "Üben beenden" : "Lektion beenden"}
@@ -729,19 +729,12 @@ export function LessonPlayer({
         {/* Prompt + Vorlesen: bleibt beim Scrollen oben stehen. Waehrend der
             Rueckmeldung scrollt er mit, damit auf kleinen Handys die richtige
             Antwort ueber dem Banner Platz hat. */}
-        <div
-          className={`-mx-4 flex items-start gap-3 bg-white px-4 pt-6 pb-6 ${
-            feedback === null ? "sticky top-0 z-10" : ""
-          }`}
-        >
-          <h1 className="flex-1 text-xl font-bold text-ink">
-            <PromptText text={current.exercise.data.prompt} />
-          </h1>
-          <TTSButton
-            text={speakableText(current.exercise)}
-            lang={current.exercise.data.tts_lang}
-          />
-        </div>
+        <AufgabenFrage
+          prompt={current.exercise.data.prompt}
+          vorlesen={speakableText(current.exercise)}
+          lang={current.exercise.data.tts_lang}
+          sticky={feedback === null}
+        />
         <ExerciseView
           exercise={current.exercise}
           onResult={handleResult}
@@ -754,7 +747,7 @@ export function LessonPlayer({
       {/* Unten: fixer Pruefen-Button (verdeckt vom FeedbackBanner waehrend Feedback) */}
       {feedback === null && (
         <div className="fixed inset-x-0 bottom-0 z-40">
-          <div className="mx-auto w-full max-w-md bg-white px-4 pt-3 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+          <div className="mx-auto w-full max-w-md bg-white px-4 pt-2 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
             <Button
               size="lg"
               full

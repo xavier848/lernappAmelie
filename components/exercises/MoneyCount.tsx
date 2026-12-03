@@ -145,10 +145,10 @@ function MoneyAssemble({
   }
 
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex flex-col gap-3 schmal:gap-2">
       {/* Ziel-Info oben, kompakt */}
       {data.mode === "change" ? (
-        <div className="flex flex-col gap-0.5 rounded-2xl bg-primary-light p-3 text-base">
+        <div className="flex flex-col gap-0.5 rounded-2xl bg-primary-light p-3 text-base schmal:px-3 schmal:py-2">
           <p>
             Preis: <strong>{formatEuro(data.price)}</strong>
           </p>
@@ -158,7 +158,7 @@ function MoneyAssemble({
           <p className="font-bold">Lege das Rückgeld.</p>
         </div>
       ) : (
-        <div className="rounded-2xl bg-primary-light p-3 text-base">
+        <div className="rounded-2xl bg-primary-light p-3 text-base schmal:px-3 schmal:py-2">
           <p>
             Lege genau: <strong>{formatEuro(data.target)}</strong>
           </p>
@@ -166,7 +166,7 @@ function MoneyAssemble({
       )}
 
       {/* Hand-Bereich: feste Mindesthoehe, damit das Layout nicht springt */}
-      <div className="flex min-h-24 flex-wrap items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-locked bg-white p-2">
+      <div className="flex min-h-24 flex-wrap items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-locked bg-white p-2 schmal:min-h-[4.5rem]">
         {laid.length === 0 ? (
           <p className="text-base text-ink/60">
             Tippe unten auf Geld, um es hierher zu legen.
@@ -209,7 +209,11 @@ function MoneyAssemble({
             type="button"
             onClick={() => addMoney(value)}
             aria-label={`${moneyLabel(value)} legen`}
-            className="flex min-h-14 cursor-pointer items-center justify-center rounded-2xl border-2 border-b-4 border-locked bg-white p-1 active:translate-y-1 active:border-b-2"
+            className={cn(
+              "flex min-h-14 cursor-pointer items-center justify-center rounded-2xl border-2 border-b-4 border-locked bg-white p-1 active:translate-y-1 active:border-b-2 schmal:min-h-12",
+              // Muenzen auf schmalen Handys etwas kleiner (40 statt 46 px).
+              value < 500 && "schmal:[&_svg]:size-10",
+            )}
           >
             {/* Scheine sind ×1,7 breiter als size – kleiner rendern, damit sie in die Zelle passen. */}
             <MoneySvg value={value} size={value >= 500 ? 38 : 46} />

@@ -28,6 +28,12 @@
    Feedback-Banner kompakter, damit die richtige Antwort darueber Platz hat. */
 @custom-variant kurz (@media (max-height: 720px));
 
+/* Schmale Handys (iPhone 13 mini, SE: 375 px breit): "schmal:" macht die
+   Uebungen kompakter, damit Frage, Antworten und "Pruefen" zusammen auf den
+   Bildschirm passen (Xavier, 2026-12-03). Gilt in Safari UND als App vom
+   Homescreen - dort ist das mini zwar hoeher, aber genauso schmal. */
+@custom-variant schmal (@media (max-width: 389px));
+
 /* Schrift-Umschalter (Profil setzt data-font am <html>). */
 html[data-font="lexend"] {
   --font-sans: var(--font-lexend), system-ui, sans-serif;

@@ -151,7 +151,7 @@ function ColumnsBoard({
     isSelected: boolean;
   }): string =>
     cn(
-      "flex min-h-14 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl border-2 border-b-4 p-2 text-center text-base font-semibold text-ink transition-transform select-none",
+      "flex min-h-14 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl border-2 border-b-4 p-2 text-center text-base font-semibold text-ink transition-transform select-none schmal:min-h-12",
       "active:translate-y-1 active:border-b-2",
       options.isSelected
         ? "border-primary bg-primary-light"
@@ -165,8 +165,11 @@ function ColumnsBoard({
   // Grid-Items strecken sich automatisch. So sind alle Kaesten gleich gross
   // und die Zeilen verrutschen nie, auch wenn ein Text zweizeilig wird.
   // Reihenfolge pro Zeile: links[i], rechts[i] → zwei saubere Spalten.
+  // Ausnahme schmale Handys (iPhone 13 mini, 2026-12-03): Dort ist jede Zeile
+  // nur so hoch wie ihr laengster Text, sonst macht ein langer Text alle
+  // sechs Zeilen hoch und die letzten Paare rutschen unter "Pruefen".
   return (
-    <div className="grid auto-rows-fr grid-cols-2 gap-2.5">
+    <div className="grid auto-rows-fr grid-cols-2 gap-2.5 schmal:auto-rows-auto schmal:gap-2">
       {leftItems.map((leftItem, row) => {
         const rightItem = rightItems[row];
         const leftMatched = matched.includes(leftItem.pair);
