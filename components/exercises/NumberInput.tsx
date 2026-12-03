@@ -76,10 +76,10 @@ export function NumberInput({
     : value || "?";
 
   const keyClasses =
-    "flex min-h-14 cursor-pointer items-center justify-center rounded-2xl border-2 border-b-4 border-locked bg-white text-2xl font-bold text-ink select-none active:translate-y-1 active:border-b-2 disabled:cursor-default";
+    "flex min-h-14 cursor-pointer items-center justify-center rounded-2xl border-2 border-b-4 border-locked bg-white text-2xl font-bold text-ink select-none active:translate-y-1 active:border-b-2 disabled:cursor-default schmal:min-h-12";
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 schmal:gap-3">
       {/* Tipp ab dem zweiten Anlauf: Schritt fuer Schritt vorrechnen. */}
       {attempt >= 1 && data.hint && (
         <div className="rounded-2xl border-2 border-primary bg-primary-light p-3">
@@ -98,7 +98,7 @@ export function NumberInput({
           value ? `Deine Antwort: ${anzeige}` : "Noch keine Antwort eingegeben"
         }
         className={cn(
-          "flex min-h-16 items-center justify-center rounded-2xl border-2 text-3xl font-extrabold tracking-wider",
+          "flex min-h-16 items-center justify-center rounded-2xl border-2 text-3xl font-extrabold tracking-wider schmal:min-h-14",
           checked
             ? isCorrect
               ? "border-success bg-success-light text-success-dark"
