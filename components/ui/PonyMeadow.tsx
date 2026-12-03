@@ -119,7 +119,11 @@ export function PonyMeadow({
     <div className="flex flex-col">
       {/* Grosses Weide-Bild, volle Breite, flach unter der Kopfleiste.
           Gruener Grund als Rueckfall: Laedt weide.jpg nicht, sieht es
-          trotzdem nach Wiese aus statt nach leerem Kasten. */}
+          trotzdem nach Wiese aus statt nach leerem Kasten.
+          Feste Hoehe statt aspect-square mit max-h: Safari uebertraegt ein
+          max-h ueber das Seitenverhaeltnis auch auf die Breite, dann war die
+          Wiese nur ein kleines Quadrat links (Xavier, 03.12., iPhone 13 Pro).
+          min(...,100vw) haelt sie hoechstens quadratisch. */}
       <div
         ref={fieldRef}
         aria-label={
@@ -127,7 +131,7 @@ export function PonyMeadow({
             ? `Ponyweide: noch ${shownApples} Pferdeäpfel. Mach Lektionen, um sie wegzuräumen.`
             : "Ponyweide, schön sauber. Füttere dein Pony!"
         }
-        className="relative -mx-4 -mt-6 aspect-square max-h-[30svh] min-h-44 overflow-hidden rounded-b-3xl border-b-2 border-locked bg-[#bfe0a8] select-none"
+        className="relative -mx-4 -mt-6 h-[min(30svh,100vw)] min-h-44 overflow-hidden rounded-b-3xl border-b-2 border-locked bg-[#bfe0a8] select-none"
       >
         <SafeImage
           src="/weide.jpg"
